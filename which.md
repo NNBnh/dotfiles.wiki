@@ -18,7 +18,7 @@
 ## Motion graphics
 |Name|State|Description|
 |-|-|-|
-|[![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)|Primary||
+|[![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)|Primary|can use as a hardcore video editor|
 
 ## Game engine
 |Name|State|Description|
