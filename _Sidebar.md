@@ -4,9 +4,10 @@
 
 # [Home](https://github.com/NNBnh/dots/wiki)
 ## Blogs
+- [Q&A]()
 - [WH.I.CH]()
 - [Spring cleaning your `$HOME`]()
-- [Hackerman]()
+- [Become a *Hackerman*]()
 - [`#TODO`]()
 
 ## Files
