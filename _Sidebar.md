@@ -4,11 +4,11 @@
 
 # [Home](https://github.com/NNBnh/dots/wiki)
 ## Blogs
-- [Q&A]()
-- [WH.I.CH]()
-- [Spring cleaning your `$HOME`]()
-- [Become a *Hackerman*]()
-- [`#TODO`]()
+- [Q&A](qna)
+- [WH.I.CH](which)
+- [Spring cleaning your `$HOME`](spring-cleaning)
+- [Become a *Hackerman*](hackerman)
+- [`#TODO`](todo)
 
 ## Files
 - [Packages List](https://github.com/NNBnh/dots/blob/master/bootstrap/packageslist)
