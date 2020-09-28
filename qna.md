@@ -1,4 +1,4 @@
-<h1 align="center"><b>Questions and Answers</b></h1>
+<h1 align="center">Questions and Answers</h1>
 
 ## Q: What software do you use to *\_\_blank\_\_* ?
 **A:** You can take a look at my [Packages List](https://github.com/NNBnh/dots/blob/master/bootstrap/packageslist). If you don't find what you're looking for on my packages List, it may be explained in [WH.I.CH](which).
