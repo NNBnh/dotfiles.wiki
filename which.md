@@ -13,7 +13,7 @@
 |[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com)|Hate||
 
 ## Terminal (CLI & TUI)
-###### For terminal emulator, see [*here*](#terminal-emulator)
+###### For terminal emulator, see [here](#terminal-emulator)
 
 ## Applications (GUI)
 ### Files
