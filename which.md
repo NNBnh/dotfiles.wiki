@@ -5,10 +5,10 @@
 ### Operating system
 |Name|State|Conscience|Weight|Packages and software|Customizable|Description|
 |-:|:-:|:-:|:-:|:-:|:-:|:-|
-|[![Void Linux](https://img.shields.io/badge/void_linux%20-%23478061.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://voidlinux.org)|Primary|FOSS|Minimalism|Unix, advance, stable|Flexible|
-|[![Windows 9](https://img.shields.io/badge/windows_9%20-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://youtu.be/YQfoyzQjAPc)|Secondary|Evil|Very bloat|Legacy, proprietary software and games|Limit|
+|[![Void Linux](https://img.shields.io/badge/void_linux%20-%23478061.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://voidlinux.org)|Primary|FOSS|Minimalism|Unix, advance, stable|Flexible|Enter the void and get the best of everything, the package list is rich ! It's may not as rich as Arch but it's easier to install (no more tinkering with AUR and break the whole system) and a bit more stable. The installation is hardcore but still easier than Arch|
+|[![Windows 9](https://img.shields.io/badge/windows_9%20-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://youtu.be/YQfoyzQjAPc)|Secondary|Evil|Very bloat|Legacy, proprietary software and games|Limit|Windows 10 with [windows 10 Debloater](https://github.com/sycnex/windows10debloater). As an OS racer and a dev, Windows has a lot of limitations, hard to customize, most CLI tool isn't as good and easy to use as it is with a unix system (like unix). Still handy to have in some cases|
 |[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)||FOSS|Light|Unix, advance|Flexible|
-|[![Debian](https://img.shields.io/badge/debian%20-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=FFFFFF)](https://www.debian.org)||FOSS|Light|Unix, most stable|Flexible|
+|[![Debian](https://img.shields.io/badge/debian%20-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=FFFFFF)](https://www.debian.org)||FOSS|Light|Unix, most stable|Flexible|Very very stable but a bit lacking in software compared to Arch and Void. It's not that bad, you'll still find most of the stuff you want but it lacks a lot of cool packages for an OS racer (you can still install it manually)|
 |[![Manjaro](https://img.shields.io/badge/manjaro%20-%2335BF5C.svg?style=for-the-badge&logo=manjaro&logoColor=FFFFFF)](https://manjaro.org)||FOSS|Bloat|Unix, advance, addition|Flexible|
 |[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com) [![Pop!_OS](https://img.shields.io/badge/pop!__os%20-%23FAA41A.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](https://pop.system76.com) [![Elementary OS](https://img.shields.io/badge/elementary_os%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io) [![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org)||Meh|Bloat|Unix, most stable, addition|Flexible|
 |[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://ubuntu.com)|Inaccessible|Evil|Very bloat|Unix, stable, expensive|Limit|
@@ -29,7 +29,7 @@
 |-:|:-:|:-:|:-:|:-:|:-|
 |[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://voidlinux.org)|Primary|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://youtu.be/YQfoyzQjAPc)|Secondary|Yes|No|No|Legacy shell, it's handy to have|
-|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.archlinux.org)||Not fully|With plugin|With plugin but still meh|Took too long to config and still not satisfied|
+|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.archlinux.org)||Not fully|With plugin|With plugin but still meh|Takes too long to config and still dissatisfied|
 |[![XONSH](https://img.shields.io/badge/xonsh%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)||No|Yes|Meh|Buggy|
 
 ###### Advance completion: completion from man-page and other.
