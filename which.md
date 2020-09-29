@@ -37,10 +37,10 @@
 ### Terminal multiplexers
 |Name|State|Weight|Description|
 |-:|:-:|:-:|:-|
-|[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Primary|Meh||
-|[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)||Bloat||
-|[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)||Less meh||
 |[![Abduco & DVTM](https://img.shields.io/badge/abduco_dvtm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)||Light||
+|[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)||Less meh||
+|[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)||Meh||
+|[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)||Bloat||
 
 ### System monitor
 |Name|State|Description|
@@ -55,34 +55,34 @@
 #### Terminal emulator
 |Name|State|Support fonts ligatures|Weight|Customizable|Description|
 |-:|:-:|:-:|:-:|:-:|:-|
-|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Primary|Yes|Semi bloat|Easy||
-|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)||No|Meh|Easy||
-|[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)||No|Light|Meh||
-|[![ST](https://img.shields.io/badge/st%20-%23222222.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://st.suckless.org)||With patch|Very light|Hard||
+|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Primary|Yes|Semi bloat|Easy|It has everything I need but also has a lot of features that conflict with my [terminal multiplexer](#terminal-multiplexer) (which can be easily disabled). Kitty is easy to configure, strip down to make it run faster, even faster than Alacritty in some cases|
+|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)||No|Meh|Easy|Alacritty is the fastest terminal emulator in existence, that all|
+|[![ST](https://img.shields.io/badge/st%20-%23222222.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://st.suckless.org)||With patch|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. Looking forward to [InstantOS ST](https://github.com/instantOS/st-instantos)|
+|[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)||No|Light|Meh|Meh, i might prefer ST over URXVT|
 
 #### Files manager
 |Name|State|UI|Weight|Description|
 |-:|:-:|:-:|:-:|:-|
-|[![Coreutils](https://img.shields.io/badge/coreutils%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/coreutils/coreutils.html)|Primary|CLI|Minimalism||
-|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|Secondary|GUI (Cinnamon)|Less meh||
-|[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)||TUI|Very light||
-|[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/jarun/nnn)||TUI|Light||
-|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)||TUI|Bloat||
-|[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)||GUI (XFCE)|Meh||
+|[![Coreutils](https://img.shields.io/badge/coreutils%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/coreutils/coreutils.html)|Primary|CLI|Minimalism|`cd`,` cp`, `mv` around make you look like you're doing a hardcore * hackerman * activity|
+|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|Secondary|GUI (Cinnamon)|Less meh|It has everything a backup file manager should have|
+|[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)||TUI|Very light|Not very customizable|
+|[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/jarun/nnn)||TUI|Light|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile NNN yourself to config which it's suck more|
+|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)||TUI|Bloat|Takes too long to config and still dissatisfied|
+|[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)||GUI (XFCE)|Meh|Not as clean and functional as Nemo, don't have undo and other|
 
 #### Image viewer
 |Name|State|Weight|Customizable|Description|
 |-:|:-:|:-:|:-:|:-|
-|[![IMV](https://img.shields.io/badge/imv%20-%23000000.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/eXeC64/imv)|Primary|Light|Easy||
-|[![SXIV](https://img.shields.io/badge/sxiv%20-%23222222.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/muennich/sxiv)||Light|Hard||
-|[![FEH](https://img.shields.io/badge/feh%20-%23CA022E.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://feh.finalrewind.org)||Meh|Meh||
+|[![IMV](https://img.shields.io/badge/imv%20-%23000000.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/eXeC64/imv)|Primary|Light|Easy|Extremely customizable and minimalistic, it also supports Wayland natively|
+|[![SXIV](https://img.shields.io/badge/sxiv%20-%23222222.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/muennich/sxiv)||Light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more|
+|[![FEH](https://img.shields.io/badge/feh%20-%23CA022E.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://feh.finalrewind.org)||Meh|Meh|Meh|
 
 
 #### Media player
-|Name|State|Weight|
-|-:|:-:|:-:|
-|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io)|Primary|Light|
-|[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)||Bloat|
+|Name|State|Weight|Description|
+|-:|:-:|:-:|:-|
+|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io)|Primary|Light|It's play video, that is all i need|
+|[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)||Bloat|Customizable and have a lot of features but the default clutter|
 
 #### Web browser
 |Name|State|Description|
