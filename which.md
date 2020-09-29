@@ -18,7 +18,7 @@
 |Name|State|Aesthetic|Ligatures|
 |-:|:-:|:-:|:-:|
 |[![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka)|Primary|Best, customizable|Meh|
-|[![JetBrains Mono](https://img.shields.io/badge/jetBrains_mono%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)||Good, clean|Good|
+|[![JetBrains Mono](https://img.shields.io/badge/jetBrains_mono%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)||Nice, clean|Good|
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)||Meh, clutter|Best|
 
 ## Terminal (CLI & TUI)
@@ -95,9 +95,9 @@
 |Name|State|Conscience|UI|Weight|Customizable|Description|
 |-:|:-:|:-:|:-:|:-:|:-:|:-|
 |[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|Primary|FOSS|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular|
-|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)||FOSS|TUI and shitty GUI|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
+|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)||FOSS|TUI and shitty GUI|Light|Easy|"[Vim](https://www.vim.org)-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
 |[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)||FOSS|GUI and shitty TUI|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
-|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)||FOSS (tamed evil)|GUI|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
+|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)||FOSS (tamed evil)|GUI|Bloat|Advance|"Free/Libre Open Source Software Binaries of [VSCode](https://code.visualstudio.com)", it's have the best [LPS](https://langserver.org) support|
 |[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)||FOSS (semi evil)|GUI|Meh|Semi advance|Booting up a bit slow, more customizable than VScode and VScodium|
 |[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)||Meh|GUI|Meh|Meh|Booting up very fast, (often pop up asking you to buy license)|
 |[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad-plus-plus&logoColor=FFFFFF)](https://notepad-plus-plus.org)||FOSS|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
@@ -119,7 +119,7 @@
 #### Game engine
 |Name|State|Conscience|2D|3D|Weight|Description|
 |-:|:-:|:-:|:-:|:-:|:-:|:-|
-|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org)|Primary|FOSS|Good|Meh|Very light||
-|[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)||Meh|Good|Very meh|Light||
-|[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)||Meh|Meh|Good|Bloat||
-|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)||Semi evil|Meh|Good|Bloat||
+|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org)|Primary|FOSS|Good|Semi meh|Very light|Godot is the fastest growing game engine. It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game. Godot is also free so give it a try first|
+|[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)||Meh|Good|Very meh|Light|GameMaker 2D is alright, just don't think about making a 3D game with it|
+|[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)||Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game|
+|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)||Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have a dark mode** if you use the free version|
