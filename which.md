@@ -3,15 +3,16 @@
 
 ## System
 ### Operating system
-|Name|State|Conscience|Weight|Packages|Customizable|Description|
+|Name|State|Conscience|Weight|Packages and software|Customizable|Description|
 |-:|:-:|:-:|:-:|:-:|:-:|:-|
-|[![Void Linux](https://img.shields.io/badge/void_linux%20-%23478061.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://voidlinux.org)|Primary|FOSS|Minimalism||Flexible|
-|[![Windows 9](https://img.shields.io/badge/windows_9%20-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://youtu.be/YQfoyzQjAPc)|Secondary|Evil|Very bloat||Hard|
-|[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)||FOSS|Light||Flexible|
-|[![Manjaro](https://img.shields.io/badge/manjaro%20-%2335BF5C.svg?style=for-the-badge&logo=manjaro&logoColor=FFFFFF)](https://manjaro.org)||FOSS|Bloat||Easy|
-|[![Debian](https://img.shields.io/badge/debian%20-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=FFFFFF)](https://www.debian.org)||FOSS|Light||Flexible|
-|[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com)|Hate|Meh|Bloat||Meh|
-|\#TODO Mac OS||Evil|Very bloat||Hard|
+|[![Void Linux](https://img.shields.io/badge/void_linux%20-%23478061.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://voidlinux.org)|Primary|FOSS|Minimalism|Unix, advance, stable|Flexible|
+|[![Windows 9](https://img.shields.io/badge/windows_9%20-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://youtu.be/YQfoyzQjAPc)|Secondary|Evil|Very bloat|Legacy, proprietary software and games|Limit|
+|[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)||FOSS|Light|Unix, advance|Flexible|
+|[![Debian](https://img.shields.io/badge/debian%20-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=FFFFFF)](https://www.debian.org)||FOSS|Light|Unix, most stable|Flexible|
+|[![Manjaro](https://img.shields.io/badge/manjaro%20-%2335BF5C.svg?style=for-the-badge&logo=manjaro&logoColor=FFFFFF)](https://manjaro.org)||FOSS|Bloat|Unix, advance, addition|Flexible|
+|[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com) [![Pop!_OS](https://img.shields.io/badge/pop!__os%20-%23FAA41A.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](https://ubuntu.com) [![Elementary OS](https://img.shields.io/badge/elementary_os%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io) [![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org)||Meh|Bloat|Unix, most stable, addition|Flexible|
+|[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://ubuntu.com)|Inaccessible|Evil|Very bloat|Unix, stable, expensive|Limit|
+
 
 ### Font
 |Name|State|Aesthetic|Ligatures|
@@ -24,11 +25,14 @@
 ###### For terminal emulator, see [here](#terminal-emulator)
 
 ### Shell
-|Name|State|POSIX compatible|Syntax highlighting|Completion from man-page and other|Description|
+|Name|State|POSIX Compliance|Syntax highlighting|Advance completion|Description|
 |-:|:-:|:-:|:-:|:-:|:-|
-|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://voidlinux.org)|Primary|No|Yes|Yes|Everything is already there by default|
+|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://voidlinux.org)|Primary|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://youtu.be/YQfoyzQjAPc)|Secondary|Yes|No|No|Legacy shell, it's handy to have|
 |[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.archlinux.org)||Not fully|With plugin|With plugin but still meh|Took too long to config and still not satisfied|
+|[![XONSH](https://img.shields.io/badge/xonsh%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)||No|Yes|Meh|Buggy|
+
+###### Advance completion: completion from man-page and other.
 
 ### Terminal multiplexers
 |Name|State|Weight|Description|
@@ -51,7 +55,7 @@
 #### Terminal emulator
 |Name|State|Support fonts ligatures|Weight|Customizable|Description|
 |-:|:-:|:-:|:-:|:-:|:-|
-|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Primary|Yes|Bloat|Easy||
+|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Primary|Yes|Semi bloat|Easy||
 |[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)||No|Meh|Easy||
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)||No|Light|Meh||
 |[![ST](https://img.shields.io/badge/st%20-%23222222.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://st.suckless.org)||With patch|Very light|Hard||
@@ -88,33 +92,33 @@
 
 ### Edit
 #### Text editor
-|Name|State|Description|
-|-:|:-:|:-|
-|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|Primary||
-|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|||
-|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|||
-|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|||
-|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|||
-|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad-plus-plus&logoColor=FFFFFF)](https://notepad-plus-plus.org)|||
+|Name|State|Conscience|UI|Weight|Customizable|Description|
+|-:|:-:|:-:|:-:|:-:|:-:|:-|
+|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|Primary|FOSS|TUI|Minimalism|Very easy||
+|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)||Tamed evil|GUI|Bloat|Advance||
+|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)||FOSS|TUI and shitty GUI|Light|Easy||
+|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)||FOSS|GUI and shitty TUI|Bloat|Most advance||
+|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)||Meh|GUI|Meh|Meh||
+|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad-plus-plus&logoColor=FFFFFF)](https://notepad-plus-plus.org)||FOSS|GUI|Light|Nope||
 
 #### Image editor
-|Name|State|Description|
-|-:|:-:|:-|
-|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|Primary||
-|[![Figma](https://img.shields.io/badge/figma%20-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=FFFFFF)](https://www.figma.com)|Secondary||
-|[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)|||
-|[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)|||
-|[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|||
-|[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Hate||
+|Name|State|Conscience|Description|
+|-:|:-:|:-:|:-|
+|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|Primary|Meh||
+|[![Figma](https://img.shields.io/badge/figma%20-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=FFFFFF)](https://www.figma.com)|Secondary|FOSS||
+|[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)||FOSS||
+|[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)||Meh||
+|[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)||Meh||
+|[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Hate|Evil||
 
 #### Motion graphics
 [![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)
 - Can use as a hardcore video editor
 
 #### Game engine
-|Name|State|Description|
-|-:|:-:|:-|
-|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org)|Primary||
-|[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)|||
-|[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|||
-|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|||
+|Name|State|Conscience|2D|3D|Weight|Description|
+|-:|:-:|:-:|:-:|:-:|:-:|:-|
+|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org)|Primary|FOSS|Good|Meh|Very light||
+|[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)||Meh|Good|Very meh|Light||
+|[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)||Meh|Meh|Good|Bloat||
+|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)||Semi evil|Meh|Good|Bloat||
