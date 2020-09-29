@@ -29,7 +29,7 @@
 |-:|:-:|:-:|:-:|:-:|:-|
 |[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://voidlinux.org)|Primary|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://youtu.be/YQfoyzQjAPc)|Secondary|Yes|No|No|Legacy shell, it's handy to have|
-|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.archlinux.org)||Not fully|With plugin|With plugin but still meh|Takes too long to config and still dissatisfied|
+|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.archlinux.org)||Not fully|With plugin|With plugin but still meh|Takes a lot of time to config and still dissatisfied|
 |[![XONSH](https://img.shields.io/badge/xonsh%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)||No|Yes|Meh|Buggy|
 
 ###### Advance completion: completion from man-page and other.
@@ -56,18 +56,18 @@
 |Name|State|Support fonts ligatures|Weight|Customizable|Description|
 |-:|:-:|:-:|:-:|:-:|:-|
 |[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Primary|Yes|Semi bloat|Easy|It has everything I need but also has a lot of features that conflict with my [terminal multiplexer](#terminal-multiplexer) (which can be easily disabled). Kitty is easy to configure, strip down to make it run faster, even faster than Alacritty in some cases|
-|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)||No|Meh|Easy|Alacritty is the fastest terminal emulator in existence, that all|
+|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)||No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence", that all|
 |[![ST](https://img.shields.io/badge/st%20-%23222222.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://st.suckless.org)||With patch|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. Looking forward to [InstantOS ST](https://github.com/instantOS/st-instantos)|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)||No|Light|Meh|Meh, i might prefer ST over URXVT|
 
 #### Files manager
 |Name|State|UI|Weight|Description|
 |-:|:-:|:-:|:-:|:-|
-|[![Coreutils](https://img.shields.io/badge/coreutils%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/coreutils/coreutils.html)|Primary|CLI|Minimalism|`cd`,` cp`, `mv` around make you look like you're doing a hardcore * hackerman * activity|
+|[![Coreutils](https://img.shields.io/badge/coreutils%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/coreutils/coreutils.html)|Primary|CLI|Minimalism|`cd`, `cp`, `mv` around make you look like you're doing some hardcore * hackerman * activity|
 |[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|Secondary|GUI (Cinnamon)|Less meh|It has everything a backup file manager should have|
 |[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)||TUI|Very light|Not very customizable|
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/jarun/nnn)||TUI|Light|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile NNN yourself to config which it's suck more|
-|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)||TUI|Bloat|Takes too long to config and still dissatisfied|
+|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)||TUI|Bloat|Takes a lot of time to config and still dissatisfied|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)||GUI (XFCE)|Meh|Not as clean and functional as Nemo, don't have undo and other|
 
 #### Image viewer
@@ -94,12 +94,13 @@
 #### Text editor
 |Name|State|Conscience|UI|Weight|Customizable|Description|
 |-:|:-:|:-:|:-:|:-:|:-:|:-|
-|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|Primary|FOSS|TUI|Minimalism|Very easy||
-|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)||Tamed evil|GUI|Bloat|Advance||
-|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)||FOSS|TUI and shitty GUI|Light|Easy||
-|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)||FOSS|GUI and shitty TUI|Bloat|Most advance||
-|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)||Meh|GUI|Meh|Meh||
-|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad-plus-plus&logoColor=FFFFFF)](https://notepad-plus-plus.org)||FOSS|GUI|Light|Nope||
+|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|Primary|FOSS|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular|
+|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)||FOSS|TUI and shitty GUI|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
+|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)||FOSS|GUI and shitty TUI|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
+|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)||FOSS (tamed evil)|GUI|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
+|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)||FOSS (semi evil)|GUI|Meh|Semi advance|Booting up a bit slow, more customizable than VScode and VScodium|
+|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)||Meh|GUI|Meh|Meh|Booting up very fast, (often pop up asking you to buy license)|
+|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad-plus-plus&logoColor=FFFFFF)](https://notepad-plus-plus.org)||FOSS|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
 
 #### Image editor
 |Name|State|Conscience|Description|
