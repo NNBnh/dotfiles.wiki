@@ -1,13 +1,48 @@
 <h1 align="center"><u>Wh</u>y <u>I</u> <u>Ch</u>oose</h1>
 <p align="center"><i>Why ~ ?</i></p>
 
+## About
+People may ask:
+
+> Why?
+
+Here is a list of software that I have experience and knowledge of, what i choose and **why i choose**
+
+###### NOTE:
 |Key|Description|
 |-:|:-|
 |1|Primary: main uses|
 |2|Secondary: backup, additional|
 
-## System
-### Operating system
+## Contents
+- [About](#about)
+- [Contents](#contents)
+- [Lists](#lists)
+  - [System](#system)
+    - [Operating system](#operating-system)
+    - [Font](#font)
+  - [Terminal (CLI & TUI)](#terminal-cli--tui)
+    - [Shell](#shell)
+    - [Terminal multiplexers](#terminal-multiplexers)
+    - [System monitor](#system-monitor)
+    - [Text banner generator](#text-banner-generator)
+    - [Matrix](#matrix)
+  - [Applications (GUI)](#applications-gui)
+    - [Files](#files)
+      - [Terminal emulator](#terminal-emulator)
+      - [Files manager](#files-manager)
+      - [Image viewer](#image-viewer)
+      - [Media player](#media-player)
+      - [Web browser](#web-browser)
+    - [Shell](#edit)
+      - [Text editor](#text-editor)
+      - [Image editor](#image-editor)
+      - [Motion graphics + 3D modeling + Video editor](#motion-graphics)
+      - [Game engine](#game-engine)
+
+## Lists
+### System
+#### Operating system
 |Packages and software|Description|
 |-:|:-|
 |Unix|CLI and TUI tools for Coder and *hackerman*|
@@ -28,17 +63,17 @@
 |[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com) [![Pop!_OS](https://img.shields.io/badge/pop!__os%20-%23FAA41A.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](https://pop.system76.com) [![Elementary OS](https://img.shields.io/badge/elementary_os%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io) [![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org)|Meh|Bloat|Unix, most stable, addition|Flexible|Debian based distro a.k.a Debian for noob, recommend if you are not a thinker|
 |[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://ubuntu.com)|Evil|Very bloat|Unix, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker and an Apple fanboy/fangirl|
 
-### Font
+#### Font
 |Name|Aesthetic|Ligatures|Description|
 |-:|:-:|:-:|:-|
-|1 [![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka)|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic), "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support|
+|1 [![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka)|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support|
 |[![JetBrains Mono](https://img.shields.io/badge/jetBrains_mono%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|From JetBrains, conscience: meh. Perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by Mozilla, highly recommended if you are a coder and you only care about ligatures|
 
-## Terminal (CLI & TUI)
+### Terminal (CLI & TUI)
 ###### For terminal emulator, see [here](#terminal-emulator)
 
-### Shell
+#### Shell
 |Name|POSIX Compliance|Syntax highlighting|Advance completion|Description|
 |-:|:-:|:-:|:-:|:-|
 |1 [![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://voidlinux.org)|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
@@ -48,7 +83,7 @@
 
 ###### Advance completion: completion from man-page and other.
 
-### Terminal multiplexers
+#### Terminal multiplexers
 |Name|Weight|Description|
 |-:|:-:|:-|
 |[![Abduco & DVTM](https://img.shields.io/badge/abduco_dvtm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Light||
@@ -56,17 +91,29 @@
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh||
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat||
 
-### System monitor
+#### System monitor
 |Name|Description|
 |-:|:-|
 |1 [![Glances](https://img.shields.io/badge/glances%20-%2359D16C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://nicolargo.github.io/glances)|Have the most functionality and i need functionality|
 |[![Gotop](https://img.shields.io/badge/gotop%20-%23C1392B.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/xxxserxxx/gotop)|Clean and *gamer* looking|
 |[![Bpytop](https://img.shields.io/badge/bpytop%20-%23FFA50A.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/aristocratos/bpytop)|Style and *Hackerman* looking but a bit clutter|
-|[![Htop](https://img.shields.io/badge/htop%20-%2330B0C0.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://htop.dev/)|Meh, Glances is better|
+|[![Htop](https://img.shields.io/badge/htop%20-%2330B0C0.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://htop.dev)|Meh, Glances is better|
 
-## Applications (GUI)
-### Files
-#### Terminal emulator
+#### Text banner generator
+|Name|Description|
+|-:|:-|
+|1 [![FIGiglet](https://img.shields.io/badge/figlet%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://www.figlet.org)|Minimalistic and available everywhere|
+|[![TOilet](https://img.shields.io/badge/toilet%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/cacalabs/toilet)|Have a lot of bloat features, like color filter that can easily be replaced with [Lolcat](https://github.com/busyloop/lolcat) follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)|
+
+#### Matrix
+|Name|Description|
+|-:|:-|
+|1 [![Cmatrix](https://img.shields.io/badge/cmatrix%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/abishekvashok/cmatrix)|The only reason i use it is because it's available everywhere|
+|[![Unimatrix](https://img.shields.io/badge/unimatrix%20-%23000000.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/will8211/unimatrix)|Every cool and customizable, the only drawback is that it's not widely available|
+
+### Applications (GUI)
+#### Files
+##### Terminal emulator
 |Name|Support fonts ligatures|Weight|Customizable|Description|
 |-:|:-:|:-:|:-:|:-|
 |1 [![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Yes|Semi bloat|Easy|It has everything i need but also has a lot of features that conflict with my [terminal multiplexer](#terminal-multiplexer) (which can be easily disabled). Kitty is easy to configure, strip down to make it run faster, even faster than Alacritty in some cases|
@@ -74,7 +121,7 @@
 |[![ST](https://img.shields.io/badge/st%20-%23222222.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. Looking forward to [InstantOS ST](https://github.com/instantOS/st-instantos)|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Light|Meh|Meh, i might prefer ST over URXVT|
 
-#### Files manager
+##### Files manager
 |Name|UI|Weight|Description|
 |-:|:-:|:-:|:-|
 |1 [![Coreutils](https://img.shields.io/badge/coreutils%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/coreutils/coreutils.html)|CLI|Minimalism|`cd`, `cp`, `mv` around make you look like you're doing some hardcore *hackerman* activity|
@@ -84,27 +131,27 @@
 |[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)|TUI|Bloat|Takes a lot of time to config and still dissatisfied|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|GUI (XFCE)|Meh|Not as clean and functional as Nemo, don't have undo and other|
 
-#### Image viewer
+##### Image viewer
 |Name|Weight|Customizable|Description|
 |-:|:-:|:-:|:-|
 |1 [![IMV](https://img.shields.io/badge/imv%20-%23000000.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/eXeC64/imv)|Light|Easy|Extremely customizable and minimalistic, it also supports Wayland natively|
 |[![SXIV](https://img.shields.io/badge/sxiv%20-%23222222.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/muennich/sxiv)|Light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more|
 |[![FEH](https://img.shields.io/badge/feh%20-%23CA022E.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://feh.finalrewind.org)|Meh|Meh|Meh|
 
-#### Media player
+##### Media player
 |Name|Weight|Description|
 |-:|:-:|:-|
 |1 [![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io)|Light|It's play video, that is all i need|
 |[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)|Bloat|Customizable and have a lot of features but the default clutter|
 
-#### Web browser
+##### Web browser
 |Name|Conscience|Customizable|Privacy|Privacy by default|Web dev tools|Description|
 |-:|:-:|:-:|:-:|:-:|:-:|:-|
 |1 [![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [Flexible](https://www.reddit.com/r/FirefoxCSS)|[Good](https://www.privacytools.io/browsers)|Meh|[Good](https://developer.mozilla.org/en-US/docs/Tools)|It took a bit to configure, after that Firefox become perfection|
 |[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|Meh (tamed evil)|Meh|Meh|Good|[Meh](https://developers.google.com/web/tools/chrome-devtools)|It's a chromium based browser. Good: almost everyone uses chromium based browser. Bad: Google try to manipulate the internet industry with it proprietary technology, bad! very bad!. More info [here](https://www.maketecheasier.com/why-so-many-chromium-based-browsers)|
 
-### Edit
-#### Text editor
+#### Edit
+##### Text editor
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-:|:-:|:-:|:-:|:-:|:-|
 |1 [![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular|
@@ -115,7 +162,7 @@
 |[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|GUI|Meh|Meh|Booting up very fast, (often pop up asking you to buy license)|
 |[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad-plus-plus&logoColor=FFFFFF)](https://notepad-plus-plus.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
 
-#### Image editor
+##### Image editor
 |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
 |-:|:-:|:-:|:-:|:-:|:-|
 |1 [![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Best|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org) and less clutter than Krita). It's a pretty good image manipulation. GIMP is also using GTK so it looks good with my OS rice|
@@ -125,17 +172,17 @@
 |[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|Meh|Best|Meh|Good|Best alternative to Photoshop|
 |[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Evil|Good|Meh|Good|I use (crack) Photoshop longer than any other image editor. It was heavy, laggy and crash all the time. Then i switched to Affinity Photo and my life got better|
 
-#### Motion graphics
+##### Motion graphics
 ###### + 3D modeling + Video editor
 [![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)
 - Blender can create 3D motion graphics and 2D animation
 - It's a great 3D modeling tool for creating game asset
 - Can use as a hardcore video editor (Yes, i know what you're thinking)
 
-#### Game engine
+##### Game engine
 |Name|Conscience|2D|3D|Weight|Description|
 |-:|:-:|:-:|:-:|:-:|:-|
 |1 [![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Semi meh|Very light|Godot is the fastest growing game engine. It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game. Godot is also free so give it a try first|
 |[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)|Meh|Good|Very meh|Light|GameMaker 2D is alright, just don't think about making a 3D game with it|
 |[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game|
-|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version|****
+|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version|
