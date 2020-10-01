@@ -85,8 +85,8 @@
 |[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)||Bloat|Customizable and have a lot of features but the default clutter|
 
 #### Web browser
-|Name|State|Description|
-|-:|:-:|:-|
+|Name|State|Conscience|Customizable|Privacy by default|Privacy after setting|Web dev tools|Description|
+|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
 |[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new)|Primary||
 |[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|||
 
@@ -106,7 +106,7 @@
 |Name|State|Conscience|Manipulate|Drawing|Pixel art|Description|
 |-:|:-:|:-:|:-:|:-:|:-:|:-|
 |[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|Primary|FOSS|Good|Meh|Best|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org) and less clutter than Krita). It's a pretty good image manipulation. GIMP is also using GTK so it looks good with my OS rice|
-|[![Figma](https://img.shields.io/badge/figma%20-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=FFFFFF)](https://www.figma.com)|Secondary|Meh|---|---|---|Vector editor for web dev|
+|[![Figma](https://img.shields.io/badge/figma%20-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=FFFFFF)](https://www.figma.com)|Secondary|Meh|---|---|---|Vector editor for web dev. Looking forward to [Akira](https://github.com/akiraux/Akira)|
 |[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)||FOSS|Meh|Best|Good|If someone asks me what drawing software they should use, i will recommend Krita. It is highly customizable/extensible. Krita focuses a lot on drawing but is not perfect for manipulating images|
 |[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)||Meh|Good|Meh|Good|Image editor but it's a web app, this is my first image editor that i use (other than MS paint), it used to have fewer ads than the last time i check|
 |[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)||Meh|Best|Meh|Good|Best alternative to Photoshop|
