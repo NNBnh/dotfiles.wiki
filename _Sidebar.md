@@ -3,6 +3,8 @@
 <p align="center"><img width="50%" src="https://github.com/NNBnh/dots/blob/master/logo.png"></p>
 
 # [Home](https://github.com/NNBnh/dots/wiki)
+## [Gallery](gallery)
+
 ## Blogs
 - [Q&A](qna)
 - [WH.I.CH](which)
