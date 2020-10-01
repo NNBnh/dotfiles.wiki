@@ -85,10 +85,10 @@
 |[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)||Bloat|Customizable and have a lot of features but the default clutter|
 
 #### Web browser
-|Name|State|Conscience|Customizable|Privacy by default|Privacy after setting|Web dev tools|Description|
+|Name|State|Conscience|Customizable|Privacy|Privacy by default|Web dev tools|Description|
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|:-|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new)|Primary||
-|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|||
+|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new)|Primary|FOSS|[Easy](https://color.firefox.com) and [Flexible](https://www.reddit.com/r/FirefoxCSS)|Good|Meh|[Good](https://developer.mozilla.org/en-US/docs/Tools)|
+|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)||Meh (tamed evil)|Meh|Meh|Good|[Meh](https://developers.google.com/web/tools/chrome-devtools)|
 
 ### Edit
 #### Text editor
