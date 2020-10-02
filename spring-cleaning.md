@@ -25,7 +25,7 @@ mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
 This is what my `$HOME` directory structure look like:
 
 ```
-~/
+~/              # 10 items (6 items + 4 junk)
 ├─ .cache/      # XDG_CACHE_HOME
 ├─ .config/     # XDG_CONFIG_HOME
 ├─ .local/      # 
@@ -47,5 +47,7 @@ This is what my `$HOME` directory structure look like:
 
 ## Credit
 Special thanks to:
-- [Artwork](https://www.pixiv.net/en/artworks/68363139) by [いのふとん](https://www.pixiv.net/en/users/3605217)
-- by
+- [XDG Base Directory](https://wiki.archlinux.org/index.php/XDG_Base_Directory) and [XDG user directories](https://wiki.archlinux.org/index.php/XDG_user_directories) from [Arch Linux wiki](https://wiki.archlinux.org)
+- [Spring Cleaning your Home! (~/, That is...)](https://youtu.be/yy8RoDSdhIQ) by [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA)
+- [Declutter Your Home Directory With The XDG Base Directory](https://youtu.be/tnspdGZGEPE) by [Brodie Robertson](https://www.youtube.com/channel/UCld68syR8Wi-GY_n4CaoJGA)
+- Artwork [甘味部](https://www.pixiv.net/en/artworks/68363139) by [いのふとん](https://www.pixiv.net/en/users/3605217) ([here is the pixel perfect version](http://pndsndn.blog79.fc2.com/blog-entry-207.html))
