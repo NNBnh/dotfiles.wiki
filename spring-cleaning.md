@@ -5,15 +5,24 @@
 
 ## About
 
+> This is the ultimate test of **minimalism**.
+
+After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA)'s video [Spring Cleaning your Home! (~/, That is...)](https://youtu.be/yy8RoDSdhIQ), i decided to clean up my ugly messy `$HOME` that have over 50 items.
+
 ## Contents
-* [About](#about)
-* [Contents](#contents)
-* [Setup](#setup)
-* [Result](#eesult)
-* [Credit](#credit)
+- [About](#about)
+- [Contents](#contents)
+- [Setup](#setup)
+  - [Environment variables](#environment-variables)
+  - [Remove junks](#remove-junks)
+- [Result](#result)
+- [Credit](#credit)
 
 ## Setup
-[Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env)
+### Environment variables
+My method involves around export environment variables with a separate file [`env`](https://github.com/NNBnh/dots/blob/master/home/.config/env) so the variables will be set on any shell that the system start with:
+
+###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env) script for more information and explanations.
 
 [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup#L40)
 
@@ -25,24 +34,24 @@ mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
 This is what my `$HOME` directory structure look like:
 
 ```
-~/              # 10 items (6 items + 4 junk)
-├─ .cache/      # XDG_CACHE_HOME
-├─ .config/     # XDG_CONFIG_HOME
-├─ .local/      # 
-│  ├─ bin       # PATH, store script files
-│  └─ share     # XDG_DATA_HOME
+~/                # 10 items (6 items + 4 junk)
+├─ .cache/        # XDG_CACHE_HOME
+├─ .config/       # XDG_CONFIG_HOME
+├─ .local/
+│  ├─ share       # XDG_DATA_HOME
+│  └─ bin         # PATH (store script files)
 │
-├─ data/ -> ... # Symlink to the Datas partition
-│  ├─ doc       # Documents and work related
-│  ├─ media     # Images and videos then categorize it by topic
-│  └─ music     # Music library
-├─ dots/        # Dotfiles
-├─ test/        # This is where i clone git repo, download files and other...
+├─ dots/          # Dotfiles
+├─ test/          # This is where i clone git repo, download files and other...
+├─ data/  -> ...  # Symlink to the Datas partition
+│  ├─ doc         # Documents and work related
+│  ├─ media       # Images and videos then categorize it by topic
+│  └─ music       # Music library
 │
-├─ .dbus/       # Hardcoded
-├─ .mozilla/    # Hardcoded
-├─ .gnupg/      # TODO/FIXME
-└─ .Xauthority  # TODO/FIXME
+├─ .dbus/         # Hardcoded :(
+├─ .mozilla/      # Hardcoded :(
+├─ .gnupg/        # TODO/FIXME
+└─ .Xauthority    # TODO/FIXME
 ```
 
 ## Credit
