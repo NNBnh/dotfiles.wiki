@@ -146,7 +146,7 @@ This is what my `$HOME` directory structure look like:
 │
 ├─ dots/
 ├─ test/
-├─ data/  -> ...
+├─ dt/
 │
 ├─ .dbus/       # Hardcoded :(
 ├─ .mozilla/    # Hardcoded :((
