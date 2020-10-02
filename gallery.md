@@ -1,4 +1,4 @@
-<h1 align="center"><i>Gallery</i></h1>
+<h1 align="center">Gallery</h1>
 <p align="center"><i>Nice</i></p>
 
 ## 14/7/2020
