@@ -14,6 +14,7 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 - [Contents](#contents)
 - [Setup](#setup)
   - [Directory structure](#directory-structure)
+  - [Naming](#naming)
   - [XDG base directory](#xdg-base-directory)
   - [Remove junks](#remove-junks)
 - [Result](#result)
@@ -21,7 +22,34 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 
 ## Setup
 ### Directory structure
-\#TODO
+
+```
+~/
+├─ .cache/      # XDG_CACHE_HOME
+├─ .config/     # XDG_CONFIG_HOME
+├─ .local/
+│  ├─ share/    # XDG_DATA_HOME
+│  └─ bin/      # PATH (store script files)
+│
+├─ dots/        # Dotfiles
+├─ test/        # This is where i clone git repo, download files and other...
+└─ dt/  -> ...  # Symlink to the Data partition
+   ├─ doc/      # Documents and work related
+   ├─ media/    # Images and videos then categorize it by topic
+   └─ music/    # Music library
+```
+
+### Naming
+Naming common access directories shooter with no capital letter make it easier to type, you don't have to hold <kbd>Shift</kbd> at the start of press <kbd>Tab</kbd> to quickly extend it with your pinky:
+
+|Old|Keys press|New|Keys press|
+|:-|:-:|:-|:-:|
+|`Dotfiles`|8|`dots`|4|
+|`Desktop`|7|`test`|4|
+|`Data`|4|`dt`|2|
+|`Documents`|9|`doc`|3|
+|`Images` + `Videos`|6|`media`|5|
+|`Musics`|6|`music`|5|
 
 ### XDG base directory
 From [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html):
@@ -34,12 +62,15 @@ From [XDG Base Directory Specification](https://specifications.freedesktop.org/b
 > - There is a single base directory relative to which user-specific non-essential (cached) data should be written. This directory is defined by the environment variable `$XDG_CACHE_HOME`.
 
 This method involves around export environment variables with a separate file [`env`](https://github.com/NNBnh/dots/blob/master/home/.config/env) so the variables will be set on any shell that the system start with:
+- First set the [user directories](https://wiki.archlinux.org/index.php/XDG_Base_Directory#User_directories):
 
 ```sh
 export XDG_CONFIG_HOME="$HOME/.config"
 export XDG_CACHE_HOME="$HOME/.cache"
 export XDG_DATA_HOME="$HOME/.local/share"
 ```
+
+- Then group all these directories into `test`. The reason is that if somehow my system has malware, it usually checks these directories, to counter this I move all these folders to another partition then turn `test` into a placeholder:
 
 ```sh
 export XDG_DESKTOP_DIR="$HOME/test"
@@ -51,6 +82,8 @@ export XDG_PUBLICSHARE_DIR="$XDG_DESKTOP_DIR"
 export XDG_TEMPLATES_DIR="$XDG_DESKTOP_DIR"
 export XDG_VIDEOS_DIR="$XDG_DESKTOP_DIR"
 ```
+
+- For applications and other just take a look at [this list](https://wiki.archlinux.org/index.php/XDG_Base_Directory#Support) and do as they said:
 
 ```sh
 export XINITRC="$XDG_CONFIG_HOME/X11/xinitrc"
@@ -64,9 +97,7 @@ export GTK_RC_FILES="$XDG_CONFIG_HOME/gtk-1.0/gtkrc"
 export GTK2_RC_FILES="$XDG_CONFIG_HOME/gtk-2.0/gtkrc"
 ```
 
-```sh
-export PATH="$PATH:$HOME/.local/bin"
-```
+- Sometimes such as `git`, you have to make a directory or a file in the XDG base directory to make it work:
 
 ```sh
 mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
@@ -75,6 +106,21 @@ mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
 ###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env) for more information and explanations.
 
 ### Remove junks
+Final remove those junks that got left behind:
+
+```sh
+rm $HOME/.ICEauthority
+rm $HOME/.bash_history
+rm $HOME/.bash_logout
+rm $HOME/.bash_profile
+rm $HOME/.bashrc # Remove if you use other shell
+rm $HOME/.inputrc
+rm $HOME/.xinitrc
+rm $HOME/.xsession
+rm $HOME/.xsession-errors
+```
+
+- Move everything in `Desktop`, `Documents`, `Downloads`, ... to`test`:
 
 ```sh
 mv --interactive $HOME/Desktop   $HOME/test
@@ -87,42 +133,25 @@ mv --interactive $HOME/Templates $HOME/test
 mv --interactive $HOME/Videos    $HOME/test
 ```
 
-```sh
-rm $HOME/.ICEauthority
-rm $HOME/.bash_history
-rm $HOME/.bash_logout
-rm $HOME/.bash_profile
-rm $HOME/.bashrc
-rm $HOME/.inputrc
-rm $HOME/.xinitrc
-rm $HOME/.xsession
-rm $HOME/.xsession-errors
-```
-
 ###### See my [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup#L40) for more information and explanations.
 
 ## Result
 This is what my `$HOME` directory structure look like:
 
 ```
-~/                # 10 items (6 items + 4 junk)
-├─ .cache/        # XDG_CACHE_HOME
-├─ .config/       # XDG_CONFIG_HOME
+~/ # 10 items (3 XDG, 3 items, 4 junk)
+├─ .cache/
+├─ .config/
 ├─ .local/
-│  ├─ share       # XDG_DATA_HOME
-│  └─ bin         # PATH (store script files)
 │
-├─ dots/          # Dotfiles
-├─ test/          # This is where i clone git repo, download files and other...
-├─ data/  -> ...  # Symlink to the Datas partition
-│  ├─ doc         # Documents and work related
-│  ├─ media       # Images and videos then categorize it by topic
-│  └─ music       # Music library
+├─ dots/
+├─ test/
+├─ data/  -> ...
 │
-├─ .dbus/         # Hardcoded :(
-├─ .mozilla/      # Hardcoded :(
-├─ .gnupg/        # TODO/FIXME
-└─ .Xauthority    # TODO/FIXME
+├─ .dbus/       # Hardcoded :(
+├─ .mozilla/    # Hardcoded :((
+├─ .gnupg/      # TODO/FIXME
+└─ .Xauthority  # TODO/FIXME
 ```
 
 ## Credit
