@@ -13,22 +13,93 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 - [About](#about)
 - [Contents](#contents)
 - [Setup](#setup)
-  - [Environment variables](#environment-variables)
+  - [Directory structure](#directory-structure)
+  - [XDG base directory](#xdg-base-directory)
   - [Remove junks](#remove-junks)
 - [Result](#result)
 - [Credit](#credit)
 
 ## Setup
-### Environment variables
-My method involves around export environment variables with a separate file [`env`](https://github.com/NNBnh/dots/blob/master/home/.config/env) so the variables will be set on any shell that the system start with:
+### Directory structure
+\#TODO
 
-###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env) script for more information and explanations.
+### XDG base directory
+From [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html):
 
-[Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup#L40)
+> Various specifications specify files and file formats. This specification defines where these files should be looked for by defining one or more base directories relative to which files should be located.
+
+> The XDG Base Directory Specification is based on the following concepts:
+> - There is a single base directory relative to which user-specific data files should be written. This directory is defined by the environment variable `$XDG_DATA_HOME`.
+> - There is a single base directory relative to which user-specific configuration files should be written. This directory is defined by the environment variable `$XDG_CONFIG_HOME`.
+> - There is a single base directory relative to which user-specific non-essential (cached) data should be written. This directory is defined by the environment variable `$XDG_CACHE_HOME`.
+
+This method involves around export environment variables with a separate file [`env`](https://github.com/NNBnh/dots/blob/master/home/.config/env) so the variables will be set on any shell that the system start with:
+
+```sh
+export XDG_CONFIG_HOME="$HOME/.config"
+export XDG_CACHE_HOME="$HOME/.cache"
+export XDG_DATA_HOME="$HOME/.local/share"
+```
+
+```sh
+export XDG_DESKTOP_DIR="$HOME/test"
+export XDG_DOCUMENTS_DIR="$XDG_DESKTOP_DIR"
+export XDG_DOWNLOAD_DIR="$XDG_DESKTOP_DIR"
+export XDG_MUSIC_DIR="$XDG_DESKTOP_DIR"
+export XDG_PICTURES_DIR="$XDG_DESKTOP_DIR"
+export XDG_PUBLICSHARE_DIR="$XDG_DESKTOP_DIR"
+export XDG_TEMPLATES_DIR="$XDG_DESKTOP_DIR"
+export XDG_VIDEOS_DIR="$XDG_DESKTOP_DIR"
+```
+
+```sh
+export XINITRC="$XDG_CONFIG_HOME/X11/xinitrc"
+export XSERVERRC="$XDG_CONFIG_HOME/X11/xserverrc"
+export ICEAUTHORITY="$XDG_CACHE_HOME/ICEauthority"
+export INPUTRC="$XDG_CONFIG_HOME/readline/inputrc"
+export GNUPGHOME="$XDG_DATA_HOME/gnupg"
+export HISTFILE="$XDG_DATA_HOME/bash/history"
+export CARGO_HOME="$XDG_DATA_HOME/cargo"
+export GTK_RC_FILES="$XDG_CONFIG_HOME/gtk-1.0/gtkrc"
+export GTK2_RC_FILES="$XDG_CONFIG_HOME/gtk-2.0/gtkrc"
+```
+
+```sh
+export PATH="$PATH:$HOME/.local/bin"
+```
 
 ```sh
 mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
 ```
+
+###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env) for more information and explanations.
+
+### Remove junks
+
+```sh
+mv --interactive $HOME/Desktop   $HOME/test
+mv --interactive $HOME/Documents $HOME/test
+mv --interactive $HOME/Downloads $HOME/test
+mv --interactive $HOME/Music     $HOME/test
+mv --interactive $HOME/Pictures  $HOME/test
+mv --interactive $HOME/Public    $HOME/test
+mv --interactive $HOME/Templates $HOME/test
+mv --interactive $HOME/Videos    $HOME/test
+```
+
+```sh
+rm $HOME/.ICEauthority
+rm $HOME/.bash_history
+rm $HOME/.bash_logout
+rm $HOME/.bash_profile
+rm $HOME/.bashrc
+rm $HOME/.inputrc
+rm $HOME/.xinitrc
+rm $HOME/.xsession
+rm $HOME/.xsession-errors
+```
+
+###### See my [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup#L40) for more information and explanations.
 
 ## Result
 This is what my `$HOME` directory structure look like:
