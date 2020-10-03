@@ -33,7 +33,7 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 │
 ├─ dots/        # Dotfiles
 ├─ test/        # This is where i clone git repo, download files and other...
-└─ dt/  -> ...  # Symlink to the Data partition
+└─ da/  -> ...  # Symlink to the Data partition
    ├─ doc/      # Documents and work related
    ├─ media/    # Images and videos then categorize it by topic
    └─ music/    # Music library
@@ -46,7 +46,7 @@ Naming common access directories shooter with no capital letter make it easier t
 |:-|:-:|:-|:-:|
 |`Dotfiles`|8|`dots`|4|
 |`Desktop`|7|`test`|4|
-|`Data`|4|`dt`|2|
+|`Data`|4|`da`|2|
 |`Documents`|9|`doc`|3|
 |`Images` + `Videos`|6|`media`|5|
 |`Musics`|6|`music`|5|
@@ -146,12 +146,13 @@ This is what my `$HOME` directory structure look like:
 │
 ├─ dots/
 ├─ test/
-├─ dt/
+├─ da/
 │
-├─ .dbus/       # Hardcoded :(
-├─ .mozilla/    # Hardcoded :((
-├─ .gnupg/      # TODO/FIXME
-└─ .Xauthority  # TODO/FIXME
+├─ .dbus/         # Hardcoded :(
+├─ .mozilla/      # Hardcoded :((
+├─ .gnupg/        # TODO/FIXME
+├─ .ICEauthority  # TODO/FIXME
+└─ .Xauthority    # TODO/FIXME
 ```
 
 ## Credit
