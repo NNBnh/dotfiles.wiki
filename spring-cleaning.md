@@ -70,7 +70,7 @@ export XDG_CACHE_HOME="$HOME/.cache"
 export XDG_DATA_HOME="$HOME/.local/share"
 ```
 
-- Then group all these directories into `test`. The reason is that if somehow my system has malware, it usually checks these directories, to counter this I move all these folders to another partition then turn `test` into a placeholder:
+- Then group all these directories into `test`. The reason is that if somehow my system has malware, it usually checks these directories, to counter this I move all these folders to another partition (move data to another partition is very convenient if you often reinstall your OS) then turn `test` into a placeholder:
 
 ```sh
 export XDG_DESKTOP_DIR="$HOME/test"
@@ -133,7 +133,7 @@ mv --interactive $HOME/Templates $HOME/test
 mv --interactive $HOME/Videos    $HOME/test
 ```
 
-###### See my [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup#L40) for more information and explanations.
+###### See my [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup#L42) for more information and explanations.
 
 ## Result
 This is what my `$HOME` directory structure look like:
