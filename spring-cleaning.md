@@ -139,7 +139,7 @@ mv --interactive $HOME/Videos    $HOME/test
 This is what my `$HOME` directory structure look like:
 
 ```
-~/ # 10 items (3 XDG, 3 items, 4 junk)
+~/ # 10 items (3 XDG, 3 items, 5 junk)
 ├─ .cache/
 ├─ .config/
 ├─ .local/
