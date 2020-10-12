@@ -1,1 +1,133 @@
-\#TODO
+<h1 align="center">Become a <i>Hackerman</i></h1>
+<p align="center"><code>4E67 20 4E68 20 426E68</code></p>
+<p align="center"><a href="https://www.pixiv.net/en/artworks/68363139"><img width=25% src="https://i.kym-cdn.com/photos/images/newsfeed/001/176/251/4d7.png"></a></p>
+<h6 align="center">Artwork from <a href="https://knowyourmeme.com/memes/hackerman">this</a></h6>
+
+## About
+I am a fan of the hacker religion, my political standpoint is very similar to this quote i copy from the internet:
+
+> It’s less about technology for me, and more about religion (on hacking).
+
+## Contents
+- [About](#about)
+- [Contents](#contents)
+- [Print](#naming)
+  - [Naming](#naming)
+- [Advance](#advance)
+  - [Matrix](#matrix)
+  - [System monitor](#system-monitor)
+
+## Setup
+### Directory structure
+
+```
+~/
+├─ .cache/      # XDG_CACHE_HOME
+├─ .config/     # XDG_CONFIG_HOME
+├─ .local/
+│  ├─ share/    # XDG_DATA_HOME
+│  └─ bin/      # PATH (store script files)
+│
+├─ dots/        # Dotfiles
+├─ test/        # This is where i clone git repo, download files and other...
+└─ da/  -> ...  # Symlink to the Data partition
+   ├─ doc/      # Documents and work related
+   ├─ media/    # Images and videos then categorize it by topic
+   └─ music/    # Music library
+```
+
+### Naming
+Naming common access directories shooter with no capital letter make it easier to type, you don't have to hold <kbd>Shift</kbd> at the start of press <kbd>Tab</kbd> to quickly extend it with your pinky:
+
+|Old|Keys press|New|Keys press|
+|:-|:-:|:-|:-:|
+|`Dotfiles`|8|`dots`|4|
+|`Desktop`|7|`test`|4|
+|`Data`|4|`da`|2|
+|`Documents`|9|`doc`|3|
+|`Images` + `Videos`|6|`media`|5|
+|`Musics`|6|`music`|5|
+
+### XDG base directory
+From [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html):
+
+> Various specifications specify files and file formats. This specification defines where these files should be looked for by defining one or more base directories relative to which files should be located.
+
+> The XDG Base Directory Specification is based on the following concepts:
+> - There is a single base directory relative to which user-specific data files should be written. This directory is defined by the environment variable `$XDG_DATA_HOME`.
+> - There is a single base directory relative to which user-specific configuration files should be written. This directory is defined by the environment variable `$XDG_CONFIG_HOME`.
+> - There is a single base directory relative to which user-specific non-essential (cached) data should be written. This directory is defined by the environment variable `$XDG_CACHE_HOME`.
+
+This method involves around export environment variables with a separate file [`env`](https://github.com/NNBnh/dots/blob/master/home/.config/env) so the variables will be set on any shell that the system start with:
+- First set the [user directories](https://wiki.archlinux.org/index.php/XDG_Base_Directory#User_directories):
+
+```sh
+export XDG_CONFIG_HOME="$HOME/.config"
+export XDG_CACHE_HOME="$HOME/.cache"
+export XDG_DATA_HOME="$HOME/.local/share"
+```
+
+- Then group all these directories into `test`. The reason is that if somehow my system has malware, it usually checks these directories, to counter this I move all these folders to another partition (move data to another partition is very convenient if you often reinstall your OS) then turn `test` into a placeholder:
+
+```sh
+export XDG_DESKTOP_DIR="$HOME/test"
+export XDG_DOCUMENTS_DIR="$XDG_DESKTOP_DIR"
+export XDG_DOWNLOAD_DIR="$XDG_DESKTOP_DIR"
+export XDG_MUSIC_DIR="$XDG_DESKTOP_DIR"
+export XDG_PICTURES_DIR="$XDG_DESKTOP_DIR"
+export XDG_PUBLICSHARE_DIR="$XDG_DESKTOP_DIR"
+export XDG_TEMPLATES_DIR="$XDG_DESKTOP_DIR"
+export XDG_VIDEOS_DIR="$XDG_DESKTOP_DIR"
+```
+
+- For applications and other just take a look at [this list](https://wiki.archlinux.org/index.php/XDG_Base_Directory#Support) and do as they said:
+
+```sh
+export XINITRC="$XDG_CONFIG_HOME/X11/xinitrc"
+export XSERVERRC="$XDG_CONFIG_HOME/X11/xserverrc"
+export ICEAUTHORITY="$XDG_CACHE_HOME/ICEauthority"
+export INPUTRC="$XDG_CONFIG_HOME/readline/inputrc"
+export GNUPGHOME="$XDG_DATA_HOME/gnupg"
+export HISTFILE="$XDG_DATA_HOME/bash/history"
+export CARGO_HOME="$XDG_DATA_HOME/cargo"
+export GTK_RC_FILES="$XDG_CONFIG_HOME/gtk-1.0/gtkrc"
+export GTK2_RC_FILES="$XDG_CONFIG_HOME/gtk-2.0/gtkrc"
+```
+
+- Sometimes such as `git`, you have to make a directory or a file in the XDG base directory to make it work:
+
+```sh
+mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
+```
+
+###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env) for more information and explanations.
+
+### Remove junks
+Final remove those junks that got left behind:
+
+```sh
+rm $HOME/.ICEauthority
+rm $HOME/.bash_history
+rm $HOME/.bash_logout
+rm $HOME/.bash_profile
+rm $HOME/.bashrc # Remove if you use other shell
+rm $HOME/.inputrc
+rm $HOME/.xinitrc
+rm $HOME/.xsession
+rm $HOME/.xsession-errors
+```
+
+- Move everything in `Desktop`, `Documents`, `Downloads`, ... to`test`:
+
+```sh
+mv --interactive $HOME/Desktop   $HOME/test
+mv --interactive $HOME/Documents $HOME/test
+mv --interactive $HOME/Downloads $HOME/test
+mv --interactive $HOME/Music     $HOME/test
+mv --interactive $HOME/Pictures  $HOME/test
+mv --interactive $HOME/Public    $HOME/test
+mv --interactive $HOME/Templates $HOME/test
+mv --interactive $HOME/Videos    $HOME/test
+```
+
+###### See my [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup#L42) for more information and explanations.
