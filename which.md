@@ -61,7 +61,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![Debian](https://img.shields.io/badge/debian%20-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=FFFFFF)](https://www.debian.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Light|Unix, most stable|Flexible|Very very stable but a bit lacking in software compared to Arch and Void. It's not that bad, you'll still find most of the stuff you want but it lacks a lot of cool packages for an OS racer (you can still install it manually)|
 |[![Manjaro](https://img.shields.io/badge/manjaro%20-%2335BF5C.svg?style=for-the-badge&logo=manjaro&logoColor=FFFFFF)](https://manjaro.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Bloat|Unix, advance, addition|Flexible|Arch based distro a.k.a Arch for noob, recommend over Debian (and Debian based distro) if you are a thinker|
 |[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com) [![Pop!_OS](https://img.shields.io/badge/pop!__os%20-%23FAA41A.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](https://pop.system76.com) [![Elementary OS](https://img.shields.io/badge/elementary_os%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io) [![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org)|Meh|Bloat|Unix, most stable, addition|Flexible|Debian based distro a.k.a Debian for noob, recommend if you are not a thinker|
-|[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://ubuntu.com)|Evil|Very bloat|Unix, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker and an Apple fanboy/fangirl|
+|[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|Unix, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker and an Apple fanboy/fangirl|
 
 #### Font
 |Name|Aesthetic|Ligatures|Description|
@@ -76,9 +76,9 @@ Here is a list of software that I have experience and knowledge of, what i choos
 #### Shell
 |Name|POSIX Compliance|Syntax highlighting|Advance completion|Description|
 |-:|:-:|:-:|:-:|:-|
-|1 [![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://voidlinux.org)|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
-|2 [![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://youtu.be/YQfoyzQjAPc)|Yes|No|No|Legacy shell, it's handy to have|
-|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.archlinux.org)|Not fully|[With plugin](https://github.com/zsh-users/zsh-syntax-highlighting)|Very meh|Takes a lot of time to config and still dissatisfied|
+|1 [![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
+|2 [![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Yes|No|No|Legacy shell, it's handy to have|
+|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Zsh)|Not fully|[With plugin](https://github.com/zsh-users/zsh-syntax-highlighting)|Very meh|Takes a lot of time to config and still dissatisfied|
 |[![XONSH](https://img.shields.io/badge/xonsh%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|Buggy|
 
 ###### Advance completion: completion from man-page and other.
@@ -87,7 +87,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |Name|Weight|Description|
 |-:|:-:|:-|
 |1[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Minimalism|Terminal sessions is all i need, everything else is the job of the window manager|
-|[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For GNU fan|
+|[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For noob|
 
@@ -98,6 +98,12 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![Gotop](https://img.shields.io/badge/gotop%20-%23C1392B.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/xxxserxxx/gotop)|Clean and *gamer* looking|
 |[![Bpytop](https://img.shields.io/badge/bpytop%20-%23FFA50A.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/aristocratos/bpytop)|Style and *Hackerman* looking but a bit clutter|
 |[![Htop](https://img.shields.io/badge/htop%20-%2330B0C0.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://htop.dev)|Meh, Glances is better|
+
+#### Transfers data with server tool
+|Name|Description|
+|-:|:-|
+|1 [![CURL](https://img.shields.io/badge/curl%20-%23073551.svg?style=for-the-badge&logo=curl&logoColor=FFFFFF)](https://curl.haxx.se)|Good to `curl` from the intenet|
+|[![Wget](https://img.shields.io/badge/wget%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/wget)|For [GNU](https://www.gnu.org) fan|
 
 #### Text banner generator
 |Name|Description|
