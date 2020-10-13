@@ -1,6 +1,6 @@
 <h1 align="center">Become a <i>Hackerman</i></h1>
 <p align="center"><code>4E67 20 4E68 20 426E68</code></p>
-<p align="center"><a href="https://www.pixiv.net/en/artworks/68363139"><img width="50%" src="https://i.kym-cdn.com/photos/images/newsfeed/001/176/251/4d7.png"></a></p>
+<p align="center"><a href="https://knowyourmeme.com/memes/hackerman"><img width="50%" src="https://i.kym-cdn.com/photos/images/newsfeed/001/176/251/4d7.png"></a></p>
 <h6 align="center">Artwork from <a href="https://knowyourmeme.com/memes/hackerman">this</a></h6>
 
 ## About
@@ -96,5 +96,3 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 > then starting a decryption sequence to reveal the original plain-text characters.
 >
 > ![NMS](http://www.brianbarto.info/extern/images/nms/nms.gif)
-
-###### See my [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman) for more information and explanations.
