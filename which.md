@@ -1,5 +1,6 @@
 <h1 align="center"><u>Wh</u>y <u>I</u> <u>Ch</u>oose</h1>
 <p align="center"><i>Why ~ ?</i></p>
+<p align="center"><img src="https://media.giphy.com/media/8lQyyys3SGBoUUxrUp/giphy.gif"></p>
 
 ## About
 People may ask:
@@ -25,6 +26,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
     - [Shell](#shell)
     - [Terminal multiplexers](#terminal-multiplexers)
     - [System monitor](#system-monitor)
+    - [Transfers data with server tool](#transfers-data-with-server-tool)
     - [Text banner generator](#text-banner-generator)
     - [Matrix](#matrix)
   - [Applications (GUI)](#applications-gui)
