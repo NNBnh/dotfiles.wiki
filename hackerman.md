@@ -1,6 +1,6 @@
 <h1 align="center">Become a <i>Hackerman</i></h1>
 <p align="center"><code>4E67 20 4E68 20 426E68</code></p>
-<p align="center"><a href="https://www.pixiv.net/en/artworks/68363139"><img width=25% src="https://i.kym-cdn.com/photos/images/newsfeed/001/176/251/4d7.png"></a></p>
+<p align="center"><a href="https://www.pixiv.net/en/artworks/68363139"><img width="50%" src="https://i.kym-cdn.com/photos/images/newsfeed/001/176/251/4d7.png"></a></p>
 <h6 align="center">Artwork from <a href="https://knowyourmeme.com/memes/hackerman">this</a></h6>
 
 ## About
@@ -8,126 +8,93 @@ I am a fan of the hacker religion, my political standpoint is very similar to th
 
 > It’s less about technology for me, and more about religion (on hacking).
 
+This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman):
+
 ## Contents
 - [About](#about)
 - [Contents](#contents)
-- [Print](#naming)
-  - [Naming](#naming)
-- [Advance](#advance)
-  - [Matrix](#matrix)
-  - [System monitor](#system-monitor)
+- [Usage](#usage)
+  - [Print](#naming)
+  - [Advance](#advance)
+  - [Effect](#effect)
 
-## Setup
-### Directory structure
+## Usage
 
 ```
-~/
-├─ .cache/      # XDG_CACHE_HOME
-├─ .config/     # XDG_CONFIG_HOME
-├─ .local/
-│  ├─ share/    # XDG_DATA_HOME
-│  └─ bin/      # PATH (store script files)
-│
-├─ dots/        # Dotfiles
-├─ test/        # This is where i clone git repo, download files and other...
-└─ da/  -> ...  # Symlink to the Data partition
-   ├─ doc/      # Documents and work related
-   ├─ media/    # Images and videos then categorize it by topic
-   └─ music/    # Music library
+hackerman [ACTION] (EFFECT)
 ```
 
-### Naming
-Naming common access directories shooter with no capital letter make it easier to type, you don't have to hold <kbd>Shift</kbd> at the start of press <kbd>Tab</kbd> to quickly extend it with your pinky:
+### Print
+|Name|Package|Alternative packages|Description|
+|-|-|-|-|
+|Figlet|[`figlet`](http://www.figlet.org)|[`toilet`](https://github.com/cacalabs/toilet)||
+|Unicode arts||||
+|Curl|`curl`|`wget`||
 
-|Old|Keys press|New|Keys press|
-|:-|:-:|:-|:-:|
-|`Dotfiles`|8|`dots`|4|
-|`Desktop`|7|`test`|4|
-|`Data`|4|`da`|2|
-|`Documents`|9|`doc`|3|
-|`Images` + `Videos`|6|`media`|5|
-|`Musics`|6|`music`|5|
+### Advance
+|Name|Command|Package|Alternative packages|Description|
+|-|-|-|-|-|
+|Matrix|`m\|matrix`|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|[`unimatrix`](https://github.com/will8211/unimatrix)||
+|System monitor|`i\|info\|system`|[`glances`](https://nicolargo.github.io/glances)|[`gotop`](https://github.com/xxxserxxx/gotop),[`htop`](https://htop.dev),...||
+|[Rick roll](https://github.com/keroserene/rickrollrc)|`r\|run\|rick`|`curl`,`bash`|`wget`,`bash`||
+|Sneakers|`S\|sneakers`|[`nms`](https://github.com/bartobri/no-more-secrets)|||
 
-### XDG base directory
-From [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html):
+> **CMatrix**
+>
+> CMatrix is based on the screensaver from The Matrix website. It shows text
+> flying in and out in a terminal like as seen in "The Matrix" movie. It can
+> scroll lines all at the same rate or asynchronously and at a user-defined
+> speed.
+>
+> ![CMatrix](https://raw.githubusercontent.com/abishekvashok/cmatrix/master/data/img/capture_orig.gif)
 
-> Various specifications specify files and file formats. This specification defines where these files should be looked for by defining one or more base directories relative to which files should be located.
+- **System monitor**:
 
-> The XDG Base Directory Specification is based on the following concepts:
-> - There is a single base directory relative to which user-specific data files should be written. This directory is defined by the environment variable `$XDG_DATA_HOME`.
-> - There is a single base directory relative to which user-specific configuration files should be written. This directory is defined by the environment variable `$XDG_CONFIG_HOME`.
-> - There is a single base directory relative to which user-specific non-essential (cached) data should be written. This directory is defined by the environment variable `$XDG_CACHE_HOME`.
+> ![Glances](https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/glances-summary.png)
 
-This method involves around export environment variables with a separate file [`env`](https://github.com/NNBnh/dots/blob/master/home/.config/env) so the variables will be set on any shell that the system start with:
-- First set the [user directories](https://wiki.archlinux.org/index.php/XDG_Base_Directory#User_directories):
+- **Rick roll**:
 
-```sh
-export XDG_CONFIG_HOME="$HOME/.config"
-export XDG_CACHE_HOME="$HOME/.cache"
-export XDG_DATA_HOME="$HOME/.local/share"
-```
+> **rickrollrc**
+>
+> Bash script which [rickrolls](http://en.wikipedia.org/wiki/Rickrolling) your
+> terminal by playing Rick Astley’s “Never Gonna Give You Up” with ANSI 256-color
+> coded UTF-8 characters + audio (if available).
+>
+> ![Rickroll in XTerm](http://i.imgur.com/ZAsQWtP.png)
+> ![Rickroll in Mac](http://i.imgur.com/yDLaZna.png)
 
-- Then group all these directories into `test`. The reason is that if somehow my system has malware, it usually checks these directories, to counter this I move all these folders to another partition (move data to another partition is very convenient if you often reinstall your OS) then turn `test` into a placeholder:
+- **Sneakers**:
 
-```sh
-export XDG_DESKTOP_DIR="$HOME/test"
-export XDG_DOCUMENTS_DIR="$XDG_DESKTOP_DIR"
-export XDG_DOWNLOAD_DIR="$XDG_DESKTOP_DIR"
-export XDG_MUSIC_DIR="$XDG_DESKTOP_DIR"
-export XDG_PICTURES_DIR="$XDG_DESKTOP_DIR"
-export XDG_PUBLICSHARE_DIR="$XDG_DESKTOP_DIR"
-export XDG_TEMPLATES_DIR="$XDG_DESKTOP_DIR"
-export XDG_VIDEOS_DIR="$XDG_DESKTOP_DIR"
-```
+> Included in this project is a program called `sneakers` that recreates
+> what we see in the above movie clip. Note that this program requires the
+> user to select one of the menu options before it terminates.
+>
+> ![Sneakers](http://www.brianbarto.info/extern/images/nms/sneakers.gif)
 
-- For applications and other just take a look at [this list](https://wiki.archlinux.org/index.php/XDG_Base_Directory#Support) and do as they said:
+### Effect
+|Name|Command|Package|Description|
+|-|-|-|-|
+|Rainbow|`r\|l\|rainbow\|lolcat`|[`lolcat`](https://github.com/busyloop/lolcat)|Make output rainbow|
+|Decrypt|`d\|n\|decrypt\|nms`|[`nms`](https://github.com/bartobri/no-more-secrets)|Decrypting output|
 
-```sh
-export XINITRC="$XDG_CONFIG_HOME/X11/xinitrc"
-export XSERVERRC="$XDG_CONFIG_HOME/X11/xserverrc"
-export ICEAUTHORITY="$XDG_CACHE_HOME/ICEauthority"
-export INPUTRC="$XDG_CONFIG_HOME/readline/inputrc"
-export GNUPGHOME="$XDG_DATA_HOME/gnupg"
-export HISTFILE="$XDG_DATA_HOME/bash/history"
-export CARGO_HOME="$XDG_DATA_HOME/cargo"
-export GTK_RC_FILES="$XDG_CONFIG_HOME/gtk-1.0/gtkrc"
-export GTK2_RC_FILES="$XDG_CONFIG_HOME/gtk-2.0/gtkrc"
-```
+- **Rainbow**:
 
-- Sometimes such as `git`, you have to make a directory or a file in the XDG base directory to make it work:
+> **Rainbows and unicorns!**
+>
+> ![LOLcat](https://github.com/busyloop/lolcat/raw/master/ass/screenshot.png)
 
-```sh
-mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
-```
+- **Decrypt**:
 
-###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env) for more information and explanations.
+> **No More Secrets**
+>
+> This project provides a command line tool called `nms` that recreates the
+> famous data decryption effect seen on screen in the 1992 hacker movie Sneakers.
+> For reference, you can see this effect at 0:35 in [this movie clip](https://www.youtube.com/watch?v=F5bAa6gFvLs&t=35).
+>
+> This command works on piped data. Pipe any ASCII or UTF-8 text to `nms`,
+> and it will apply the Hollywood effect, initially showing encrypted data,
+> then starting a decryption sequence to reveal the original plain-text characters.
+>
+> ![NMS](http://www.brianbarto.info/extern/images/nms/nms.gif)
 
-### Remove junks
-Final remove those junks that got left behind:
-
-```sh
-rm $HOME/.ICEauthority
-rm $HOME/.bash_history
-rm $HOME/.bash_logout
-rm $HOME/.bash_profile
-rm $HOME/.bashrc # Remove if you use other shell
-rm $HOME/.inputrc
-rm $HOME/.xinitrc
-rm $HOME/.xsession
-rm $HOME/.xsession-errors
-```
-
-- Move everything in `Desktop`, `Documents`, `Downloads`, ... to`test`:
-
-```sh
-mv --interactive $HOME/Desktop   $HOME/test
-mv --interactive $HOME/Documents $HOME/test
-mv --interactive $HOME/Downloads $HOME/test
-mv --interactive $HOME/Music     $HOME/test
-mv --interactive $HOME/Pictures  $HOME/test
-mv --interactive $HOME/Public    $HOME/test
-mv --interactive $HOME/Templates $HOME/test
-mv --interactive $HOME/Videos    $HOME/test
-```
-
-###### See my [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup#L42) for more information and explanations.
+###### See my [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman) for more information and explanations.
