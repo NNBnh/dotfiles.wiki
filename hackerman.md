@@ -21,7 +21,7 @@ This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blo
 ## Usage
 
 ```
-hackerman [ACTION] (EFFECT)
+hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 ```
 
 ### Print
@@ -29,15 +29,15 @@ hackerman [ACTION] (EFFECT)
 |-|-|-|-|
 |Figlet|[`figlet`](http://www.figlet.org)|[`toilet`](https://github.com/cacalabs/toilet)||
 |Unicode arts||||
-|Curl|`curl`|`wget`||
+|Curl|[`curl`](https://curl.haxx.se)|[`wget`](https://www.gnu.org/software/wget)||
 
 ### Advance
 |Name|Command|Package|Alternative packages|Description|
 |-|-|-|-|-|
-|Matrix|`m\|matrix`|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|[`unimatrix`](https://github.com/will8211/unimatrix)||
-|System monitor|`i\|info\|system`|[`glances`](https://nicolargo.github.io/glances)|[`gotop`](https://github.com/xxxserxxx/gotop),[`htop`](https://htop.dev),...||
-|[Rick roll](https://github.com/keroserene/rickrollrc)|`r\|run\|rick`|`curl`,`bash`|`wget`,`bash`||
-|Sneakers|`S\|sneakers`|[`nms`](https://github.com/bartobri/no-more-secrets)|||
+|Matrix|`m\|matrix`|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|[`unimatrix`](https://github.com/will8211/unimatrix)|Mimic the famous scene from "The Matrix"|
+|System monitor|`i\|info\|system`|[`glances`](https://nicolargo.github.io/glances)|[`gotop`](https://github.com/xxxserxxx/gotop),[`htop`](https://htop.dev),...|Info, table, number ...|
+|[Rick roll](https://github.com/keroserene/rickrollrc)|`r\|run\|rick`|[`curl`](https://curl.haxx.se),[`bash`](https://www.gnu.org/software/bash)|[`wget`](https://www.gnu.org/software/wget)|[Rick roll](https://github.com/keroserene/rickrollrc) play in terminal >:)|
+|Sneakers|`S\|sneakers`|[`nms`](https://github.com/bartobri/no-more-secrets)||Mimic the famous scene from "Sneakers"|
 
 > **CMatrix**
 >
