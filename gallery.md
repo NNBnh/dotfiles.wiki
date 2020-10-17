@@ -20,7 +20,7 @@ Specs:
 - Colorscheme: [Srcery](https://srcery-colors.github.io)
 - Bar: [Polybar](https://polybar.github.io)
 - Notification: [Dunst](https://dunst-project.org)
-- Wallpaper: [Copenhagen, Denmark](https://unsplash.com/photos/-2etgsqvy68) by [Florencia Viadana](https://unsplash.com/@florenciaviadana) ([here is my edit](https://raw.githubusercontent.com/NNBnh/dots/85b009bb4160467377b2a8f68292beea9ae3b758/Wallpapers/Wallpapers/Indoor/background-min.png))
+- Wallpaper: [Brown wooden chairs](https://unsplash.com/photos/-2etgsqvy68) by [Florencia Viadana](https://unsplash.com/@florenciaviadana) ([here is my edit](https://raw.githubusercontent.com/NNBnh/dots/85b009bb4160467377b2a8f68292beea9ae3b758/Wallpapers/Wallpapers/Indoor/background-min.png))
 - Running: [Terminal-mines](https://github.com/joelekstrom/terminal-mines), [Neovim](https://neovim.io), [VIFM](https://vifm.info), [Bfetch](https://github.com/NNBnh/bfetch), [Unimatrix](https://github.com/will8211/unimatrix)
 
 ###### [*Time Mushyn*](https://github.com/NNBnh/dots/tree/85b009bb4160467377b2a8f68292beea9ae3b758) to this point
