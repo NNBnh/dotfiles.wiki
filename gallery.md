@@ -23,8 +23,3 @@ Specs:
 - Running: [Terminal-mines](https://github.com/joelekstrom/terminal-mines), [Neovim](https://neovim.io), [VIFM](https://vifm.info), [Bfetch](https://github.com/NNBnh/bfetch), [Unimatrix](https://github.com/will8211/unimatrix)
 
 ###### [*Time Mushyn*](https://github.com/NNBnh/dots/tree/ba8e94ff66a25a8e9dc0c094ce34e2bf9ed5df39) to this point
-
-### 14/7/2020
-Update workflow
-
-![Thời khóa biểu](https://github.com/NNBnh/dots/blob/master/extra/gallery/thoi_khoa_bieu.png)
