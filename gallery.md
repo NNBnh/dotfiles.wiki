@@ -4,7 +4,7 @@
 # Popular era
 This is my first DE-less rice, i usually pick the most popular specs of other races on [r/unixporn](https://www.reddit.com/r/unixporn) hands the name.
 
-###### [*Time Mushyn*](https://github.com/NNBnh/dots/tree/332fca2f36f28f4ef4c5d281599bae7402983f13) to the best point of this era
+###### [*Time Mushyn*](https://github.com/NNBnh/dots/tree/d63f8d2b8bd7bb87de907a08e9d7490b96df84cb) to the best point of this era
 
 ### 14/3/2020
 Busy screenshot of my first DE-less rice:
@@ -22,4 +22,4 @@ Specs:
 - Notification: [Dunst](https://dunst-project.org)
 - Running: [Terminal-mines](https://github.com/joelekstrom/terminal-mines), [Neovim](https://neovim.io), [VIFM](https://vifm.info), [Bfetch](https://github.com/NNBnh/bfetch), [Unimatrix](https://github.com/will8211/unimatrix)
 
-###### [*Time Mushyn*](https://github.com/NNBnh/dots/tree/ba8e94ff66a25a8e9dc0c094ce34e2bf9ed5df39) to this point
+###### [*Time Mushyn*](https://github.com/NNBnh/dots/tree/85b009bb4160467377b2a8f68292beea9ae3b758) to this point
