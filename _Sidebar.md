@@ -16,4 +16,4 @@
 - [Packages List](https://github.com/NNBnh/dots/blob/master/bootstrap/packageslist)
 - [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup)
 - [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env)
-- [*Hackerman* variables](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman)
+- [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman)
