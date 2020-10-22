@@ -22,6 +22,6 @@ Specs:
 - Notification: [Dunst](https://dunst-project.org)
 - Compositor: [Tryone144's Picom fork](https://github.com/tryone144/picom/tree/feature/dual_kawase)
 - Wallpaper: [Brown wooden chairs](https://unsplash.com/photos/-2etgsqvy68) by [Florencia Viadana](https://unsplash.com/@florenciaviadana) ([here is my edit](https://raw.githubusercontent.com/NNBnh/dots/85b009bb4160467377b2a8f68292beea9ae3b758/Wallpapers/Wallpapers/Indoor/background-min.png))
-- Running: [Terminal-mines](https://github.com/joelekstrom/terminal-mines), [Neovim](https://neovim.io), [VIFM](https://vifm.info), [Bfetch](https://github.com/NNBnh/bfetch) ([Game Btw text art](https://github.com/NNBnh/nnbs-text-art/blob/main/gamebtw)), [Unimatrix](https://github.com/will8211/unimatrix)
+- Running: [Terminal-mines](https://github.com/joelekstrom/terminal-mines), [Neovim](https://neovim.io), [VIFM](https://vifm.info), [Bfetch](https://github.com/NNBnh/bfetch) ([Game Btw textart](https://github.com/NNBnh/nnbs-text-art/blob/main/gamebtw)), [Unimatrix](https://github.com/will8211/unimatrix)
 
 ###### [*Time Mushyn*](https://github.com/NNBnh/dots/tree/85b009bb4160467377b2a8f68292beea9ae3b758) to this point
