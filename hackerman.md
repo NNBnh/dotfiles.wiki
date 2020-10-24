@@ -105,6 +105,17 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 > ![NMS](http://www.brianbarto.info/extern/images/nms/nms.gif)
 
 ## Honorable Mention
+
+- [Boxes](https://github.com/ascii-boxes/boxes):
+
+> **Command line ASCII boxes unlimited!**
+>
+> [Boxes](https://boxes.thomasjensen.com) is a command line
+> [filter program](https://boxes.thomasjensen.com/docs/filters.html) that draws ASCII art boxes
+> around your input text ([examples](https://boxes.thomasjensen.com/examples.html)).
+>
+> For more information, please visit [the website](https://boxes.thomasjensen.com/).
+
 - [eDEX-UI](https://github.com/GitSquared/edex-ui):
 
 > A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
