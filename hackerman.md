@@ -4,7 +4,7 @@
 <h6 align="center">Artwork from <a href="https://knowyourmeme.com/memes/hackerman">this</a></h6>
 
 ## About
-I am a fan of the hacker religion, my political standpoint is very similar to this quote i copy from the internet:
+I am a fan of the hacker religion, my *p01iTIc4l st4Ndp0INt* is very similar to this quote i copy from the internet:
 
 > It’s less about technology for me, and more about religion (on hacking).
 
@@ -14,9 +14,10 @@ This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blo
 - [About](#about)
 - [Contents](#contents)
 - [Usage](#usage)
-  - [Print](#naming)
+  - [Curl](#curl)
   - [Advance](#advance)
   - [Effect](#effect)
+- [Honorable Mention](#honorable-mention)
 
 ## Usage
 
@@ -24,19 +25,25 @@ This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blo
 hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 ```
 
-### Print
-|Name|Package|Alternative packages|Description|
+### Curl
+|Package|Alternative packages|Description|
+|-|-|-|
+|[`curl`](https://curl.haxx.se)|[`wget`](https://www.gnu.org/software/wget)|Get information from the internet|
+
+|Name|Command|Address|Description|
 |-|-|-|-|
-|Figlet|[`figlet`](http://www.figlet.org)|[`toilet`](https://github.com/cacalabs/toilet)||
-|Unicode arts||||
-|Curl|[`curl`](https://curl.haxx.se)|[`wget`](https://www.gnu.org/software/wget)||
+|IP|`i\|ip`|`ifconfig.me`|Get IP address|
+|Currency|`c\|currency\|money`|`rate.sx`|Cryptocurrency exchange|
+|Currency rate|`r\|rate`|`rate.sx/btc`|Cryptocurrency exchange rate (Bitcoin)|
+|Weather|`w\|weather`|`V2.wttr.in`|Weather forecast|
+|Attack|`a\|attack`|`http://bit.ly/10hA8iC` or `https://raw.githubusercontent.com/keroserene/rickrollrc/master/roll.sh`|Print the [Rick roll](https://github.com/keroserene/rickrollrc) command to copy|
 
 ### Advance
 |Name|Command|Package|Alternative packages|Description|
 |-|-|-|-|-|
-|Matrix|`m\|matrix`|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|[`unimatrix`](https://github.com/will8211/unimatrix)|Mimic the famous scene from "The Matrix"|
-|System monitor|`i\|info\|system`|[`glances`](https://nicolargo.github.io/glances)|[`gotop`](https://github.com/xxxserxxx/gotop),[`htop`](https://htop.dev),...|Info, table, number ...|
-|[Rick roll](https://github.com/keroserene/rickrollrc)|`r\|run\|rick`|[`curl`](https://curl.haxx.se),[`bash`](https://www.gnu.org/software/bash)|[`wget`](https://www.gnu.org/software/wget)|[Rick roll](https://github.com/keroserene/rickrollrc) play in terminal >:)|
+|Matrix|`M\|matrix`|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|[`unimatrix`](https://github.com/will8211/unimatrix)|Mimic the famous scene from "The Matrix"|
+|System monitor|`I\|info\|system`|[`glances`](https://nicolargo.github.io/glances)|[`gotop`](https://github.com/xxxserxxx/gotop),[`htop`](https://htop.dev),...|Info, table, number ...|
+|[Rick roll](https://github.com/keroserene/rickrollrc)|`R\|run\|rick`|[`curl`](https://curl.haxx.se),[`bash`](https://www.gnu.org/software/bash)|[`wget`](https://www.gnu.org/software/wget)|[Rick roll](https://github.com/keroserene/rickrollrc) play in terminal >:)|
 |Sneakers|`S\|sneakers`|[`nms`](https://github.com/bartobri/no-more-secrets)||Mimic the famous scene from "Sneakers"|
 
 > **CMatrix**
@@ -96,3 +103,10 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 > then starting a decryption sequence to reveal the original plain-text characters.
 >
 > ![NMS](http://www.brianbarto.info/extern/images/nms/nms.gif)
+
+## Honorable Mention
+- [eDEX-UI](https://github.com/GitSquared/edex-ui):
+
+> A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
+>
+> ![eDEX-UI](https://raw.githubusercontent.com/GitSquared/edex-ui/master/media/screenshot_default.png)
