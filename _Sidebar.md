@@ -13,7 +13,7 @@
 - [`#TODO`](todo)
 
 ## Files
-- [Packages List](https://github.com/NNBnh/dots/blob/master/bootstrap/packageslist)
-- [Setup script](https://github.com/NNBnh/dots/blob/master/bootstrap/setup)
+- [Packages List](https://github.com/NNBnh/dots/blob/master/packageslist)
+- [Setup script](https://github.com/NNBnh/dots/blob/master/setup)
 - [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env)
 - [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman)
