@@ -12,8 +12,10 @@
 - [Become a *Hackerman*](hackerman)
 - [`#TODO`](todo)
 
-## Files
+## Resources
 - [Packages List](https://github.com/NNBnh/dots/blob/master/packageslist)
 - [Setup script](https://github.com/NNBnh/dots/blob/master/setup)
 - [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env)
+- [Wallpaper collections](https://github.com/NNBnh/wallpaper-collections)
+- [Textart collections](https://github.com/NNBnh/textart-collections)
 - [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman)
