@@ -155,7 +155,7 @@ This is what my `$HOME` directory structure look like:
 └─ .Xauthority    # TODO/FIXME
 ```
 
-## Credit
+## Credits
 Special thanks to:
 - [XDG Base Directory](https://wiki.archlinux.org/index.php/XDG_Base_Directory) and [XDG user directories](https://wiki.archlinux.org/index.php/XDG_user_directories) from [Arch Linux wiki](https://wiki.archlinux.org)
 - [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html) by Waldo Bastian, Ryan Lortie and Lennart Poettering
