@@ -18,7 +18,7 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
   - [XDG base directory](#xdg-base-directory)
   - [Remove junks](#remove-junks)
 - [Result](#result)
-- [Credit](#credit)
+- [Credits](#credits)
 
 ## Setup
 ### Directory structure
