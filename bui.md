@@ -10,6 +10,7 @@
 - [About](#about)
 - [Contents](#contents)
 - [Setup](#setup)
+- [Example](#example)
 
 ## Setup
 
@@ -82,25 +83,31 @@ Terminal:
 
 |Value|Name|Default|
 |-|-|-|
-|`BUI_COLOR_TERMINAL0`|``|![](https://placehold.it/64x24/?text=+)|
-|`BUI_COLOR_TERMINAL1`|``|![](https://placehold.it/64x24/?text=+)|
-|`BUI_COLOR_TERMINAL2`|``|![](https://placehold.it/64x24/?text=+)|
-|`BUI_COLOR_TERMINAL3`|``|![](https://placehold.it/64x24/?text=+)|
-|`BUI_COLOR_TERMINAL4`|``|![](https://placehold.it/64x24/?text=+)|
-|`BUI_COLOR_TERMINAL5`|``|![](https://placehold.it/64x24/?text=+)|
-|`BUI_COLOR_TERMINAL6
-BUI_COLOR_TERMINAL7
-BUI_COLOR_TERMINAL8
-BUI_COLOR_TERMINAL9
-BUI_COLOR_TERMINAL10
-BUI_COLOR_TERMINAL11
-BUI_COLOR_TERMINAL12
-BUI_COLOR_TERMINAL13
-BUI_COLOR_TERMINAL14
-BUI_COLOR_TERMINAL15
+|`BUI_COLOR_TERMINAL000`|`black`|![Black](https://placehold.it/64x24/000000?text=+)|
+|`BUI_COLOR_TERMINAL001`|`red`|![Red](https://placehold.it/64x24/800000?text=+)|
+|`BUI_COLOR_TERMINAL002`|`green`|![Green](https://placehold.it/64x24/008000?text=+)|
+|`BUI_COLOR_TERMINAL003`|`yellow`|![Yellow](https://placehold.it/64x24/808000?text=+)|
+|`BUI_COLOR_TERMINAL004`|`blue`|![Blue](https://placehold.it/64x24/000080?text=+)|
+|`BUI_COLOR_TERMINAL005`|`magenta`|![Magenta](https://placehold.it/64x24/800080?text=+)|
+|`BUI_COLOR_TERMINAL006`|`cyan`|![Cyan](https://placehold.it/64x24/008080?text=+)|
+|`BUI_COLOR_TERMINAL007`|`white`|![White](https://placehold.it/64x24/C0C0C0?text=+)|
+|`BUI_COLOR_TERMINAL008`|`bright_black`|![Bright black](https://placehold.it/64x24/808080?text=+)|
+|`BUI_COLOR_TERMINAL009`|`bright_red`|![Bright red](https://placehold.it/64x24/FF0000?text=+)|
+|`BUI_COLOR_TERMINAL010`|`bright_green`|![Bright green](https://placehold.it/64x24/00FF00?text=+)|
+|`BUI_COLOR_TERMINAL011`|`bright_yellow`|![Bright yellow](https://placehold.it/64x24/FFFF00?text=+)|
+|`BUI_COLOR_TERMINAL012`|`bright_blue`|![Bright blue](https://placehold.it/64x24/0000FF?text=+)|
+|`BUI_COLOR_TERMINAL013`|`bright_magenta`|![Bright magenta](https://placehold.it/64x24/FF00FF?text=+)|
+|`BUI_COLOR_TERMINAL014`|`bright_cyan`|![Bright cyan](https://placehold.it/64x24/00FFFF?text=+)|
+|`BUI_COLOR_TERMINAL015`|`bright_white`|![Bright white](https://placehold.it/64x24/FFFFFF?text=+)|
+|`BUI_COLOR_TERMINAL016`|`16`|![16](https://placehold.it/64x24/000000?text=+)|
+|`BUI_COLOR_TERMINAL017`|`17`|![17](https://placehold.it/64x24/00005F?text=+)|
+|`BUI_COLOR_TERMINAL018`|`18`|![18](https://placehold.it/64x24/000087?text=+)|
+|`BUI_COLOR_TERMINAL019`|`19`|![19](https://placehold.it/64x24/0000AF?text=+)|
+|...|...|...|
+|`BUI_COLOR_TERMINAL255`|`255`|![255](https://placehold.it/64x24/EEEEEE?text=+)|
 
 
-E.g:
+## Example
 
 ```sh
 export BUI_CURSOR="block"
@@ -153,22 +160,22 @@ export BUI_COLOR_BASE0E="$BUI_COLOR_MAGENTA"
 export BUI_COLOR_BASE0F="$BUI_COLOR_BROWN"
 
 ### Terminal
-export BUI_COLOR_TERMINAL0="$BUI_COLOR_DARK_ALT"
-export BUI_COLOR_TERMINAL1="$BUI_COLOR_RED"
-export BUI_COLOR_TERMINAL2="$BUI_COLOR_LIME"
-export BUI_COLOR_TERMINAL3="$BUI_COLOR_YELLOW"
-export BUI_COLOR_TERMINAL4="$BUI_COLOR_BLUE"
-export BUI_COLOR_TERMINAL5="$BUI_COLOR_MAGENTA"
-export BUI_COLOR_TERMINAL6="$BUI_COLOR_CYAN"
-export BUI_COLOR_TERMINAL7="$BUI_COLOR_GREY"
-export BUI_COLOR_TERMINAL8="$BUI_COLOR_GRAY"
-export BUI_COLOR_TERMINAL9="$BUI_COLOR_RED"
-export BUI_COLOR_TERMINAL10="$BUI_COLOR_LIME"
-export BUI_COLOR_TERMINAL11="$BUI_COLOR_YELLOW"
-export BUI_COLOR_TERMINAL12="$BUI_COLOR_BLUE"
-export BUI_COLOR_TERMINAL13="$BUI_COLOR_MAGENTA"
-export BUI_COLOR_TERMINAL14="$BUI_COLOR_CYAN"
-export BUI_COLOR_TERMINAL15="$BUI_COLOR_LIGHT_ALT"
+export BUI_COLOR_TERMINAL000="$BUI_COLOR_DARK_ALT"
+export BUI_COLOR_TERMINAL001="$BUI_COLOR_RED"
+export BUI_COLOR_TERMINAL002="$BUI_COLOR_LIME"
+export BUI_COLOR_TERMINAL003="$BUI_COLOR_YELLOW"
+export BUI_COLOR_TERMINAL004="$BUI_COLOR_BLUE"
+export BUI_COLOR_TERMINAL005="$BUI_COLOR_MAGENTA"
+export BUI_COLOR_TERMINAL006="$BUI_COLOR_CYAN"
+export BUI_COLOR_TERMINAL007="$BUI_COLOR_GREY"
+export BUI_COLOR_TERMINAL008="$BUI_COLOR_GRAY"
+export BUI_COLOR_TERMINAL009="$BUI_COLOR_RED"
+export BUI_COLOR_TERMINAL010="$BUI_COLOR_LIME"
+export BUI_COLOR_TERMINAL011="$BUI_COLOR_YELLOW"
+export BUI_COLOR_TERMINAL012="$BUI_COLOR_BLUE"
+export BUI_COLOR_TERMINAL013="$BUI_COLOR_MAGENTA"
+export BUI_COLOR_TERMINAL014="$BUI_COLOR_CYAN"
+export BUI_COLOR_TERMINAL015="$BUI_COLOR_LIGHT_ALT"
 ```
 
-###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env) for more information and explanations.
+###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env#L62) for more information and explanations.
