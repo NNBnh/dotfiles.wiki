@@ -15,22 +15,19 @@
 
 UI:
 
-```sh
-BUI_CURSOR
-BUI_OPACITY
-```
+|Value|Description|
+|-|-|
+|`BUI_CURSOR`||
+|`BUI_OPACITY`||
+
 
 Colors:
 
-```sh
-BUI_COLOR_DARK
-BUI_COLOR_DARK_ALT
+```
 BUI_COLOR_BLACK
 BUI_COLOR_GRAY
 BUI_COLOR_GREY
 BUI_COLOR_WHITE
-BUI_COLOR_LIGHT_ALT
-BUI_COLOR_LIGHT
 BUI_COLOR_BROWN
 BUI_COLOR_RED
 BUI_COLOR_ORANGE
@@ -47,51 +44,53 @@ BUI_COLOR_PINK
 
 Elements:
 
-```sh
-BUI_COLOR_MAIN
-BUI_COLOR_MAIN_ALT
-BUI_COLOR_FOREGROUND
-BUI_COLOR_BACKGROUND
-BUI_COLOR_FOREGROUND_ALT
-BUI_COLOR_BACKGROUND_ALT
-BUI_COLOR_CURSOR
-BUI_COLOR_CURSOR_ALT
-BUI_COLOR_SELECTION
-```
+|Value|Description|
+|-|-|
+|`BUI_COLOR_MAIN`||
+|`BUI_COLOR_MAIN_ALT`||
+|`BUI_COLOR_FOREGROUND`||
+|`BUI_COLOR_BACKGROUND`||
+|`BUI_COLOR_FOREGROUND_ALT`||
+|`BUI_COLOR_BACKGROUND_ALT`||
+|`BUI_COLOR_CURSOR`||
+|`BUI_COLOR_CURSOR_ALT`||
+|`BUI_COLOR_SELECTION`||
 
 Base16:
 
-```sh
-BUI_COLOR_BASE00
-BUI_COLOR_BASE01
-BUI_COLOR_BASE02
-BUI_COLOR_BASE03
-BUI_COLOR_BASE04
-BUI_COLOR_BASE05
-BUI_COLOR_BASE06
-BUI_COLOR_BASE07
-BUI_COLOR_BASE08
-BUI_COLOR_BASE09
-BUI_COLOR_BASE0A
-BUI_COLOR_BASE0B
-BUI_COLOR_BASE0C
-BUI_COLOR_BASE0D
-BUI_COLOR_BASE0E
-BUI_COLOR_BASE0F
-```
+|Value|Default|
+|-|-|
+|`BUI_COLOR_BASE00`|![Base00](https://placehold.it/64x24/181818?text=+)|
+|`BUI_COLOR_BASE01`|![Base01](https://placehold.it/64x24/282828?text=+)|
+|`BUI_COLOR_BASE02`|![Base02](https://placehold.it/64x24/383838?text=+)|
+|`BUI_COLOR_BASE03`|![Base03](https://placehold.it/64x24/585858?text=+)|
+|`BUI_COLOR_BASE04`|![Base04](https://placehold.it/64x24/B8B8B8?text=+)|
+|`BUI_COLOR_BASE05`|![Base05](https://placehold.it/64x24/D8D8D8?text=+)|
+|`BUI_COLOR_BASE06`|![Base06](https://placehold.it/64x24/E8E8E8?text=+)|
+|`BUI_COLOR_BASE07`|![Base07](https://placehold.it/64x24/F8F8F8?text=+)|
+|`BUI_COLOR_BASE08`|![Base08](https://placehold.it/64x24/AB4642?text=+)|
+|`BUI_COLOR_BASE09`|![Base09](https://placehold.it/64x24/DC9656?text=+)|
+|`BUI_COLOR_BASE0A`|![Base0A](https://placehold.it/64x24/F7CA88?text=+)|
+|`BUI_COLOR_BASE0B`|![Base0B](https://placehold.it/64x24/A1B56C?text=+)|
+|`BUI_COLOR_BASE0C`|![Base0C](https://placehold.it/64x24/86C1B9?text=+)|
+|`BUI_COLOR_BASE0D`|![Base0D](https://placehold.it/64x24/7CAFC2?text=+)|
+|`BUI_COLOR_BASE0E`|![Base0E](https://placehold.it/64x24/BA8BAF?text=+)|
+|`BUI_COLOR_BASE0F`|![Base0F](https://placehold.it/64x24/A16946?text=+)|
+
 
 Terminal:
 
-```sh
-BUI_COLOR_TERMINAL0
-BUI_COLOR_TERMINAL1
-BUI_COLOR_TERMINAL2
-BUI_COLOR_TERMINAL3
-BUI_COLOR_TERMINAL4
-BUI_COLOR_TERMINAL5
-BUI_COLOR_TERMINAL6
+|Value|Name|Default|
+|-|-|-|
+|`BUI_COLOR_TERMINAL0`|``|![](https://placehold.it/64x24/?text=+)|
+|`BUI_COLOR_TERMINAL1`|``|![](https://placehold.it/64x24/?text=+)|
+|`BUI_COLOR_TERMINAL2`|``|![](https://placehold.it/64x24/?text=+)|
+|`BUI_COLOR_TERMINAL3`|``|![](https://placehold.it/64x24/?text=+)|
+|`BUI_COLOR_TERMINAL4`|``|![](https://placehold.it/64x24/?text=+)|
+|`BUI_COLOR_TERMINAL5`|``|![](https://placehold.it/64x24/?text=+)|
+|`BUI_COLOR_TERMINAL6
 BUI_COLOR_TERMINAL7
-BUI_COLOR_TERMINAL
+BUI_COLOR_TERMINAL8
 BUI_COLOR_TERMINAL9
 BUI_COLOR_TERMINAL10
 BUI_COLOR_TERMINAL11
@@ -99,7 +98,7 @@ BUI_COLOR_TERMINAL12
 BUI_COLOR_TERMINAL13
 BUI_COLOR_TERMINAL14
 BUI_COLOR_TERMINAL15
-```
+
 
 E.g:
 
