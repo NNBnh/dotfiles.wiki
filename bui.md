@@ -62,8 +62,8 @@ Set the color of the elements so that any program can get it:
 
 |Value|Description|
 |-|-|
-|`BUI_COLOR_MAIN`|Primary color, used to linked to other element|
-|`BUI_COLOR_MAIN_ALT`|Secondary color, used to linked to other element|
+|`BUI_COLOR_MAIN`|Primary color, used to associate with other element|
+|`BUI_COLOR_MAIN_ALT`|Secondary color, used to associate with other element|
 |`BUI_COLOR_FOREGROUND`|Foreground color|
 |`BUI_COLOR_BACKGROUND`|Background color|
 |`BUI_COLOR_FOREGROUND_ALT`|Alternative foreground color|
