@@ -10,19 +10,28 @@
 - [About](#about)
 - [Contents](#contents)
 - [Setup](#setup)
+  - [UI](#ui)
+  - [Colors](#colors)
+    - [Elements](#elements)
+    - [Base16](#base16)
+    - [Terminal](#terminal)
 - [Example](#example)
 
 ## Setup
+### UI
+Set the user interface:
 
-UI:
+|Value|Invalid|Default|Description|
+|-|-|-|-|
+|`BUI_CURSOR`|`(block|beam [0.0 - 1.0]|underline [0.0 - 1.0])`|`block`|Set the cursor shape, if it's `beam` or `underline` you can set it's thickness|
+|`BUI_OPACITY`|`(0.0 - 1.0)`|`1.0`|Set the background opacity|
 
-|Value|Description|
-|-|-|
-|`BUI_CURSOR`||
-|`BUI_OPACITY`||
+###### `BUI_FONT` is not included as it will conflict with [`fontconfig`](https://www.freedesktop.org/wiki/Software/fontconfig)
 
+### Colors
+First set the hex value of all the colors: `export BUI_COLOR_NAME="#HEXVAL"`.
 
-Colors:
+As for me, I put all the color names that match the Minecraft wool palette (i mean 16 colors with 4 of them being grayscale, looks kinda fit with the terminal color palette)
 
 ```
 BUI_COLOR_BLACK
@@ -43,7 +52,11 @@ BUI_COLOR_MAGENTA
 BUI_COLOR_PINK
 ```
 
-Elements:
+Then you can just associate the colors of the elements with their hex: `export BUI_COLOR_ELEMENT="$BUI_COLOR_NAME`.
+
+This is a good practice as it makes the colors more readable (it shows the color name not the hex) and avoids duplication.
+
+#### Elements
 
 |Value|Description|
 |-|-|
@@ -57,7 +70,7 @@ Elements:
 |`BUI_COLOR_CURSOR_ALT`||
 |`BUI_COLOR_SELECTION`||
 
-Base16:
+#### Base16
 
 |Value|Default|
 |-|-|
@@ -78,8 +91,7 @@ Base16:
 |`BUI_COLOR_BASE0E`|![Base0E](https://placehold.it/64x24/BA8BAF?text=+)|
 |`BUI_COLOR_BASE0F`|![Base0F](https://placehold.it/64x24/A16946?text=+)|
 
-
-Terminal:
+#### Terminal
 
 |Value|Name|Default|
 |-|-|-|
@@ -106,13 +118,14 @@ Terminal:
 |...|...|...|
 |`BUI_COLOR_TERMINAL255`|`255`|![255](https://placehold.it/64x24/EEEEEE?text=+)|
 
-
 ## Example
 
 ```sh
+# UI
 export BUI_CURSOR="block"
 export BUI_OPACITY="0.8"
 
+# Colors
 export BUI_COLOR_DARK="#181818"
 export BUI_COLOR_DARK_ALT="#282828"
 export BUI_COLOR_BLACK="#383838"
@@ -130,7 +143,7 @@ export BUI_COLOR_CYAN="#86C1B9"
 export BUI_COLOR_BLUE="#7CAFC2"
 export BUI_COLOR_MAGENTA="#BA8BAF"
 
-### Environment
+# Elements
 export BUI_COLOR_MAIN="$BUI_COLOR_YELLOW"
 export BUI_COLOR_MAIN_ALT="$BUI_COLOR_GREY"
 export BUI_COLOR_FOREGROUND="$BUI_COLOR_WHITE"
@@ -141,7 +154,7 @@ export BUI_COLOR_CURSOR="$BUI_COLOR_MAIN"
 export BUI_COLOR_CURSOR_ALT="$BUI_COLOR_MAIN_ALT"
 export BUI_COLOR_SELECTION="$BUI_COLOR_GRAY"
 
-### Base16
+# Base16
 export BUI_COLOR_BASE00="$BUI_COLOR_DARK"
 export BUI_COLOR_BASE01="$BUI_COLOR_DARK_ALT"
 export BUI_COLOR_BASE02="$BUI_COLOR_BLACK"
@@ -159,7 +172,7 @@ export BUI_COLOR_BASE0D="$BUI_COLOR_BLUE"
 export BUI_COLOR_BASE0E="$BUI_COLOR_MAGENTA"
 export BUI_COLOR_BASE0F="$BUI_COLOR_BROWN"
 
-### Terminal
+# Terminal
 export BUI_COLOR_TERMINAL000="$BUI_COLOR_DARK_ALT"
 export BUI_COLOR_TERMINAL001="$BUI_COLOR_RED"
 export BUI_COLOR_TERMINAL002="$BUI_COLOR_LIME"
@@ -178,4 +191,4 @@ export BUI_COLOR_TERMINAL014="$BUI_COLOR_CYAN"
 export BUI_COLOR_TERMINAL015="$BUI_COLOR_LIGHT_ALT"
 ```
 
-###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env#L62) for more information and explanations.
+###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env#L60) for more information and explanations.
