@@ -16,6 +16,7 @@
     - [Base16](#base16)
     - [Terminal](#terminal)
 - [Example](#example)
+- [Resources](#resources)
 
 ## Setup
 ### UI
@@ -197,3 +198,7 @@ export BUI_COLOR_TERMINAL015="$BUI_COLOR_LIGHT_ALT"
 ```
 
 ###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env#L60) for more information and explanations.
+
+## Resources
+- [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code#8-bit)
+- [Base16](chriskempson.com/projects/base16) by [Chris Kempson](http://chriskempson.com/)
