@@ -23,8 +23,8 @@ Set the user interface:
 
 |Value|Invalid|Default|Description|
 |-|-|-|-|
-|`BUI_CURSOR`|`(block|beam [0.0 - 1.0]|underline [0.0 - 1.0])`|`block`|Set the cursor shape, if it's `beam` or `underline` you can set it's thickness|
-|`BUI_OPACITY`|`(0.0 - 1.0)`|`1.0`|Set the background opacity|
+|`BUI_CURSOR`|`(block\|beam [0.0 - 1.0]\|underline [0.0 - 1.0])`|`block`|Cursor shape, if it's `beam` or `underline` you can set it's thickness|
+|`BUI_OPACITY`|`(0.0 - 1.0)`|`1.0`|Background opacity|
 
 ###### `BUI_FONT` is not included as it will conflict with [`fontconfig`](https://www.freedesktop.org/wiki/Software/fontconfig)
 
@@ -57,22 +57,24 @@ Then you can just associate the colors of the elements with their hex: `export B
 This is a good practice as it makes the colors more readable (it shows the color name not the hex) and avoids duplication.
 
 #### Elements
+Set the color of the elements so that any program can get it:
 
 |Value|Description|
 |-|-|
-|`BUI_COLOR_MAIN`||
-|`BUI_COLOR_MAIN_ALT`||
-|`BUI_COLOR_FOREGROUND`||
-|`BUI_COLOR_BACKGROUND`||
-|`BUI_COLOR_FOREGROUND_ALT`||
-|`BUI_COLOR_BACKGROUND_ALT`||
-|`BUI_COLOR_CURSOR`||
-|`BUI_COLOR_CURSOR_ALT`||
-|`BUI_COLOR_SELECTION`||
+|`BUI_COLOR_MAIN`|Primary color, used to linked to other element|
+|`BUI_COLOR_MAIN_ALT`|Secondary color, used to linked to other element|
+|`BUI_COLOR_FOREGROUND`|Foreground color|
+|`BUI_COLOR_BACKGROUND`|Background color|
+|`BUI_COLOR_FOREGROUND_ALT`|Alternative foreground color|
+|`BUI_COLOR_BACKGROUND_ALT`|Alternative background color|
+|`BUI_COLOR_CURSOR`|Cursor or focus element color|
+|`BUI_COLOR_CURSOR_ALT`|Alternative cursor or unfocus element color|
+|`BUI_COLOR_SELECTION`|Selection color|
 
 #### Base16
+With function and syntax, [Base16](chriskempson.com/projects/base16) is the best architecture as it work on most all color scheme:
 
-|Value|Default|
+|Value|Color|
 |-|-|
 |`BUI_COLOR_BASE00`|![Base00](https://placehold.it/64x24/181818?text=+)|
 |`BUI_COLOR_BASE01`|![Base01](https://placehold.it/64x24/282828?text=+)|
@@ -92,8 +94,9 @@ This is a good practice as it makes the colors more readable (it shows the color
 |`BUI_COLOR_BASE0F`|![Base0F](https://placehold.it/64x24/A16946?text=+)|
 
 #### Terminal
+Set the terminal color:
 
-|Value|Name|Default|
+|Value|Name|Color|
 |-|-|-|
 |`BUI_COLOR_TERMINAL000`|`black`|![Black](https://placehold.it/64x24/000000?text=+)|
 |`BUI_COLOR_TERMINAL001`|`red`|![Red](https://placehold.it/64x24/800000?text=+)|
@@ -117,6 +120,8 @@ This is a good practice as it makes the colors more readable (it shows the color
 |`BUI_COLOR_TERMINAL019`|`19`|![19](https://placehold.it/64x24/0000AF?text=+)|
 |...|...|...|
 |`BUI_COLOR_TERMINAL255`|`255`|![255](https://placehold.it/64x24/EEEEEE?text=+)|
+
+###### Foreground, background and cursor are explained in [Elements](#elements).
 
 ## Example
 
