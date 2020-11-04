@@ -16,6 +16,7 @@
     - [Base16](#base16)
     - [Terminal](#terminal)
 - [Example](#example)
+- [Integrate](#integrate)
 - [Resources](#resources)
 
 ## Setup
@@ -198,6 +199,9 @@ export BUI_COLOR_TERMINAL015="$BUI_COLOR_LIGHT_ALT"
 ```
 
 ###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env#L60) for more information and explanations.
+
+## Integrate
+- [`bui.kak`](https://github.com/NNBnh/bui.kak): [Kakoune](http://kakoune.org) color scheme
 
 ## Resources
 - [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code#8-bit)
