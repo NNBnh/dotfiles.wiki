@@ -27,10 +27,11 @@
 Why choose terminal applications over GUI?
 -  This is because terminal applications may be more difficult to use but it is way more **advanced** and can be easily **integrated with each other**, which is not possible with most GUI applications.
 
-## Applications
+## Applications & Utilities
 - [WH.I.CH](https://github.com/NNBnh/dots/wiki/which): list of software that I have experience and knowledge of, what i choose and **why i choose**
 - [List of applications/Utilities](https://wiki.archlinux.org/index.php/List_of_applications/Utilities): applications list from [Arch Wiki](https://wiki.archlinux.org/)
 - [ALTERNATIVES TO BLOATWARE](https://github.com/mayfrost/guides/blob/master/ALTERNATIVES.md): The list is built pointing to software that has alternatives with less dependencies, and addressing dependencies was the easy thing
+- [Vince's GitHub](https://github.com/vinceliuice): Vince makes a lot of themes for many desktop environments like GTK, KDE, cursor, icons...
 
 ## Resources
 - [Arch Wiki](https://wiki.archlinux.org): [Arch-linux](https://www.archlinux.org) wiki, the best Linux wiki even if you don't use Arch
