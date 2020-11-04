@@ -1,4 +1,47 @@
-<h1 align="center">Welcome to the <code>Đotfiles</code> wiki!</h1>
-<p align="center"><i>Info everywhere ~</i></p>
+<h1 align="center"><code>Đotfiles</code> <code>Wiki</code></h1>
+<p align="center">The most ambitious OS rice guide</p>
+<p align="center"><img width="25%" src="https://github.com/NNBnh/dots/blob/master/extra/logo.png"></p>
 
-###### HINT: look at the contents bar
+## Linux
+
+> **Linux** is a family of **open-source** **Unix**-like operating systems based on the Linux kernel,
+>
+> an operating system kernel first released on September 17, 1991, by Linus Torvalds.
+
+> Linux is extremely **extensible**, **modifiable** and **customizable**...
+
+## Dotfiles
+
+> **Dotfiles** are User-specific application **configuration** is traditionally stored in so called dotfiles (files whose filename starts with a dot).
+>
+> It is common practice to track dotfiles with a version control system such as [**Git**](https://git-scm.com) to keep track of changes and synchronize dotfiles across various hosts.
+>
+> There are various approaches to managing your dotfiles (e.g. directly tracking dotfiles in the home directory v.s. storing them in a subdirectory and symlinking/copying/generating files with a shell script or a dedicated tool).
+
+###### There are various approaches to managing your dotfiles, one of them are [*SuperB Bootstrap*](https://github.com/NNBnh/superb-bootstrap)
+
+## Terminal
+
+> **Terminal** allows the user access to a text terminal and all its applications such as [**command-line interfaces (CLI)**](https://en.wikipedia.org/wiki/Command-line_interface) and [**text user interface (TUI)**](https://en.wikipedia.org/wiki/Text-based_user_interface) applications.
+
+Why choose terminal applications over GUI?
+-  This is because terminal applications may be more difficult to use but it is way more **advanced** and can be easily **integrated with each other**, which is not possible with most GUI applications.
+
+## Applications
+- [WH.I.CH](https://github.com/NNBnh/dots/wiki/which) list of software that I have experience and knowledge of, what i choose and **why i choose**
+- [List of applications/Utilities](https://wiki.archlinux.org/index.php/List_of_applications/Utilities)
+- []()
+
+## Resources
+- [Arch Wiki](https://wiki.archlinux.org/) [Arch-linux](https://www.archlinux.org/) wiki, the best Linux wiki even if you don't use Arch
+- []()
+- []()
+- []()
+- [SERIES Hướng dẫn Rice hệ điều hành Linux](https://linuxteamvietnam.us/series-huong-dan-rice-he-dieu-hanh-linux-phan-1-gioi-thieu-ve-ricing) Linux rice guide for Vietnamese
+
+## Highlights
+- [Elena's configuration files](https://github.com/elenapan/dotfiles) by [Elenapan](https://github.com/elenapan)
+- [A dump repository of `addy-dclxvi` dotfiles since the first time I learned ricing](https://github.com/addy-dclxvi/almighty-dotfiles) by [`addy-dclxvi`](https://github.com/addy-dclxvi)
+- [A glorified dotfiles ](https://github.com/manilarome/the-glorious-dotfiles) by [Gerome Matilla](https://github.com/manilarome)
+
+###### HINT: There are more at the contents bar
