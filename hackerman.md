@@ -121,3 +121,13 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 > A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
 >
 > ![eDEX-UI](https://raw.githubusercontent.com/GitSquared/edex-ui/master/media/screenshot_default.png)
+
+- [Genact](https://github.com/svenstaro/genact):
+
+> **Pretend to be busy or waiting for your computer when you should actually be doing real work!** Impress people with your insane multitasking skills. Just open a few instances of `genact` and watch the show. `genact` has multiple scenes that pretend to be doing something exciting or useful when in reality nothing is happening at all.
+>
+> ![](gifs/cc.gif)
+>
+> ![](gifs/memdump.gif)
+>
+> ![](gifs/cargo.gif)
