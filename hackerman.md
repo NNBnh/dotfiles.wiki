@@ -116,12 +116,6 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 >
 > For more information, please visit [the website](https://boxes.thomasjensen.com/).
 
-- [eDEX-UI](https://github.com/GitSquared/edex-ui):
-
-> A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
->
-> ![eDEX-UI](https://raw.githubusercontent.com/GitSquared/edex-ui/master/media/screenshot_default.png)
-
 - [Genact](https://github.com/svenstaro/genact):
 
 > **Pretend to be busy or waiting for your computer when you should actually be doing real work!** Impress people with your insane multitasking skills. Just open a few instances of `genact` and watch the show. `genact` has multiple scenes that pretend to be doing something exciting or useful when in reality nothing is happening at all.
@@ -131,3 +125,18 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 > ![Memdump](https://raw.githubusercontent.com/svenstaro/genact/master/gifs/memdump.gif)
 >
 > ![Cargo](https://raw.githubusercontent.com/svenstaro/genact/master/gifs/cargo.gif)
+
+- [eDEX-UI](https://github.com/GitSquared/edex-ui):
+
+> A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
+>
+> ![eDEX-UI](https://raw.githubusercontent.com/GitSquared/edex-ui/master/media/screenshot_default.png)
+
+- [Cool-retro-term](https://github.com/Swordfish90/cool-retro-term):
+
+> cool-retro-term is a terminal emulator which mimics the look and feel of the old cathode tube screens.
+> It has been designed to be eye-candy, customizable, and reasonably lightweight.
+>
+> |> Default Amber|C:\ IBM DOS|$ Default Green|
+> |---|---|---|
+> |![Default Amber Cool Retro Term](https://user-images.githubusercontent.com/121322/32070717-16708784-ba42-11e7-8572-a8fcc10d7f7d.gif)|![IBM > DOS](https://user-images.githubusercontent.com/121322/32070716-16567e5c-ba42-11e7-9e64-ba96dfe9b64d.gif)|![Default Green Cool Retro > Term](https://user-images.githubusercontent.com/121322/32070715-163a1c94-ba42-11e7-80bb-41fbf10fc634.gif)|
