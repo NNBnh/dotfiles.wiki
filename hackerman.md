@@ -38,7 +38,6 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 |Weather|`w\|weather`|`wttr.in`|[Weather forecast](https://github.com/chubin/wttr.in)|
 |Weather|`2\|weather2`|`V2.wttr.in`|[Weather forecast 2](https://github.com/chubin/wttr.in#data-rich-output-format-v2)|
 |Attack|`a\|attack`|`http://bit.ly/10hA8iC` or `https://raw.githubusercontent.com/keroserene/rickrollrc/master/roll.sh`|Print the [Rick roll](https://github.com/keroserene/rickrollrc) command to copy|
-|Hack|`h\|hack`|`tty.zone`...|[WOPR](https://github.com/yaronn/wopr)|
 
 ### Advance
 |Name|Command|Package|Alternative packages|Description|
@@ -47,7 +46,7 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 |System monitor|`I\|info\|system`|[`glances`](https://nicolargo.github.io/glances)|[`gotop`](https://github.com/xxxserxxx/gotop),[`htop`](https://htop.dev),...|Info, table, number ...|
 |[Rick roll](https://github.com/keroserene/rickrollrc)|`R\|run\|rick`|[`curl`](https://curl.haxx.se),[`bash`](https://www.gnu.org/software/bash)|[`wget`](https://www.gnu.org/software/wget)|[Rick roll](https://github.com/keroserene/rickrollrc) play in terminal >:)|
 |Sneakers|`S\|sneakers`|[`nms`](https://github.com/bartobri/no-more-secrets)||Mimic the famous scene from "Sneakers"|
-|MapSCII|`A\|map`|[`telnet`](https://en.wikipedia.org/wiki/Telnet)||View world map with [MapSCII](https://github.com/rastapasta/mapscii)|
+|Map|`A\|map`|[`telnet`](https://en.wikipedia.org/wiki/Telnet)||View world map with [MapSCII](https://github.com/rastapasta/mapscii)|
 
 > **CMatrix**
 >
