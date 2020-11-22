@@ -35,8 +35,10 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 |IP|`i\|ip`|`ifconfig.me`|Get IP address|
 |Currency|`c\|currency\|money`|`rate.sx`|Cryptocurrency exchange|
 |Currency rate|`r\|rate`|`rate.sx/btc`|Cryptocurrency exchange rate (Bitcoin)|
-|Weather|`w\|weather`|`V2.wttr.in`|Weather forecast|
+|Weather|`w\|weather`|`wttr.in`|[Weather forecast](https://github.com/chubin/wttr.in)|
+|Weather|`2\|weather2`|`V2.wttr.in`|[Weather forecast 2](https://github.com/chubin/wttr.in#data-rich-output-format-v2)|
 |Attack|`a\|attack`|`http://bit.ly/10hA8iC` or `https://raw.githubusercontent.com/keroserene/rickrollrc/master/roll.sh`|Print the [Rick roll](https://github.com/keroserene/rickrollrc) command to copy|
+|Hack|`h\|hack`|`tty.zone`...|[WOPR](https://github.com/yaronn/wopr)|
 
 ### Advance
 |Name|Command|Package|Alternative packages|Description|
@@ -45,6 +47,7 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 |System monitor|`I\|info\|system`|[`glances`](https://nicolargo.github.io/glances)|[`gotop`](https://github.com/xxxserxxx/gotop),[`htop`](https://htop.dev),...|Info, table, number ...|
 |[Rick roll](https://github.com/keroserene/rickrollrc)|`R\|run\|rick`|[`curl`](https://curl.haxx.se),[`bash`](https://www.gnu.org/software/bash)|[`wget`](https://www.gnu.org/software/wget)|[Rick roll](https://github.com/keroserene/rickrollrc) play in terminal >:)|
 |Sneakers|`S\|sneakers`|[`nms`](https://github.com/bartobri/no-more-secrets)||Mimic the famous scene from "Sneakers"|
+|MapSCII|`A\|map`|[`telnet`](https://en.wikipedia.org/wiki/Telnet)||View world map with [MapSCII](https://github.com/rastapasta/mapscii)|
 
 > **CMatrix**
 >
@@ -106,15 +109,12 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 
 ## Honorable Mention
 
-- [Boxes](https://github.com/ascii-boxes/boxes):
+- [Awesome console services](https://github.com/chubin/awesome-console-services):
 
-> **Command line ASCII boxes unlimited!**
+> [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 >
-> [Boxes](https://boxes.thomasjensen.com) is a command line
-> [filter program](https://boxes.thomasjensen.com/docs/filters.html) that draws ASCII art boxes
-> around your input text ([examples](https://boxes.thomasjensen.com/examples.html)).
->
-> For more information, please visit [the website](https://boxes.thomasjensen.com/).
+> A curated list of awesome console services (reachable via HTTP, HTTPS and other network protocols).
+> Structured data of the list (kept in sync) is in [structured.yaml](structured.yaml).
 
 - [Genact](https://github.com/svenstaro/genact):
 
