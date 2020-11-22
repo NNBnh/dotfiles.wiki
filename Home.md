@@ -45,6 +45,7 @@ Why choose terminal applications over GUI?
 ## Highlights
 - [Elena's configuration files](https://github.com/elenapan/dotfiles) by [Elenapan](https://github.com/elenapan)
 - [A dump repository of `addy-dclxvi` dotfiles](https://github.com/addy-dclxvi/almighty-dotfiles) by [`addy-dclxvi`](https://github.com/addy-dclxvi)
-- [A glorified dotfiles ](https://github.com/manilarome/the-glorious-dotfiles) by [Gerome Matilla](https://github.com/manilarome)
+- [A glorified dotfiles](https://github.com/manilarome/the-glorious-dotfiles) by [Gerome Matilla](https://github.com/manilarome)
+- [Muktazam Hasbi Ashidiqi's theme collections](https://github.com/reorr/my-theme-collection) by [Muktazam Hasbi Ashidiqi](https://github.com/reorr)
 
 ###### HINT: There are more at the contents bar
