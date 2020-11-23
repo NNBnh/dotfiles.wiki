@@ -31,7 +31,7 @@ Set the user interface:
 ###### `BUI_FONT` is not included as it will conflict with [`fontconfig`](https://www.freedesktop.org/wiki/Software/fontconfig)
 
 ### Colors
-First set the hex value of all the colors: `export BUI_COLOR_NAME="#HEXVAL"`.
+First set the hex value of all the colors: `BUI_COLOR_<NAME>="#<HEX>"`.
 
 As for me, I put all the color names that match the Minecraft wool palette (i mean 16 colors with 4 of them being grayscale, looks kinda fit with the terminal color palette)
 
@@ -54,7 +54,7 @@ BUI_COLOR_MAGENTA
 BUI_COLOR_PINK
 ```
 
-Then you can just associate the colors of the elements with their hex: `export BUI_COLOR_ELEMENT="$BUI_COLOR_NAME`.
+Then you can just associate the colors of the elements with their hex: `export BUI_COLOR_<ELEMENT>="$BUI_COLOR_<NAME>`.
 
 This is a good practice as it makes the colors more readable (it shows the color name not the hex) and avoids duplication.
 
