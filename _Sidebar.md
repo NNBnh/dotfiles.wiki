@@ -4,7 +4,7 @@
 
 # [Home](https://github.com/NNBnh/dots/wiki)
 - [Gallery](gallery)
-- [Q&A](qna)
+- [Q&A](https://github.com/NNBnh/dots/discussions/2)
 
 ## Blogs
 - [WH.I.CH](which)
