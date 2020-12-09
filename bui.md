@@ -27,8 +27,8 @@ Set the user interface:
 |-|-|-|-|
 |`BUI_CURSOR`|`(block\|beam [0.0 - 1.0]\|underline [0.0 - 1.0])`|`block`|Cursor shape, if it's `beam` or `underline` you can set it's thickness|
 |`BUI_OPACITY`|`(0.0 - 1.0)`|`1.0`|Background opacity|
-
-###### `BUI_FONT` is not included as it will conflict with [`fontconfig`](https://www.freedesktop.org/wiki/Software/fontconfig)
+|`BUI_FONT_FAMILY`|`string`|`monospace`|Font family|
+|`BUI_FONT_SIZE`|`<number>`|`10`|Font size|
 
 ### Colors
 First set the hex value of all the colors: `BUI_COLOR_<NAME>="#<HEX>"`.
@@ -131,6 +131,8 @@ Set the terminal color:
 # UI
 export BUI_CURSOR="block"
 export BUI_OPACITY="0.8"
+export BUI_FONT_FAMILY="Iosevka Extended"
+export BUI_FONT_SIZE="12.0"
 
 # Colors
 export BUI_COLOR_DARK="#181818"
