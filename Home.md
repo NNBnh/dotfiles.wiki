@@ -44,8 +44,9 @@ Why choose terminal applications over GUI?
 
 ## Highlights
 - [Elena's configuration files](https://github.com/elenapan/dotfiles) by [Elenapan](https://github.com/elenapan)
-- [A dump repository of `addy-dclxvi` dotfiles](https://github.com/addy-dclxvi/almighty-dotfiles) by [`addy-dclxvi`](https://github.com/addy-dclxvi)
+- [A dump repository of Adhi Pambudi dotfiles](https://github.com/addy-dclxvi/almighty-dotfiles) by [Adhi Pambudi](https://github.com/addy-dclxvi)
 - [Harry's Dotfiles](https://github.com/owl4ce/dotfiles) by [Harry](https://github.com/owl4ce)
+- [Fikri Omar's Dotfiles](https://github.com/fikriomar16/dotfiles) by [Fikri Omar](https://github.com/fikriomar16)
 - [A glorified dotfiles](https://github.com/manilarome/the-glorious-dotfiles) by [Gerome Matilla](https://github.com/manilarome)
 - [Muktazam Hasbi Ashidiqi's theme collections](https://github.com/reorr/my-theme-collection) by [Muktazam Hasbi Ashidiqi](https://github.com/reorr)
 - [Dotfiles for wlroots compositors, optimized for sway](https://github.com/snakedye/wlr_config) by [Snakedye](https://github.com/snakedye)
