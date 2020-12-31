@@ -67,20 +67,20 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|Unix, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker and an Apple fanboy/fangirl|
 
 #### Window managers
-|Name|Weight|Customizable|Description|
-|-|-|-|-|
-|1 [![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge)](http://swaywm.org)|Light|Easy||
-|[![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge)](https://github.com/Airblader/i3)|Light|Easy||
-|[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge)](https://herbstluftwm.org)|Light|Advance||
-|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge)](https://github.com/baskerville/bspwm)|Light|Advance||
-|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge)](https://github.com/conformal/spectrwm)|Semi meh|Very advance||
-|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235E5086.svg?style=for-the-badge)](https://xmonad.org)|Semi meh|Very advance||
-|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23#FF9100.svg?style=for-the-badge)](https://wayfire.org)|Light|Semi Meh||
-|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge)](https://www.fvwm.org)|Semi meh|Easy||
-|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge)](http://fluxbox.org)|Semi meh|Easy||
-|[![Awesome](https://img.shields.io/badge/awesome%20-%23535D6C.svg?style=for-the-badge)](https://awesomewm.org)|Meh|Most Advance||
-|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge)](http://openbox.org)|Meh|Very easy||
-|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge)](http://dwm.suckless.org)|Very light|Hard||
+|Name|[Type](https://wiki.archlinux.org/index.php/Window_manager#Types)|Bar|Menu|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
+|-|-|-|-|-|-|-|-|
+|1 [![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge)](http://swaywm.org)|Tiling|Yes|No|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
+|[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge)](https://herbstluftwm.org)|Tiling|No|No|Border|Normal|Script|
+|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge)](https://github.com/baskerville/bspwm)|Tiling|No|No|Border|Normal|Script|
+|[![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge)](https://github.com/Airblader/i3)|Tiling|Yes|No|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
+|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge)](https://github.com/conformal/spectrwm)|Dynamic|Yes|Yes|Border|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|
+|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235E5086.svg?style=for-the-badge)](https://xmonad.org)|Dynamic|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|
+|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23FF9100.svg?style=for-the-badge)](https://wayfire.org)|Stacking|No|No|Titlebar|Easy|[INI](https://en.wikipedia.org/wiki/INI_file)|
+|[![Awesome](https://img.shields.io/badge/awesome%20-%23535D6C.svg?style=for-the-badge)](https://awesomewm.org)|Dynamic|Yes|Yes|Advance|Hard|[Lua](https://www.lua.org)|
+|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|
+|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge)](http://fluxbox.org)|Stacking|Yes|Yes|Advance|Easy|[Init](https://en.wikipedia.org/wiki/Init)|
+|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge)](http://openbox.org)|Stacking|Yes|Yes|Advance|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|
+|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge)](http://dwm.suckless.org)|Dynamic|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|
 
 #### Font
 |Name|Aesthetic|Ligatures|Description|
