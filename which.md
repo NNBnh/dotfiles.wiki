@@ -69,8 +69,18 @@ Here is a list of software that I have experience and knowledge of, what i choos
 #### Window managers
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
-|1 [![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge)](https://i3wm.org)|||||
-|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge)](http://swaywm.org)|||||
+|1 [![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge)](http://swaywm.org)|Light|Easy||
+|[![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge)](https://github.com/Airblader/i3)|Light|Easy||
+|[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge)](https://herbstluftwm.org)|Light|Advance||
+|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge)](https://github.com/baskerville/bspwm)|Light|Advance||
+|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge)](https://github.com/conformal/spectrwm)|Semi meh|Very advance||
+|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235E5086.svg?style=for-the-badge)](https://xmonad.org)|Semi meh|Very advance||
+|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23#FF9100.svg?style=for-the-badge)](https://wayfire.org)|Light|Semi Meh||
+|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge)](https://www.fvwm.org)|Semi meh|Easy||
+|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge)](http://fluxbox.org)|Semi meh|Easy||
+|[![Awesome](https://img.shields.io/badge/awesome%20-%23535D6C.svg?style=for-the-badge)](https://awesomewm.org)|Meh|Most Advance||
+|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge)](http://openbox.org)|Meh|Very easy||
+|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge)](http://dwm.suckless.org)|Very light|Hard||
 
 #### Font
 |Name|Aesthetic|Ligatures|Description|
@@ -88,7 +98,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |1 [![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
 |2 [![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Yes|No|No|Legacy shell, it's handy to have|
 |[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Zsh)|Not fully|[With plugin](https://github.com/zsh-users/zsh-syntax-highlighting)|Very meh|Takes a lot of time to config and still dissatisfied|
-|[![XONSH](https://img.shields.io/badge/xonsh%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|Buggy|
+|[![ELVISH](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|No|Yes|Meh|Still very new|
+|[![XONSH](https://img.shields.io/badge/xonsh%20-%236389BA.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|[Python](https://www.python.org) but buggy|
 
 ###### Advance completion: completion from man-page and other.
 
@@ -105,8 +116,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |-|-|-|-|
 |1 [![BFM](https://img.shields.io/badge/bfm%20-%23F7CA88.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://github.com/NNBnh/bfm)|CLI|Minimalism|It follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) at it's core, integrate well with your CLI|
 |2 [![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|GUI (Cinnamon)|Less meh|It has everything a backup files manager should have|
-|[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|TUI|Very light|Not very customizable|
-|[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|TUI|Very light|Not very customizable|
+|[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|TUI|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
+|[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|TUI|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/jarun/nnn)|TUI|Light|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile NNN yourself to config which it's suck more|
 |[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)|TUI|Bloat|Takes a lot of time to config and still dissatisfied|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|GUI (XFCE)|Meh|Not as clean and functional as Nemo, don't have undo and other|
@@ -144,7 +155,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |-|-|-|-|-|
 |1 [![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Yes|Semi bloat|Easy|It has everything i need but also has a lot of features that conflict with my [terminal multiplexer](#terminal-multiplexer) (which can be easily disabled). Kitty is easy to configure, strip down to make it run faster, even faster than Alacritty in some cases|
 |[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence", that all|
-|[![ST](https://img.shields.io/badge/st%20-%23222222.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. Looking forward to [InstantOS ST](https://github.com/instantOS/st-instantos)|
+|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. Looking forward to [InstantOS ST](https://github.com/instantOS/st-instantos)|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Light|Meh|Meh, i might prefer ST over URXVT|
 
 ##### Image viewer
