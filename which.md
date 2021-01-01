@@ -21,8 +21,10 @@ Here is a list of software that I have experience and knowledge of, what i choos
 - [Lists](#lists)
   - [System](#system)
     - [Operating system](#operating-system)
+    - [Desktop environments](#desktop-environments)
     - [Window managers](#window-managers)
     - [Font](#font)
+    - [Color scheme](#color-scheme)
   - [Terminal (CLI & TUI)](#terminal-cli--tui)
     - [Shell](#shell)
     - [Terminal multiplexers](#terminal-multiplexers)
@@ -71,18 +73,18 @@ Here is a list of software that I have experience and knowledge of, what i choos
 #### Window managers
 |Name|[Type](https://wiki.archlinux.org/index.php/Window_manager#Types)|Bar|Menu|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
-|1 [![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge)](http://swaywm.org)|Tiling|Yes|No|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
-|[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge)](https://herbstluftwm.org)|Tiling|No|No|Border|Normal|Script|
-|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge)](https://github.com/baskerville/bspwm)|Tiling|No|No|Border|Normal|Script|
-|[![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge)](https://github.com/Airblader/i3)|Tiling|Yes|No|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
-|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge)](https://github.com/conformal/spectrwm)|Dynamic|Yes|Yes|Border|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|
-|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235E5086.svg?style=for-the-badge)](https://xmonad.org)|Dynamic|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|
-|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23FF9100.svg?style=for-the-badge)](https://wayfire.org)|Stacking|No|No|Titlebar|Easy|[INI](https://en.wikipedia.org/wiki/INI_file)|
-|[![Awesome](https://img.shields.io/badge/awesome%20-%23535D6C.svg?style=for-the-badge)](https://awesomewm.org)|Dynamic|Yes|Yes|Advance|Hard|[Lua](https://www.lua.org)|
-|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|
-|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge)](http://fluxbox.org)|Stacking|Yes|Yes|Advance|Easy|[Init](https://en.wikipedia.org/wiki/Init)|
-|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge)](http://openbox.org)|Stacking|Yes|Yes|Advance|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|
-|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge)](http://dwm.suckless.org)|Dynamic|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|
+|1 [![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org)|Tiling|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
+|[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge&logo=analogue&logoColor=FFFFFF)](https://herbstluftwm.org)|Tiling|No|No|Border|Normal|Script|
+|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge&logo=tiktok&logoColor=FFFFFF)](https://github.com/baskerville/bspwm)|Tiling|No|No|Border|Normal|Script|
+|[![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3)|Tiling|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
+|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge&logo=the-spriters-resource&logoColor=FFFFFF)](https://github.com/conformal/spectrwm)|Dynamic|Yes|Yes|Border|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|
+|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235D4F85.svg?style=for-the-badge&logo=haskell&logoColor=FFFFFF)](https://xmonad.org)|Dynamic|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|
+|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23FF9100.svg?style=for-the-badge&logo=firefox&logoColor=FFFFFF)](https://wayfire.org)|Stacking|No|No|Titlebar|Easy|[INI](https://en.wikipedia.org/wiki/INI_file)|
+|[![Awesome](https://img.shields.io/badge/awesomewm%20-%23535D6C.svg?style=for-the-badge&logo=awesomewm&logoColor=FFFFFF)](https://awesomewm.org)|Dynamic|Yes|Yes|Advance|Hard|[Lua](https://www.lua.org)|
+|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|
+|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://en.wikipedia.org/wiki/Init)|
+|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|
+|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|
 
 #### Font
 |Name|Aesthetic|Ligatures|Description|
@@ -92,11 +94,15 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by [Mozilla](https://www.mozilla.org), highly recommended if you are a coder and you only care about ligatures|
 
 #### Color scheme
-|Name|Aesthetic|Ligatures|Description|
-|-|-|-|-|
-|1 [![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka)|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support|
-|[![JetBrains](https://img.shields.io/badge/jetBrains%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), Perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
-|[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by [Mozilla](https://www.mozilla.org), highly recommended if you are a coder and you only care about ligatures|
+|Name|Description|
+|-|-|
+|[![Base16 Eighties](https://img.shields.io/badge/base16_eighties%20-%232D2D2D.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://github.com/chriskempson/base16-default-schemes)||
+|[![Srcery](https://img.shields.io/badge/srcery%20-%2398BC37.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://srcery-colors.github.io)||
+|[![Gruvbox](https://img.shields.io/badge/gruvbox%20-%23282828.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://github.com/morhetz/gruvbox)||
+|[![Monokai](https://img.shields.io/badge/monokai%20-%23F92672.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://monokai.pro)||
+|[![Nord](https://img.shields.io/badge/nord%20-%235E81AC.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://www.nordtheme.com)||
+|[![Dracula](https://img.shields.io/badge/dracula%20-%23BD93f9.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://draculatheme.com)||
+|[![Solarized](https://img.shields.io/badge/solarized%20-%23528DA2.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://ethanschoonover.com/solarized)||
 
 ### Terminal (CLI & TUI)
 ###### For terminal emulator, see [here](#terminal-emulator)
