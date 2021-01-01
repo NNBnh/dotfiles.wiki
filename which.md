@@ -66,6 +66,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com) [![Pop!_OS](https://img.shields.io/badge/pop!__os%20-%23FAA41A.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](https://pop.system76.com) [![Elementary OS](https://img.shields.io/badge/elementary_os%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io) [![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org)|Meh|Bloat|Unix, most stable, addition|Flexible|Debian based distro a.k.a Debian for noob, recommend if you are not a thinker|
 |[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|Unix, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker and an Apple fanboy/fangirl|
 
+#### Desktop environments
+
 #### Window managers
 |Name|[Type](https://wiki.archlinux.org/index.php/Window_manager#Types)|Bar|Menu|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
@@ -88,6 +90,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |1 [![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka)|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support|
 |[![JetBrains Mono](https://img.shields.io/badge/jetBrains_mono%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|From JetBrains, Perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by Mozilla, highly recommended if you are a coder and you only care about ligatures|
+
+#### Color scheme
 
 ### Terminal (CLI & TUI)
 ###### For terminal emulator, see [here](#terminal-emulator)
