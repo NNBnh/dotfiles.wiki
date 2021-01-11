@@ -97,19 +97,19 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |Name|Aesthetic|Ligatures|Description|
 |-|-|-|-|
 |[![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka) 1|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support|
-|[![JetBrains](https://img.shields.io/badge/jetBrains%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), Perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
+|[![JetBrains](https://img.shields.io/badge/jetBrains%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), a perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by [Mozilla](https://www.mozilla.org), highly recommended if you are a coder and you only care about ligatures|
 
 #### Color scheme
-|Name|Description|
-|-|-|
-|[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)||
-|[![Srcery](https://img.shields.io/badge/srcery%20-%2398BC37.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://srcery-colors.github.io)||
-|[![Gruvbox](https://img.shields.io/badge/gruvbox%20-%23FE8019.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://github.com/morhetz/gruvbox)||
-|[![Monokai](https://img.shields.io/badge/monokai%20-%23F92672.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://monokai.pro)||
-|[![Nord](https://img.shields.io/badge/nord%20-%235E81AC.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://www.nordtheme.com)||
-|[![Dracula](https://img.shields.io/badge/dracula%20-%23BD93f9.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://draculatheme.com)||
-|[![Solarized](https://img.shields.io/badge/solarized%20-%23528DA2.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://ethanschoonover.com/solarized)||
+|Name|Color|Description|
+|-|-|-|
+|[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Warm|Made by [Chris Kempson](https://github.com/chriskempson), a surprisingly good color scheme, a perfect blend between Gruvbox (harmony) and Srcery (pop)|
+|[![Nord](https://img.shields.io/badge/nord%20-%235E81AC.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://www.nordtheme.com)|Cool|Made by [Arctic Ice Studio](https://github.com/arcticicestudio): "An arctic, north-bluish color palette. Created for the clean and uncluttered design pattern to achieve a optimal focus and readability for code syntax highlighting and UI components."|
+|[![Gruvbox](https://img.shields.io/badge/gruvbox%20-%23FE8019.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://github.com/morhetz/gruvbox)|Warm|Made by [Pavel Pertsev](https://github.com/morhetz): "Designed as a bright theme with pastel 'retro groove' colors and light/dark mode switching in the way of solarized. The main focus when developing Gruvbox is to keep colors easily distinguishable, contrast enough and still pleasant for the eyes."|
+|[![Srcery](https://img.shields.io/badge/srcery%20-%2398BC37.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://srcery-colors.github.io)|Warm|Made by the [Srcery team](https://github.com/srcery-colors), a good alternative to Gruvbox, with colors that pop out and more vibrant than Gruvbox|
+|[![Dracula](https://img.shields.io/badge/dracula%20-%23BD93f9.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://draculatheme.com)|Cool|Made by [Zeno Rocha](https://zenorocha.com), it's a purple-ly color scheme that look nice and *sweet*, the story behind this color scheme is also very interesting|
+|[![Monokai](https://img.shields.io/badge/monokai%20-%23F92672.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://monokai.pro)|Warm|Made by [Monokai](https://monokai.nl), Monokai (not pro) is my first color scheme that i use, the background color is too bright, and the color scheme isn't fit well with the terminal|
+|[![Solarized](https://img.shields.io/badge/solarized%20-%23528DA2.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://ethanschoonover.com/solarized)|Cool|Made by [Ethan Schoonover](https://ethanschoonover.com), he designed this colorscheme with both precise CIELAB lightness relationships and a refined set of hues based on fixed color wheel relationships. It has been tested extensively in real world use on color calibrated displays and in a variety of lighting conditions... and it available/pre-installed everywhere. But i never find it nice|
 
 ### Terminal (CLI & TUI)
 ###### For terminal emulator, see [here](#terminal-emulator)
@@ -136,9 +136,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 #### Files manager
 |Name|UI|Weight|Description|
 |-|-|-|-|
-|[![BFM](https://img.shields.io/badge/bfm%20-%23F7CA88.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://github.com/NNBnh/bfm) 1|CLI|Minimalism|It follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) at it's core, integrate well with your CLI|
+|[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf) 1|TUI|Light|Very customizable and follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
 |[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo) 2|GUI (Cinnamon)|Less meh|It has everything a backup files manager should have|
-|[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|TUI|Light|Very customizable and follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
 |[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|TUI|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
 |[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|TUI|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/jarun/nnn)|TUI|Light|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile NNN yourself to config which it's suck more|
