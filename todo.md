@@ -1,48 +1,74 @@
 <h1 align="center"><code>#TODO</code></h1>
 <p align="center">Just do it !!!</p>
 
-## `yar` (yet another readline) or `yap` (yet another prompt)
+## `yar` (yet another readline)
 
 ```
 ~/test $ echo 'foo'
 foo
 
-┌──────────────────┐
-│ .git/            │
-│ LICENSE          │
-│ README.md        │
-│ test.sh          │
-└──────────────────┘
-~/test $ echo 'bar'█
+~/test $ kak -help █
+            ┌────────┐─────────────────────────────────┐
+            │-debug  │ display a help message and quit │
+            ┃-help▒▒▒┃─────────────────────────────────┘
+            │-version│
+            │...     │
+            └────────┘
+```
+
+```
+~/test $ kak 'src/' 'README.md' █
+  .git/         ┌─────────────┐
+░░src/░░░░░░░░░░│ 1 │ Hello   │
+  LICENSE       │ 2 │ world!  │
+▒▒README.md▒▒▒▒▒│ 3 │ ---     │
+  test.sh       └─────────────┘
+```
+
+```
+~/test $ kak 'README.md' █
+find: re█______________ (16/24)
+▒▒README.md▒▒▒▒▒┌─────────────┐
+  render.sh     │ 1 │ Hello   │
+  superencrypt  │ 2 │ world!  │
+  bin/reset     │ 3 │ ---     │
+  meme/RREEEE   └─────────────┘
 ```
 
 Feature:
-- Work with any environment (`sh`, **`bash`**, `zsh`, `fish`, `xonsh`, `python`, ...)
-- Have all `fish` cool feature (syntax highlighting, advance completion, ...)
-- file manager (with list integration)
-  - Work with any list (`ls`, `exa`, `lsd`, ...)
-  - Highlight mentioned items on readline
-  - Usage:
-    - Press <kbd>ESC</kbd> on readline to focus on file manager, use file manager key-bind that execute `sh` script
-    - Press <kbd>:</kbd> or <kbd>;</kbd> on file manager to focus on back to readline (keep display the file manager)
-    - On file manager, the selected item's location will be set to environment variables `$YAR` (item under cursor is count as selected)
-    - Focus back to readline will auto type `$YAR` after cursor:
+- Send text to any program or shell (`sh`, `bash`, `zsh`, `fish`, `xonsh`, `python`, ...)
+- Mouse support
+- Can themes
+- Can change left/right, multi line prompt that somehow [Starship prompt](https://starship.rs) can support
+- Can remap key-bind on readline and completion
+- Can hide input to `***` or `   ` (*nothings*) for enter password
+- Have all [Fish](https://fishshell.com) and [Elvish](https://elv.sh) cool feature:
+  - Syntax highlighting
+  - Advance completion:
+    - Can get from:
+      - Via script/config
+      - From man-page
+      - File manager/picker (with list integration like `ls`, `exa`, `lsd`, ...)
+    - Highlight mentioned items on readline
+    - Can preview item
+    - Items can change dynamically, real-time
+    - Finder mode:
+      - Handle case (match case, smart case ...)
+      - Regex support (can turn on/off and what type of regex)
+    - Usage:
+      - Press <kbd>ESC</kbd> on readline to focus on completion, completion key-bind can execute `sh` script (for file manager feature)
+      - Press <kbd>:</kbd> or <kbd>;</kbd> (can be re-bind) on completion to focus on back to readline (keep display the file manager)
+      - Focus back to readline will auto type the selected item before cursor (can be wraped by `'` or anythings you want):
 
 ```
-~/test $ █ $YAR
+~/test $ kak 'item1' 'item2' 'item3' █
 ```
 
-- Config:
-  - Choose environment
-  - Choose list program and their flags
-  - change environment variables of selected item's location
-  - Can remap key-bind on readline and file manager
-  - Change mode:
-    - Mode 1:
-      - list before readline (readline and file manager become one, when press <kbd>Enter</kbd> the list disappears)
-    - Mode 2:
-      - list when change directory
-      - list when working directory have change (can be turned off)
+- Can be use as [FZF](https://github.com/junegunn/fzf) or [Rofi](https://github.com/davatorium/rofi) (Start `yar` in finder mode) altenetive with all of those features:
+  - [FZF features](https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1#L35)
+  - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
+
+###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions)
 
 ## `terminal-explorer`
 `coreutils` alternative. Copy, paste and cut like a GUI file manager.
