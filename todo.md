@@ -64,7 +64,7 @@ Feature:
 ~/test $ kak 'item1' 'item2' 'item3' █
 ```
 
-- Can be use as [FZF](https://github.com/junegunn/fzf) or [Rofi](https://github.com/davatorium/rofi) (Start `yar` in finder mode) altenetive with all of those features:
+- Can be use as [FZF](https://github.com/junegunn/fzf) or [Rofi](https://github.com/davatorium/rofi) altenetive (Start `yar` in finder mode) with all of those features:
   - [FZF features](https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1#L35)
   - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
 
@@ -123,3 +123,5 @@ esac
 # Start
 $action $@ $PWD/
 ```
+
+###### Should take a look at [Hulk](https://github.com/salman-abedin/alfred/blob/master/src/hulk)
