@@ -68,7 +68,7 @@ Feature:
   - [FZF features](https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1#L35)
   - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
 
-###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions)
+###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions)
 
 ## `terminal-explorer`
 `coreutils` alternative. Copy, paste and cut like a GUI file manager.
