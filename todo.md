@@ -83,6 +83,8 @@ Feature:
 |`cp`|`te-paste`|Copy (or move if mark as cut) files location from clipboard to current working directory|
 |`ln`|`te-symlink`|Copy files as symlink|
 |`ln`|`te-hardlink`|Copy files as hardlink|
+||||
+|`rename`|`te-rename`|Batch-rename files using `$EDITOR`|
 
 Codes:
 - In
@@ -124,4 +126,4 @@ esac
 $action $@ $PWD/
 ```
 
-###### Should take a look at [Hulk](https://github.com/salman-abedin/alfred/blob/master/src/hulk)
+###### Should take a look at [Hulk](https://github.com/salman-abedin/alfred/blob/master/src/hulk) and [VimV](https://github.com/thameera/vimv)
