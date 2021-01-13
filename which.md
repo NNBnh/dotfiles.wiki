@@ -27,6 +27,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
     - [Color scheme](#color-scheme)
   - [Terminal (CLI & TUI)](#terminal-cli--tui)
     - [Shell](#shell)
+    - [Prompt](#prompt)
     - [Finder](#finder)
     - [Terminal multiplexers](#terminal-multiplexers)
     - [Files manager](#files-manager)
@@ -122,6 +123,9 @@ Here is a list of software that I have experience and knowledge of, what i choos
 ###### For terminal emulator, see [here](#terminal-emulator)
 
 #### Shell
+
+###### Advance completion: completion from man-page and other.
+
 |Name|POSIX Compliance|Syntax highlighting|Advance completion|Description|
 |-|-|-|-|-|
 |[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com) 1|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
@@ -130,7 +134,9 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![ELVISH](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|No|Yes|Meh|Still very new|
 |[![XONSH](https://img.shields.io/badge/xonsh%20-%236389BA.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|[Python](https://www.python.org) but buggy|
 
-###### Advance completion: completion from man-page and other.
+#### Prompt
+
+#### Finder
 
 #### Terminal multiplexers
 |Name|Weight|Description|
@@ -150,8 +156,6 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/jarun/nnn)|TUI|Light|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile NNN yourself to config which it's suck more|
 |[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)|TUI|Bloat|Takes a lot of time to config and still dissatisfied|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|GUI (XFCE)|Meh|Not as clean and functional as Nemo, don't have undo and other|
-
-#### Finder
 
 #### System monitor
 |Name|Description|
