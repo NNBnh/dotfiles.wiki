@@ -27,6 +27,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
     - [Color scheme](#color-scheme)
   - [Terminal (CLI & TUI)](#terminal-cli--tui)
     - [Shell](#shell)
+    - [Finder](#finder)
     - [Terminal multiplexers](#terminal-multiplexers)
     - [Files manager](#files-manager)
     - [System monitor](#system-monitor)
@@ -78,6 +79,9 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect|
 
 #### Window managers
+
+###### The less addition the window managers have, the lighter and better it is
+
 |Name|[Type](https://wiki.archlinux.org/index.php/Window_manager#Types)|Bar|Menu|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
 |[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) 1|Tiling|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
@@ -101,6 +105,9 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by [Mozilla](https://www.mozilla.org), highly recommended if you are a coder and you only care about ligatures|
 
 #### Color scheme
+
+###### Paid color schemes are not included
+
 |Name|Color|Description|
 |-|-|-|
 |[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Warm|Made by [Chris Kempson](https://github.com/chriskempson), a surprisingly good color scheme, a perfect blend between Gruvbox (harmony) and Srcery (pop)|
@@ -144,6 +151,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)|TUI|Bloat|Takes a lot of time to config and still dissatisfied|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|GUI (XFCE)|Meh|Not as clean and functional as Nemo, don't have undo and other|
 
+#### Finder
+
 #### System monitor
 |Name|Description|
 |-|-|
@@ -167,8 +176,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 #### Matrix
 |Name|Description|
 |-|-|
-|[![Cmatrix](https://img.shields.io/badge/cmatrix%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/abishekvashok/cmatrix) 1|The only reason i use it is because it's available everywhere|
-|[![Unimatrix](https://img.shields.io/badge/unimatrix%20-%23000000.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/will8211/unimatrix)|Every cool and customizable, the only drawback is that it's not widely available|
+|[![Unimatrix](https://img.shields.io/badge/unimatrix%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/will8211/unimatrix) 1|Every cool and customizable, the only drawback is that it's not widely available|
+|[![Cmatrix](https://img.shields.io/badge/cmatrix%20-%23000000.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/abishekvashok/cmatrix)|It is because it's available everywhere, that all...|
 
 ### Applications (GUI)
 #### Files
