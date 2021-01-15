@@ -3,7 +3,7 @@
 <p align="center"><img width="50%" src="https://github.com/NNBnh/dots/blob/master/extra/logo.png"></p>
 
 # [Home](https://github.com/NNBnh/dots/wiki)
-- [Gallery](https://github.com/NNBnh/dots/discussions/2)
+- [Gallery](https://github.com/NNBnh/dots/discussions/7)
 - [Q&A](https://github.com/NNBnh/dots/discussions/2)
 
 ## Blogs
