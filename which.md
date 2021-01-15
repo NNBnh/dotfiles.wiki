@@ -27,7 +27,6 @@ Here is a list of software that I have experience and knowledge of, what i choos
     - [Color scheme](#color-scheme)
   - [Terminal (CLI & TUI)](#terminal-cli--tui)
     - [Shell](#shell)
-    - [Prompt](#prompt)
     - [Finder](#finder)
     - [Terminal multiplexers](#terminal-multiplexers)
     - [Files manager](#files-manager)
@@ -83,25 +82,23 @@ Here is a list of software that I have experience and knowledge of, what i choos
 
 ###### The less addition the window managers have, the lighter and better it is
 
-|Name|[Type](https://wiki.archlinux.org/index.php/Window_manager#Types)|Bar|Menu|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
+|Name|[Type](https://wiki.archlinux.org/index.php/Window_manager#Types)|[Bar](https://en.wikipedia.org/wiki/Taskbar)|[Menu](https://en.wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
-|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) 1|Tiling|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
-|[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge&logo=analogue&logoColor=FFFFFF)](https://herbstluftwm.org)|Tiling|No|No|Border|Normal|Script|
-|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge&logo=tiktok&logoColor=FFFFFF)](https://github.com/baskerville/bspwm)|Tiling|No|No|Border|Normal|Script|
-|[![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3)|Tiling|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|
-|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge&logo=the-spriters-resource&logoColor=FFFFFF)](https://github.com/conformal/spectrwm)|Dynamic|Yes|Yes|Border|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|
-|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235D4F85.svg?style=for-the-badge&logo=haskell&logoColor=FFFFFF)](https://xmonad.org)|Dynamic|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|
-|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23FF9100.svg?style=for-the-badge&logo=firefox&logoColor=FFFFFF)](https://wayfire.org)|Stacking|No|No|Titlebar|Easy|[INI](https://en.wikipedia.org/wiki/INI_file)|
-|[![Awesome](https://img.shields.io/badge/awesomewm%20-%23535D6C.svg?style=for-the-badge&logo=awesomewm&logoColor=FFFFFF)](https://awesomewm.org)|Dynamic|Yes|Yes|Advance|Hard|[Lua](https://www.lua.org)|
-|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|
-|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://en.wikipedia.org/wiki/Init)|
-|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|
-|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|
+|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3) 1|Tiling|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is the best window managers because it's using tree tiling system, this allows for more flexible layouts than the column-based approach used by other window managers|
+|[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge&logo=analogue&logoColor=FFFFFF)](https://herbstluftwm.org)|Tiling|No|No|Border|Normal|Script|A perfect blend between BSPWM (tiling) and Xmonad (dynamic)|
+|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge&logo=tiktok&logoColor=FFFFFF)](https://github.com/baskerville/bspwm)|Tiling|No|No|Border|Normal|Script|My first window managers, very minimalistic but it's using **binary** tree tiling system which is confusing|
+|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge&logo=the-spriters-resource&logoColor=FFFFFF)](https://github.com/conformal/spectrwm)|Dynamic|Yes|Yes|Border|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|Xmonad but better|
+|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235D4F85.svg?style=for-the-badge&logo=haskell&logoColor=FFFFFF)](https://xmonad.org)|Dynamic|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|A dynamic window managers but lighter and way easier to config than Awesome WM|
+|[![Awesome WM](https://img.shields.io/badge/awesomewm%20-%23535D6C.svg?style=for-the-badge&logo=awesomewm&logoColor=FFFFFF)](https://awesomewm.org)|Dynamic|Yes|Yes|Advance|Hard|[Lua](https://www.lua.org)|It's have a powerful widget system that can be any UI elements from taskbar to menu, dashboard ,lockscreen..., its takes a lot of time to config and you have to learn [Awesome API](https://awesomewm.org/apidoc/index.html)|
+|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|Awesome WM without widgets|
+|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://en.wikipedia.org/wiki/Init)|Openbox but a bit more advance|
+|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|User friendly, it's window decoration isn't as good as other|
+|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile DWM yourself to config which it's suck more|
 
 #### Font
 |Name|Aesthetic|Ligatures|Description|
 |-|-|-|-|
-|[![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka) 1|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support|
+|[![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka) 1|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i create and use my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono)|
 |[![JetBrains](https://img.shields.io/badge/jetBrains%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), a perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by [Mozilla](https://www.mozilla.org), highly recommended if you are a coder and you only care about ligatures|
 
@@ -132,16 +129,19 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash) 2|Yes|No|No|Legacy shell, it's handy to have|
 |[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Zsh)|Not fully|[With plugin](https://github.com/zsh-users/zsh-syntax-highlighting)|Very meh|Takes a lot of time to config and still dissatisfied|
 |[![ELVISH](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|No|Yes|Meh|Still very new|
-|[![XONSH](https://img.shields.io/badge/xonsh%20-%236389BA.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|[Python](https://www.python.org) but buggy|
-
-#### Prompt
+|[![XONSH](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|[Python](https://www.python.org) but buggy|
 
 #### Finder
+|Name|Description|
+|-|-|
+|[![FZF](https://img.shields.io/badge/fzf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/junegunn/fzf) 1|Extremely customizable|
+|[![Skim](https://img.shields.io/badge/skim%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/lotabout/skim)|Not as customizable as FZF, it's [exclusive feature](https://github.com/lotabout/skim#differences-to-fzf) isn't useful enough to use it over FZF|
+|[![FZY](https://img.shields.io/badge/fzy%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/jhawthorn/fzy)|Super fast and minimalistic, other than that it have nothing|
 
 #### Terminal multiplexers
 |Name|Weight|Description|
 |-|-|-|
-|1[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Minimalism|Terminal sessions is all i need, everything else is the job of the window manager|
+|[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco) 1|Minimalism|Terminal sessions is all i need, everything else is the job of the window manager|
 |[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For noob|
@@ -180,8 +180,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 #### Matrix
 |Name|Description|
 |-|-|
-|[![Unimatrix](https://img.shields.io/badge/unimatrix%20-%23000000.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/will8211/unimatrix) 1|Every cool and customizable, the only drawback is that it's not widely available|
-|[![Cmatrix](https://img.shields.io/badge/cmatrix%20-%23000000.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/abishekvashok/cmatrix)|It is because it's available everywhere, that all...|
+|[![Unimatrix](https://img.shields.io/badge/unimatrix%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/will8211/unimatrix) 1|Every cool and customizable, the only drawback is that it's not widely available|
+|[![Cmatrix](https://img.shields.io/badge/cmatrix%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/abishekvashok/cmatrix)|It is because it's available everywhere, that all...|
 
 ### Applications (GUI)
 #### Files
