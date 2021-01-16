@@ -83,6 +83,19 @@ export XDG_TEMPLATES_DIR="$XDG_DESKTOP_DIR"
 export XDG_VIDEOS_DIR="$XDG_DESKTOP_DIR"
 ```
 
+- Remember to change XDG directories:
+
+```sh
+xdg-user-dirs-update --set DESKTOP     "$XDG_DESKTOP_DIR"
+xdg-user-dirs-update --set DOCUMENTS   "$XDG_DOCUMENTS_DIR"
+xdg-user-dirs-update --set DOWNLOAD    "$XDG_DOWNLOAD_DIR"
+xdg-user-dirs-update --set MUSIC       "$XDG_MUSIC_DIR"
+xdg-user-dirs-update --set PICTURES    "$XDG_PICTURES_DIR"
+xdg-user-dirs-update --set PUBLICSHARE "$XDG_PUBLICSHARE_DIR"
+xdg-user-dirs-update --set TEMPLATES   "$XDG_TEMPLATES_DIR"
+xdg-user-dirs-update --set VIDEOS      "$XDG_VIDEOS_DIR"
+```
+
 - For applications and other just take a look at [this list](https://wiki.archlinux.org/index.php/XDG_Base_Directory#Support) and do as they said:
 
 ```sh
