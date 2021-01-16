@@ -8,7 +8,8 @@
 
 ## Blogs
 - [WH.I.CH](which)
-- [*BUI*](bui)
+- [*BUI* colors management](bui)
+- [Build your own font](bui)
 - [Spring cleaning your `$HOME`](spring-cleaning)
 - [Become a *Hackerman*](hackerman)
 - [`#TODO`](todo)
