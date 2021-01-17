@@ -4,9 +4,9 @@
 
 ## About
 
-This tutorial shows you how to build a custom [Iosevka](https://github.com/be5invis/Iosevka) font.
+> Build a custom [Iosevka](https://github.com/be5invis/Iosevka) font is easier than i thought.
 
-> This is how i made [*Bmono*](https://github.com/NNBnh/bmono).
+This tutorial shows you how to build a [custom Iosevka](https://github.com/be5invis/Iosevka#customized-build) font with three lines of command, this is how i made [*Bmono*](https://github.com/NNBnh/bmono).
 
 ## Contents
 - [About](#about)
