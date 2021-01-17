@@ -1,9 +1,12 @@
 <h1 align="center">Build your own font</h1>
 <p align="center">With Iosevka customized build</p>
-<p align="center"><a href="https://github.com/be5invis/Iosevka"><img src="https://raw.githubusercontent.com/be5invis/Iosevka/master/images/matrix.png"></a></p>
-<h6 align="center">Artwork by <a href="https://github.com/be5invis">Belleve</a></h6>
+<p align="center"><a href="https://github.com/NNBnh/bmono"><img src="https://user-images.githubusercontent.com/43980777/104830668-66adf980-58b3-11eb-8e16-a4c8bbf33575.png"></a></p>
 
 ## About
+
+This tutorial shows you how to build a custom [Iosevka](https://github.com/be5invis/Iosevka) font.
+
+> This is how i made [*Bmono*](https://github.com/NNBnh/bmono).
 
 ## Contents
 - [About](#about)
