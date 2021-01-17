@@ -1,5 +1,24 @@
 <h1 align="center"><code>#TODO</code></h1>
-<p align="center">Just do it !!!</p>
+<p align="center">Hope someone make this dream come true</p>
+
+## About
+
+This my `#todo` list, list of things that i wish i (or anyone) could make theme exist.
+
+## Contents
+
+- [About](#about)
+- [Contents](#contents)
+- [Backpack](#backpack)
+- [YAR](#yar-yet-another-readline)
+- [Terminal explorer](#terminal-explorer)
+
+
+## `backpack`
+
+A "One for all" package manager, a package manager wrapper that works on any distro that finds and matches an exact package between the package manager.
+
+[Learn more here](https://github.com/NNBnh/bawkpack#purpose)
 
 ## `yar` (yet another readline)
 
@@ -66,6 +85,7 @@ Feature:
 
 - Can be use as [FZF](https://github.com/junegunn/fzf) or [Rofi](https://github.com/davatorium/rofi) altenetive (Start `yar` in finder mode) with all of those features:
   - [FZF features](https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1#L35)
+  - [Skim feature](https://github.com/lotabout/skim#differences-to-fzf)
   - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
 
 ###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions)
@@ -78,7 +98,7 @@ Feature:
 |`cp`|`te-copy`|Copy files location to clipboard|
 |`mv`|`te-cut`|Copy file's location to clipboard and mark as cut|
 |`rm`(`mv`)|`te-cutvi`|cut like the delete function in `vi` (move to trash then cut from trash)|
-|`rm`|`te-trash`|Move to trash|
+|`rm` or `trash-cli`|`te-trash`|Move to trash|
 ||||
 |`cp`|`te-paste`|Copy (or move if mark as cut) files location from clipboard to current working directory|
 |`ln`|`te-symlink`|Copy files as symlink|
