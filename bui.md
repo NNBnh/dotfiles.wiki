@@ -25,7 +25,7 @@ Set the user interface:
 
 |Value|Invalid|Default|Description|
 |-|-|-|-|
-|`BUI_CURSOR`|`(block\|beam [0.0 - 1.0]\|underline [0.0 - 1.0])`|`block`|Cursor shape, if it's `beam` or `underline` you can set it's thickness|
+|`BUI_CURSOR`|`(block\|beam\|underline)`|`block`|Cursor shape, if it's `beam` or `underline` you can set it's thickness|
 |`BUI_OPACITY`|`(0.0 - 1.0)`|`1.0`|Background opacity|
 |`BUI_FONT_FAMILY`|`string`|`monospace`|Font family|
 |`BUI_FONT_SIZE`|`<number>`|`10`|Font size|
