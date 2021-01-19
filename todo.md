@@ -12,6 +12,7 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
 - [Backpack](#backpack)
 - [YAR](#yar-yet-another-readline)
 - [Terminal explorer](#terminal-explorer)
+- [Bterminal](#bterminal)
 
 ## `backpack`
 
@@ -172,3 +173,30 @@ $action $@ $PWD/
 ```
 
 ###### Should take a look at [Hulk](https://github.com/salman-abedin/alfred/blob/master/src/hulk) and [VimV](https://github.com/thameera/vimv)
+
+## `Bterminal`
+
+[ST-base](https://st.suckless.org) terminal with:
+- Windows:
+  - https://st.suckless.org/patches/alpha
+  - https://st.suckless.org/patches/anysize
+  - https://st.suckless.org/patches/vertcenter
+  - https://st.suckless.org/patches/hidecursor
+  - https://st.suckless.org/patches/desktopentry
+  - https://st.suckless.org/patches/netwmicon
+- Display:
+  - https://st.suckless.org/patches/bold-is-not-bright
+  - https://st.suckless.org/patches/ligatures
+  - https://st.suckless.org/patches/sync
+- Escapes:
+  - https://st.suckless.org/patches/blinking_cursor
+  - https://st.suckless.org/patches/osc_10_11_12_2
+  - https://st.suckless.org/patches/xclearwin
+- Inputs:
+  - https://st.suckless.org/patches/delkey
+  - https://st.suckless.org/patches/universcroll
+- Supports:
+  - https://st.suckless.org/patches/w3m
+  - https://st.suckless.org/patches/workingdir
+
+###### Should take a look at [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html)
