@@ -25,10 +25,13 @@ Set the user interface:
 
 |Value|Invalid|Default|Description|
 |-|-|-|-|
-|`BUI_CURSOR`|`(block\|beam\|underline)`|`block`|Cursor shape, if it's `beam` or `underline` you can set it's thickness|
+|`BUI_CURSOR`|`(block\|beam\|underline)`|`block`|Cursor shape|
+|`BUI_CURSOR_BLINK`|`(true\|false)`|`true`|Cursor blink|
 |`BUI_OPACITY`|`(0.0 - 1.0)`|`1.0`|Background opacity|
-|`BUI_FONT_FAMILY`|`string`|`monospace`|Font family|
+|`BUI_FONT_FAMILY`|`string`|`Sans Serif`|Font family|
 |`BUI_FONT_SIZE`|`<number>`|`10`|Font size|
+|`BUI_FONT_MONO_FAMILY`|`string`|`Monospace`|Fixed-width font family|
+|`BUI_FONT_MONO_SIZE`|`<number>`|`10`|Fixed-width font size|
 
 ### Colors
 First set the hex value of all the colors: `BUI_COLOR_<NAME>="#<HEX>"`.
