@@ -20,13 +20,11 @@ This tutorial shows you how to build a [custom Iosevka](https://github.com/be5in
 - [`docker`](https://www.docker.com) to handling the build environment
 
 ## Configuration
-
 You can use [the Customizer](https://be5invis.github.io/Iosevka/customizer) to create the build plan, and/or manulally edit them, following [this instructions](https://github.com/be5invis/Iosevka#configuring-custom-build).
 
 Then write it into a file name `private-build-plans.toml`
 
 ## Build
-
 Make sure docker daemon is running in the background:
 
 ```sh
