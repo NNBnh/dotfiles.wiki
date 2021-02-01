@@ -11,7 +11,6 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
 - [Contents](#contents)
 - [Backpack](#backpack)
 - [YAR](#yar-yet-another-readline)
-- [Terminal explorer](#terminal-explorer)
 - [Bterminal](#bterminal)
 
 ## `backpack`
@@ -115,64 +114,6 @@ Feature:
   - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
 
 ###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions)
-
-## `terminal-explorer`
-`coreutils` alternative. Copy, paste and cut like a GUI file manager.
-
-|`coreutils`|`terminal-explorer`|Explains|
-|-|-|-|
-|`cp`|`te-copy`|Copy files location to clipboard|
-|`mv`|`te-cut`|Copy file's location to clipboard and mark as cut|
-|`rm`(`mv`)|`te-cutvi`|cut like the delete function in `vi` (move to trash then cut from trash)|
-|`rm` or `trash-cli`|`te-trash`|Move to trash|
-||||
-|`cp`|`te-paste`|Copy (or move if mark as cut) files location from clipboard to current working directory|
-|`ln`|`te-symlink`|Copy files as symlink|
-|`ln`|`te-hardlink`|Copy files as hardlink|
-||||
-|`rename`|`te-rename`|Batch-rename files using `$EDITOR`|
-
-Codes:
-- In
-
-```sh
-# Functions
-copy-location() {
-}
-
-mark-cut() {
-}
-
-move-to-trash() {
-	rsync --recursive --archive -hh --partial --info=stats1 --info=progress2 --modify-window=1 --remove-source-files $@ ${XDG_DATA_HOME:-"$HOME/.local/share"}/Trash/
-}
-
-
-# Start
-case $0 in
-	'te-copy')  copy-location                          ;;
-	'te-cut')   copy-location; mark-cut                ;;
-	'te-cutvi') move-to-trash                          ;;
-	'te-trash') move-to-trash; copy-location; mark-cut ;;
-esac
-```
-
-- Out
-
-```sh
-# Values
-case $0 in
-	'te-paste')    action='rsync --recursive --archive -hh --partial --info=stats1 --info=progress2 --modify-window=1' ;;
-	'te-symlink')  action='ln --interactive --symbolic' ;;
-	'te-hardlink') action='ln --interactive' ;;
-esac
-
-
-# Start
-$action $@ $PWD/
-```
-
-###### Should take a look at [Hulk](https://github.com/salman-abedin/alfred/blob/master/src/hulk) and [VimV](https://github.com/thameera/vimv)
 
 ## `Bterminal`
 
