@@ -140,4 +140,4 @@ Feature:
   - https://st.suckless.org/patches/w3m
   - https://st.suckless.org/patches/workingdir
 
-###### Should take a look at [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html)
+###### Should take a look at [Contour](https://github.com/christianparpart/contour) and [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html)
