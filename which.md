@@ -27,6 +27,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
     - [Color scheme](#color-scheme)
   - [Terminal (CLI & TUI)](#terminal-cli--tui)
     - [Shell](#shell)
+    - [Script](#shell)
     - [Finder](#finder)
     - [Terminal multiplexers](#terminal-multiplexers)
     - [Files manager](#files-manager)
@@ -118,18 +119,23 @@ Here is a list of software that I have experience and knowledge of, what i choos
 
 ### Terminal (CLI & TUI)
 ###### For terminal emulator, see [here](#terminal-emulator)
-
 #### Shell
-
 ###### Advance completion: completion from man-page and other.
-
-|Name|POSIX Compliance|Syntax highlighting|Advance completion|Description|
+|Name|POSIX compliance|Syntax highlighting|Advance completion|Description|
 |-|-|-|-|-|
 |[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com) 1|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash) 2|Yes|No|No|Legacy shell, it's handy to have|
 |[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Zsh)|Not fully|[With plugin](https://github.com/zsh-users/zsh-syntax-highlighting)|Very meh|Takes a lot of time to config and still dissatisfied|
 |[![ELVISH](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|No|Yes|Meh|Still very new|
 |[![XONSH](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|[Python](https://www.python.org) but buggy|
+
+#### Script
+|Name|Description|
+|-|-|
+|[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) 1|Super [minimalistic and fast](https://unix.stackexchange.com/questions/148035/is-dash-or-some-other-shell-faster-than-bash) [POSIX compliance](https://en.wikipedia.org/wiki/POSIX) shell|
+|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash) 2|Legacy shell, it's handy to run script from other people|
+|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 3|The most popular programming language, it's handy to run script from other people|
+|[![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|it encouraging users to write portable shell scripts, but not released yet|
 
 #### Finder
 |Name|Description|
