@@ -83,6 +83,9 @@ People can help add or improve packages on package repository like how [Launchbo
     - [FZF features](https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1#L35)
     - [Skim feature](https://github.com/lotabout/skim#differences-to-fzf)
     - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
+- **LSP CLI**: [language server protocol](https://microsoft.github.io/language-server-protocol) CLI to integrate with **Text field** or other editor
+
+Here are some demonstration:
 
 ```console
 ~/test $ echo 'foo'
