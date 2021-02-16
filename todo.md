@@ -2,19 +2,17 @@
 <p align="center">Hope someone make this dream come true</p>
 
 ## About
-
 This my `#todo` list, list of things that i wish i (or anyone) could make theme exist.
 
 ## Contents
-
 - [About](#about)
 - [Contents](#contents)
 - [Backpack](#backpack)
-- [YAR](#yar-yet-another-readline)
+- [Editor](#editor)
 - [Bterminal](#bterminal)
+- [Other](#other)
 
-## `backpack`
-
+## Backpack
 A "One for all" package manager, a package manager wrapper that works on any distro that finds and matches an exact package between the package manager.
 
 Example:
@@ -45,8 +43,9 @@ xbps = "godot"
 
 People can help add or improve packages on package repository like how [Launchbox](https://gamesdb.launchbox-app.com) manager it database.
 
-## `yar` (yet another readline)
+###### Should take a look at [Repology](https://repology.org/).
 
+## Editor
 ```
 ~/test $ echo 'foo'
 foo
@@ -113,10 +112,9 @@ Feature:
   - [Skim feature](https://github.com/lotabout/skim#differences-to-fzf)
   - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
 
-###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions)
+###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions).
 
-## `Bterminal`
-
+## Bterminal
 [ST-base](https://st.suckless.org) terminal with:
 - Windows:
   - https://st.suckless.org/patches/alpha
@@ -139,5 +137,12 @@ Feature:
 - Supports:
   - https://st.suckless.org/patches/w3m
   - https://st.suckless.org/patches/workingdir
+  - Emoji
 
-###### Should take a look at [Contour](https://github.com/christianparpart/contour) and [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html)
+###### Should take a look at [Contour](https://github.com/christianparpart/contour) and [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html).
+
+## Other
+- **List everythings**: (a.k.a `le`) general purpose list program using `colume`, `sed` and maybe `jq`
+- **Metadata**: `ls` and [`hulk`](https://github.com/salman-abedin/alfred/blob/master/src/hulk) alternative using [Exiftool](https://exiftool.org) with `le` (note: [Exiftool's issues](https://github.com/exiftool/exiftool/issues/73))
+- **Bottom**: `top` alternative using `ps` with `le` (note: [Procs](https://github.com/dalance/procs))
+- **SSmana**: session manager that is [Abduco](https://www.brain-dump.org/projects/abduco) + [Scroll](https://tools.suckless.org/scroll) + [`bui-terminal`](https://github.com/NNBnh/bui-terminal) + [`scrollback_pager`](https://sw.kovidgoyal.net/kitty/conf.html?highlight=pager#opt-kitty.scrollback_pager)
