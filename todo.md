@@ -47,7 +47,44 @@ People can help add or improve packages on package repository like how [Launchbo
 ###### Should take a look at [Repology](https://repology.org/).
 
 ## Editor
-```
+- **Text field**: [XI](https://xi-editor.io) frontend
+  - Have all [Kakoune](http://kakoune.org) cool feature (or be a [Kakoune](http://kakoune.org) remake)
+  - Use I-beam cursor base selection/interaction
+  - It be any size smaller than the terminal, can be use inside a CLI environment as a realine or even as a prompt to run command inside itself
+    - Send text to any program or shell (`sh`, `bash`, `zsh`, `fish`, `xonsh`, `python`, ...)
+  - Can hide input to `***` or `   ` (*nothings*) for enter password
+  - Mouse support
+  - Can remap key-bind
+  - Can themes with **ANSIly** and respect terminal theming like [`bui-terminal`](https://github.com/NNBnh/bui-terminal)
+  - Integrate well with shell and other programs below
+- **ANSIly**: CLI tool that add colors to a text stream like [colout](https://nojhan.github.io/colout) or [BAT](https://github.com/sharkdp/bat) to support syntax highlighting (work like [colout](https://nojhan.github.io/colout) and can even replace [LOLcat](https://github.com/busyloop/lolcat)).
+- **Menu**: drop down menu that can use **Text field** to get text or be use inside **Text field** as a popup complete menu
+  - Can change left/right, multi line prompt that somehow [Starship prompt](https://starship.rs) can support
+  - Have all [Fish](https://fishshell.com) and [Elvish](https://elv.sh) cool feature:
+    - Advance completion:
+      - Can get from:
+        - Via script/config or [any completion method that Kakoune's `define-command` command have](https://github.com/mawww/kakoune/blob/master/doc/pages/commands.asciidoc#declaring-new-commands)
+        - From man-page
+        - File manager/picker (with list integration like `ls`, `exa`, `lsd`, ...)
+      - Highlight mentioned items on readline
+      - Can preview item
+      - Items can change dynamically, real-time
+      - Finder mode:
+        - Handle case (match case, smart case ...)
+        - Regex support (can turn on/off and what type of regex)
+      - Usage:
+        - Press <kbd>ESC</kbd> on readline to focus on completion, completion key-bind can execute `sh` script (for file manager feature)
+        - Press <kbd>:</kbd> or <kbd>;</kbd> (can be re-bind) on completion to focus on back to readline (keep display the file manager)
+        - Focus back to readline will auto type the selected item before cursor (can be wraped by `'` or anythings you want):
+        ```
+        ~/test $ kak 'item1' 'item2' 'item3' █
+        ```
+  - Can be use as [FZF](https://github.com/junegunn/fzf) or [Rofi](https://github.com/davatorium/rofi) altenetive (Start `yar` in finder mode) with all of those features:
+    - [FZF features](https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1#L35)
+    - [Skim feature](https://github.com/lotabout/skim#differences-to-fzf)
+    - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
+
+```console
 ~/test $ echo 'foo'
 foo
 
@@ -60,7 +97,7 @@ foo
             └────────┘
 ```
 
-```
+```console
 ~/test $ kak 'src/' 'README.md' █
   .git/         ┌─────────────┐
 ░░src/░░░░░░░░░░│ 1 │ Hello   │
@@ -69,7 +106,7 @@ foo
   test.sh       └─────────────┘
 ```
 
-```
+```console
 ~/test $ kak 'README.md' █
 find: re█______________ (16/24)
 ▒▒README.md▒▒▒▒▒┌─────────────┐
@@ -78,40 +115,6 @@ find: re█______________ (16/24)
   bin/reset     │ 3 │ ---     │
   meme/RREEEE   └─────────────┘
 ```
-
-Feature:
-- Send text to any program or shell (`sh`, `bash`, `zsh`, `fish`, `xonsh`, `python`, ...)
-- Mouse support
-- Can themes
-- Can change left/right, multi line prompt that somehow [Starship prompt](https://starship.rs) can support
-- Can remap key-bind on readline and completion
-- Can hide input to `***` or `   ` (*nothings*) for enter password
-- Have all [Fish](https://fishshell.com) and [Elvish](https://elv.sh) cool feature:
-  - Syntax highlighting
-  - Advance completion:
-    - Can get from:
-      - Via script/config
-      - From man-page
-      - File manager/picker (with list integration like `ls`, `exa`, `lsd`, ...)
-    - Highlight mentioned items on readline
-    - Can preview item
-    - Items can change dynamically, real-time
-    - Finder mode:
-      - Handle case (match case, smart case ...)
-      - Regex support (can turn on/off and what type of regex)
-    - Usage:
-      - Press <kbd>ESC</kbd> on readline to focus on completion, completion key-bind can execute `sh` script (for file manager feature)
-      - Press <kbd>:</kbd> or <kbd>;</kbd> (can be re-bind) on completion to focus on back to readline (keep display the file manager)
-      - Focus back to readline will auto type the selected item before cursor (can be wraped by `'` or anythings you want):
-
-```
-~/test $ kak 'item1' 'item2' 'item3' █
-```
-
-- Can be use as [FZF](https://github.com/junegunn/fzf) or [Rofi](https://github.com/davatorium/rofi) altenetive (Start `yar` in finder mode) with all of those features:
-  - [FZF features](https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1#L35)
-  - [Skim feature](https://github.com/lotabout/skim#differences-to-fzf)
-  - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
 
 ###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions).
 
@@ -150,7 +153,7 @@ Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_t
 - Because container config with [CSS](https://en.wikipedia.org/wiki/CSS) so it can do gaps, borders, rounded corners and maybe even blur
 
 ## Other
-- **List everythings**: (a.k.a `le`) general purpose list program using `colume`, `sed` and maybe `jq`
+- **List everythings**: (a.k.a `le`) general purpose list program using `colume`, `sed` and maybe [`jq`](https://stedolan.github.io/jq)
 - **Metadata**: `ls` and [`hulk`](https://github.com/salman-abedin/alfred/blob/master/src/hulk) alternative using [Exiftool](https://exiftool.org) with `le` (note: [Exiftool's issues](https://github.com/exiftool/exiftool/issues/73))
 - **Bottom**: `top` alternative using `ps` with `le` (note: [Procs](https://github.com/dalance/procs))
 - **SSmana**: session manager that is [Abduco](https://www.brain-dump.org/projects/abduco) + [Scroll](https://tools.suckless.org/scroll) + [`bui-terminal`](https://github.com/NNBnh/bui-terminal) + [`scrollback_pager`](https://sw.kovidgoyal.net/kitty/conf.html?highlight=pager#opt-kitty.scrollback_pager)
