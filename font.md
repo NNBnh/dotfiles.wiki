@@ -1,6 +1,6 @@
 <h1 align="center">Build your own font</h1>
 <p align="center">With Iosevka customized build</p>
-<p align="center"><a href="https://github.com/NNBnh/bmono"><img src="https://user-images.githubusercontent.com/43980777/104830668-66adf980-58b3-11eb-8e16-a4c8bbf33575.png"></a></p>
+<p align="center"><a href="https://github.com/NNBnh/bmono"><img src="https://user-images.githubusercontent.com/43980777/108042889-fdb4cf80-7072-11eb-8c1e-2858c6260e01.png"></a></p>
 
 ## About
 
