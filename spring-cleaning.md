@@ -146,7 +146,7 @@ mv --interactive $HOME/Templates $HOME/test
 mv --interactive $HOME/Videos    $HOME/test
 ```
 
-###### See my [Setup script](https://github.com/NNBnh/dots/blob/master/setup#L31) for more information and explanations.
+###### See my [Setup script](https://github.com/NNBnh/dots/blob/master/setup) for more information and explanations.
 
 ## Result
 This is what my `$HOME` directory structure look like:
