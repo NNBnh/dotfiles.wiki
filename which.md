@@ -156,11 +156,11 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |Name|UI|Weight|Description|
 |-|-|-|-|
 |[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf) 1|TUI|Light|Very customizable and follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
-|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo) 2|GUI (Cinnamon)|Less meh|It has everything a backup files manager should have|
 |[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|TUI|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
 |[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|TUI|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/jarun/nnn)|TUI|Light|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile NNN yourself to config which it's suck more|
 |[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)|TUI|Bloat|Takes a lot of time to config and still dissatisfied|
+|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|GUI (Cinnamon)|Less meh|It has everything a backup files manager should have|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|GUI (XFCE)|Meh|Not as clean and functional as Nemo, don't have undo and other|
 
 #### System monitor
