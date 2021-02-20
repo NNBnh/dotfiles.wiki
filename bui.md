@@ -25,11 +25,17 @@ Set the user interface:
 
 |Value|Invalid|Default|Description|
 |-|-|-|-|
+|`BUI_GTK_THEME`|`string`||GTK theme|
+|`BUI_ICON_THEME`|`string`||Icon theme|
+|`BUI_MOUSE_CURSOR`|`string`||Mouse cursor theme|
+|`BUI_BORDER_SIZE`|`<number>`|`1.0`|Border size|
+|`BUI_GAPS_SIZE`|`<number>`|`0.0`|Gaps size|
+|`BUI_FONT_FAMILY`|`string`|`Sans Serif`|Font family|
+|`BUI_FONT_SIZE`|`<number>`|`10`|Font size|
+|||||
 |`BUI_CURSOR`|`(block\|beam\|underline)`|`block`|Cursor shape|
 |`BUI_CURSOR_BLINK`|`(true\|false)`|`true`|Cursor blink|
 |`BUI_OPACITY`|`(0.0 - 1.0)`|`1.0`|Background opacity|
-|`BUI_FONT_FAMILY`|`string`|`Sans Serif`|Font family|
-|`BUI_FONT_SIZE`|`<number>`|`10`|Font size|
 |`BUI_FONT_MONO_FAMILY`|`string`|`Monospace`|Fixed-width font family|
 |`BUI_FONT_MONO_SIZE`|`<number>`|`10`|Fixed-width font size|
 
