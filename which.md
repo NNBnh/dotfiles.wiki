@@ -141,7 +141,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |Name|Description|
 |-|-|
 |[![FZF](https://img.shields.io/badge/fzf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/junegunn/fzf) 1|Extremely customizable|
-|[![Skim](https://img.shields.io/badge/skim%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/lotabout/skim)|Not as customizable as FZF, it's [exclusive feature](https://github.com/lotabout/skim#differences-to-fzf) isn't useful enough to use it over FZF|
+|[![Skim](https://img.shields.io/badge/skim%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/lotabout/skim)|Not as customizable as FZF, [it's exclusive feature](https://github.com/lotabout/skim#differences-to-fzf) isn't useful enough to use it over FZF|
 |[![FZY](https://img.shields.io/badge/fzy%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/jhawthorn/fzy)|Super fast and minimalistic, other than that it have nothing|
 
 #### Terminal multiplexers
@@ -171,6 +171,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![Bpytop](https://img.shields.io/badge/bpytop%20-%23FFA50A.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/aristocratos/bpytop)|Style and *Hackerman* looking but a bit clutter|
 |[![Htop](https://img.shields.io/badge/htop%20-%2330B0C0.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://htop.dev)|Meh, Glances is better|
 
+###### Take a look at [Top's alternatives](https://github.com/xxxserxxx/gotop#alternatives) for more
+
 #### Transfers data with server tool
 |Name|Description|
 |-|-|
@@ -187,7 +189,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |Name|Description|
 |-|-|
 |[![Unimatrix](https://img.shields.io/badge/unimatrix%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/will8211/unimatrix) 1|Every cool and customizable, the only drawback is that it's not widely available|
-|[![Cmatrix](https://img.shields.io/badge/cmatrix%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/abishekvashok/cmatrix)|It is because it's available everywhere, that all...|
+|[![Cmatrix](https://img.shields.io/badge/cmatrix%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/abishekvashok/cmatrix)|It's available everywhere, that all...|
 
 ### Applications (GUI)
 #### Files
