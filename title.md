@@ -1,11 +1,11 @@
-Taskbar:
+Information bar:
 |Workspaces|Title|Clock|
 |-|-|-|
 |![taskbarWorkspace](https://user-images.githubusercontent.com/43980777/108809487-84b9f880-75db-11eb-9bb4-220176bccc3b.png)|![taskbarTitle](https://user-images.githubusercontent.com/43980777/108809484-84216200-75db-11eb-80af-911c6d254b21.png)|![taskbarClock](https://user-images.githubusercontent.com/43980777/108809482-8388cb80-75db-11eb-9e03-7c5d02c88719.png)|
 
 ## Method
 ### Both
-This is the method that being used in Windows OS and most Linux's DE, it's display window's title both attach to the window itself and then show a list of windows on the taskbar.
+This is the method that being used in Windows OS and most Linux's DE, it's display window's title both attach to the window itself and then show a list of windows on the information bar.
 
 |Busy|Tabs|
 |-|-|
@@ -18,7 +18,7 @@ This is the method that being used in Windows OS and most Linux's DE, it's displ
 - The design is too old and outdated, display windows title in two place is redundant and make the desktop cramped
 
 ## Detach
-Only show a list of windows on the taskbar.
+Only show a list of windows on the information bar.
 
 |Busy|Tabs|
 |-|-|
@@ -29,7 +29,9 @@ Only show a list of windows on the taskbar.
 - And still shows you all the information, this is better than the *Attach method* in tabs workspace because it can even show extra information (workspaces and clock)
 
 **Con**:
-- The problem is the way the information is presented, a list of title can show you how many windows and their name but not their location, so you end up confusing not knowing which title is corresponds to which windows, you can't even tell if the container have tabs or not... This defeat the whole purpose of display title for each window
+- The problem is the way the information is presented, a list of title can show you how many windows and their name but not their location, so you end up confusing not knowing which title is corresponds to which windows, you can't even tell if the container have tabs or not (You can make a container show title bar if it's has tabs but this is redundant to show title in two place)... This defeat the whole purpose of display title for each window
+- it's hard for mouse user to interact with a window (drag and move window around)
+- Those titles can take a lot of space in the information bar, space that can be used to display `CPU`, `MEM`, `DISK`, `TEMP`...
 
 ### Attach
 Show window's title attach to the window itself.
@@ -39,6 +41,8 @@ Show window's title attach to the window itself.
 |![titleBusy](https://user-images.githubusercontent.com/43980777/108809490-85eb2580-75db-11eb-8900-7c81a2f22a28.png)|![titleTab](https://user-images.githubusercontent.com/43980777/108809492-8683bc00-75db-11eb-8fb7-8dbe4442787f.png)|
 
 **Pro**:
+-
+-
 -
 
 **Con**:
