@@ -124,7 +124,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |Name|POSIX compliance|Syntax highlighting|Advance completion|Description|
 |-|-|-|-|-|
 |[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com) 1|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
-|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash) 2|Yes|No|No|Legacy shell, it's handy to have|
+|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash) 2|Yes|[With ble.sh](https://github.com/akinomyoga/ble.sh)|[With ble.sh](https://github.com/akinomyoga/ble.sh) but meh|Legacy shell, it's handy to have|
 |[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Zsh)|Not fully|[With plugin](https://github.com/zsh-users/zsh-syntax-highlighting)|Very meh|Takes a lot of time to config and still dissatisfied|
 |[![ELVISH](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|No|Yes|Meh|Still very new|
 |[![XONSH](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|[Python](https://www.python.org) but buggy|
