@@ -1,1 +1,37 @@
-`#TODO`
+Taskbar:
+|Workspace|Title|Clock|
+|-|-|-|
+|![taskbarWorkspace](https://user-images.githubusercontent.com/43980777/108809487-84b9f880-75db-11eb-9bb4-220176bccc3b.png)|![taskbarTitle](https://user-images.githubusercontent.com/43980777/108809484-84216200-75db-11eb-80af-911c6d254b21.png)|![taskbarClock](https://user-images.githubusercontent.com/43980777/108809482-8388cb80-75db-11eb-9e03-7c5d02c88719.png)|
+
+Both:
+|Busy|Tabs|
+|-|-|
+|![bothBusy](https://user-images.githubusercontent.com/43980777/108809472-7ff54480-75db-11eb-8bef-8cd640e1072a.png)|![bothTab](https://user-images.githubusercontent.com/43980777/108809474-808ddb00-75db-11eb-8dbb-35b9fa59878f.png)|
+
+Detach:
+|Busy|Tabs|
+|-|-|
+|![taskBusy](https://user-images.githubusercontent.com/43980777/108809488-84b9f880-75db-11eb-8015-2729e907d094.png)|![taskTab](https://user-images.githubusercontent.com/43980777/108809489-85528f00-75db-11eb-9974-0956ba00ec1b.png)|
+
+Attach:
+|Busy|Tabs|
+|-|-|
+|![titleBusy](https://user-images.githubusercontent.com/43980777/108809490-85eb2580-75db-11eb-8900-7c81a2f22a28.png)|![titleTab](https://user-images.githubusercontent.com/43980777/108809492-8683bc00-75db-11eb-8fb7-8dbe4442787f.png)|
+
+Dynamic pro:
+|Busy|Tabs|
+|-|-|
+|![loveBusy](https://user-images.githubusercontent.com/43980777/108809479-82579e80-75db-11eb-94de-e3f790ce07e4.png)|![loveTab](https://user-images.githubusercontent.com/43980777/108809480-82f03500-75db-11eb-9302-94b3ab8c127b.png)|
+
+Dynamic con:
+|Busy|Tabs|
+|-|-|
+|![hateBusy](https://user-images.githubusercontent.com/43980777/108809476-81267180-75db-11eb-93d1-cb540b6fab66.png)|![hateTab](https://user-images.githubusercontent.com/43980777/108809478-81bf0800-75db-11eb-946a-6dd00a3b11fd.png)|
+
+
+|Method |Tabs workspace|Busy workspace|Workaround|
+|-------|--------------|--------------|----------|
+|Both   |Cramped       |Cramped       |Just use other method|
+|Detach |Confuse       |Good          ||
+|Attach |Good          |Okay          ||
+|Dynamic|Okay          |Good          ||
