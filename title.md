@@ -29,9 +29,9 @@ Dynamic con:
 |![hateBusy](https://user-images.githubusercontent.com/43980777/108809476-81267180-75db-11eb-93d1-cb540b6fab66.png)|![hateTab](https://user-images.githubusercontent.com/43980777/108809478-81bf0800-75db-11eb-946a-6dd00a3b11fd.png)|
 
 
-|Method |Busy workspace|Tabs workspace|Extra info|
-|-------|--------------|--------------|----------|
-|Both   |Cramped       |Cramped       |Show      |
-|Detach |Confuse       |Good          |Show      |
-|Attach |Good          |Okay          |Auto hide |
-|Dynamic|Okay          |Good          |Limitation|
+|Method |Busy workspace|Tabs workspace|Information bar|
+|-------|--------------|--------------|---------------|
+|Both   |Cramped       |Cramped       |Show           |
+|Detach |Confuse       |Good          |Show           |
+|Attach |Good          |Okay          |Auto hide      |
+|Dynamic|Okay          |Good          |Show           |
