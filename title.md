@@ -4,7 +4,7 @@ Information bar:
 |![taskbarWorkspace](https://user-images.githubusercontent.com/43980777/108809487-84b9f880-75db-11eb-9bb4-220176bccc3b.png)|![taskbarTitle](https://user-images.githubusercontent.com/43980777/108809484-84216200-75db-11eb-80af-911c6d254b21.png)|![taskbarClock](https://user-images.githubusercontent.com/43980777/108809482-8388cb80-75db-11eb-9e03-7c5d02c88719.png)|
 
 ## Method
-### Both
+### Legacy
 This is the method that being used in Windows OS and most Linux's DE, it's display window's title both attach to the window itself and then show a list of windows on the information bar.
 
 |Busy|Tabs|
@@ -16,6 +16,9 @@ This is the method that being used in Windows OS and most Linux's DE, it's displ
 
 **Con**:
 - The design is too old and outdated, display windows title in two place is redundant and make the desktop cramped
+
+**Fix**:
+- Just used other method...
 
 ## Detach
 Only show a list of windows on the information bar.
@@ -29,9 +32,13 @@ Only show a list of windows on the information bar.
 - And still shows you all the information, this is better than the *Attach method* in tabs workspace because it can even show extra information (workspaces and clock)
 
 **Con**:
-- The problem is the way the information is presented, a list of title can show you how many windows and their name but not their location, so you end up confusing not knowing which title is correspond to which window, you can't even tell if the container have tabs or not (You can make a container show title bar if it's has tabs but this is redundant to show title in two place)... This defeat the whole purpose of display title for each window
+- The problem is the way the information is presented, a list of title can show you how many windows and their name but not their location, so you end up confusing not knowing which title is correspond to which window... This defeat the whole purpose of display title for each window
+- you can't even tell if the container have tabs or not
 - It's hard for mouse user to interact with a window (drag and move window around)
 - Those titles can take a lot of space in the information bar, space that can be used to display `CPU`, `MEM`, `DISK`, `TEMP`...
+
+**Fix**:
+- *"you can't even tell if the container have tabs or not"*: You can make a container show title bar if it's has tabs but this is redundant to show title in two place
 
 ### Attach
 Show window's title attach to the window itself.
@@ -46,9 +53,11 @@ Show window's title attach to the window itself.
 - If you have an information bar, this method leave more space to the information bar than *Detach method*
 
 **Con**:
-- .
-- .
-- .
+- This method take a bit more screen real estate than *Detach method* in specific conditions (in the busy workspace, you can see most window's title bar just sit on the top of the screen but `win4`'s title bar take space in the middle of the screen unlike *Detach method*, a list of all windows just sit on the information bar)
+- If you have an information bar, this method will take as much screen real estate as *legacy method*
+
+**Fix**:
+- About the screen real estate issue, you can hide the information bar and only show it when holding the <kbd>Super</kbd> key like [this workflow](https://user-images.githubusercontent.com/43980777/108533634-c57bee00-730b-11eb-9b18-f17b3ca91ce6.mp4) or show it only when user switch workspace or make a hot corner for mouse user...
 
 ### Dynamic
 |Busy|Tabs|
