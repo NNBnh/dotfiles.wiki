@@ -3,10 +3,19 @@
 <p align="center"><img width="50%" src="https://user-images.githubusercontent.com/43980777/108809490-85eb2580-75db-11eb-8900-7c81a2f22a28.png"></p>
 
 ## About
+Window's title is the most underrated aspect of a desktop when in fact it's very useful:
+- It show information about the program we are running in a standard way
+- It displays the titles of multiple windows which help us identify similar open applications (like when you open a bunch of text file and they're all look similar)
+- It's easier for mouse user to interact with the window itself (not the application inside)
+
+...
+
+But what is the best way to display window's title, let's take a look at some method.
 
 ## Contents
 - [About](#about)
 - [Contents](#contents)
+- [Clarify](#clarify)
 - [Method](#method)
   - [Legacy](#legacy)
   - [Detach](#detach)
@@ -14,7 +23,11 @@
   - [Dynamic](#dynamic)
 - [Conclusion](#conclusion)
 
-Information bar:
+## Clarify
+- **Busy workspace**: a workspace that have split layout container as it's first child
+- **Tabs workspace**: a workspace that have tabs layout container as it's first child. Because i turn `smart_gaps on` so a tabs workspace will not have gaps
+- **The bar**: (usually called taskbar) will be refer as information bar
+
 |Workspaces|Titles|Clock|
 |-|-|-|
 |![taskbarWorkspace](https://user-images.githubusercontent.com/43980777/108809487-84b9f880-75db-11eb-9bb4-220176bccc3b.png)|![taskbarTitle](https://user-images.githubusercontent.com/43980777/108809484-84216200-75db-11eb-80af-911c6d254b21.png)|![taskbarClock](https://user-images.githubusercontent.com/43980777/108809482-8388cb80-75db-11eb-9e03-7c5d02c88719.png)|
@@ -53,7 +66,7 @@ Only show a list of windows on the information bar.
 - The problem is the way the information is presented, a list of title can show you how many windows and their name but not their location, so you end up confusing not knowing which title is correspond to which window... This defeat the whole purpose of display title for each window
 - you can't even tell if the container have tabs or not
 - It's hard for mouse user to interact with a window (drag and move window around)
-- Those titles can take a lot of space in the information bar, space that can be used to display `CPU`, `MEM`, `DISK`, `TEMP`...
+- Those titles can take a lot of space in the information bar, space that can be used to display `CPU`, `MEM`, `DISK`, `TEMP`, `PLAYING`...
 
 **Fix**:
 - *"you can't even tell if the container have tabs or not"*: You can make a container show title bar if it's has tabs but this is redundant to show title in two place
@@ -102,15 +115,20 @@ Show window's title attach to the window itself but with a twist:
 |-|-|
 |![hateBusy](https://user-images.githubusercontent.com/43980777/108809476-81267180-75db-11eb-93d1-cb540b6fab66.png)|![hateTab](https://user-images.githubusercontent.com/43980777/108809478-81bf0800-75db-11eb-946a-6dd00a3b11fd.png)|
 
+- The bigest issue of this method is about technical, how can you achieve this ?
+  - Maybe you can emulate this by disable title bar then show title on the information bar in a tabs workspace and reverse in a busy workspace, but this is too complex and can't guarantee consistency
 - The title bar and information bar must be in the same direction to the window, if not (e.g: title bar attach to the top of the window but the information bar is on the bottom of the screen) the title will jump around when transition between busy workspace and tabs workspace. This will break the consistency of the desktop
 - If the desktop doesn't have gaps equal or bigger than the bar, the bar will be render fully in a busy workspace, and other than workspaces and clock, it display nothing... This bar took space on the desktop and used it inefficiency
 
 **Fix**:
+- Just use that empty space on the information bar to display more stuffs (`CPU`, `MEM`, `DISK`, `TEMP`, `PLAYING`...), then collapsed most of it to an arrow icon when switch to a tabs workspace
 
 ## Conclusion
-|Method |Busy workspace|Tabs workspace|Information bar|
-|-------|--------------|--------------|---------------|
-|Both   |Cramped       |Cramped       |Show           |
-|Detach |Confuse       |Good          |Show           |
-|Attach |Good          |Okay          |Auto hide      |
-|Dynamic|Okay          |Good          |Show           |
+After considering all the methods we conclude as follows:
+
+|Method |     Busy workspace     |Tabs workspace|           Information bar          |       Recommend      |
+|-------|------------------------|--------------|------------------------------------|----------------------|
+|Both   |Cramped                 |Cramped       |Show                                |Meh                   |
+|Detach |Confuse                 |Best          |Show                                |No                    |
+|Attach |Good                    |Okay          |Auto hide to save screen real estate|Yes                   |
+|Dynamic|Good (best if have gaps)|Best          |Show                                |Only for advanced user|
