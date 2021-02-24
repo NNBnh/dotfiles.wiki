@@ -1,5 +1,21 @@
+<h1 align="center">Window's title</h1>
+<p align="center">And it's position on the desktop</p>
+<p align="center"><img width="50%" src="https://user-images.githubusercontent.com/43980777/108809490-85eb2580-75db-11eb-8900-7c81a2f22a28.png"></p>
+
+## About
+
+## Contents
+- [About](#about)
+- [Contents](#contents)
+- [Method](#method)
+  - [Legacy](#legacy)
+  - [Detach](#detach)
+  - [Attach](#attach)
+  - [Dynamic](#dynamic)
+- [Conclusion](#conclusion)
+
 Information bar:
-|Workspaces|Title|Clock|
+|Workspaces|Titles|Clock|
 |-|-|-|
 |![taskbarWorkspace](https://user-images.githubusercontent.com/43980777/108809487-84b9f880-75db-11eb-9bb4-220176bccc3b.png)|![taskbarTitle](https://user-images.githubusercontent.com/43980777/108809484-84216200-75db-11eb-80af-911c6d254b21.png)|![taskbarClock](https://user-images.githubusercontent.com/43980777/108809482-8388cb80-75db-11eb-9e03-7c5d02c88719.png)|
 
