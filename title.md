@@ -15,12 +15,14 @@ This is the method that being used in Windows OS and most Linux's DE, it's displ
 - This is a legacy design that most people get used to
 
 **Con**:
-- The design is too old and outdated, display windows title in two place is redundant and make the desktop cramped
+- The design is too old, it's look outdated:
+  - Display windows title in two place is redundant
+  - And make the desktop cramped
 
 **Fix**:
 - Just used other method...
 
-## Detach
+### Detach
 Only show a list of windows on the information bar.
 
 |Busy workspace|Tabs workspace|
@@ -29,7 +31,7 @@ Only show a list of windows on the information bar.
 
 **Pro**:
 - This method give you the biggest screen real estate
-- And still shows you all the information, this is better than the *Attach method* in tabs workspace because it can even show extra information (workspaces and clock)
+- And still shows you all the information, this is better than the *Attach method* in tabs workspace because it can even show additional information (workspaces and clock)
 
 **Con**:
 - The problem is the way the information is presented, a list of title can show you how many windows and their name but not their location, so you end up confusing not knowing which title is correspond to which window... This defeat the whole purpose of display title for each window
@@ -75,13 +77,19 @@ Show window's title attach to the window itself but with a twist:
 |![loveBusy](https://user-images.githubusercontent.com/43980777/108809479-82579e80-75db-11eb-94de-e3f790ce07e4.png)|![loveTab](https://user-images.githubusercontent.com/43980777/108809480-82f03500-75db-11eb-9302-94b3ab8c127b.png)|
 
 **Pro**:
-- .
+- This solved the information bar problem, additional information (workspaces and clock) will always be visible and still make the tabs workspace compact like the *Detach method*
+- In a busy workspace, *"if the desktop have gaps equal or bigger than the bar, information bar can be blended into the gap-part"* which make the busy workspace as compact as in the *Attach method*
 
 **Con**:
-- .
-  |Busy workspace|Tabs workspace|
-  |-|-|
-  |![hateBusy](https://user-images.githubusercontent.com/43980777/108809476-81267180-75db-11eb-93d1-cb540b6fab66.png)|![hateTab](https://user-images.githubusercontent.com/43980777/108809478-81bf0800-75db-11eb-946a-6dd00a3b11fd.png)|
+
+|Busy workspace|Tabs workspace|
+|-|-|
+|![hateBusy](https://user-images.githubusercontent.com/43980777/108809476-81267180-75db-11eb-93d1-cb540b6fab66.png)|![hateTab](https://user-images.githubusercontent.com/43980777/108809478-81bf0800-75db-11eb-946a-6dd00a3b11fd.png)|
+
+- The title bar and information bar must be in the same direction to the window, if not (e.g: title bar attach to the top of the window but the information bar is on the bottom of the screen) the title will jump around when transition between busy workspace and tabs workspace. This will break the consistency of the desktop
+- If the desktop doesn't have gaps equal or bigger than the bar, the bar will be render fully in a busy workspace, and other than workspaces and clock, it display nothing... This bar took space on the desktop and used it inefficiency
+
+**Fix**:
 
 ## Conclusion
 |Method |Busy workspace|Tabs workspace|Information bar|
