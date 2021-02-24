@@ -5,14 +5,18 @@
 # [Home](https://github.com/NNBnh/dots/wiki)
 - [Gallery](https://github.com/NNBnh/dots/discussions/7)
 - [Q&A](https://github.com/NNBnh/dots/discussions/2)
+- [`#TODO`](todo)
 
 ## Blogs
 - [WH.I.CH](which)
-- [*BUI* colors management](bui)
+- [BUI colors management](bui)
+- [Spring cleaning your $HOME](spring-cleaning)
+- [Design principles](design)
+  - [Window manager's jobs](wm)
+  - [Window manager's structure](structure)
+  - [Window's title](title)
 - [Build your own font](font)
-- [Spring cleaning your `$HOME`](spring-cleaning)
-- [Become a *Hackerman*](hackerman)
-- [`#TODO`](todo)
+- [Become a Hackerman](hackerman)
 
 ## Resources
 - [Packages List](https://github.com/NNBnh/dots/blob/master/packageslist)
