@@ -7,7 +7,7 @@ Information bar:
 ### Legacy
 This is the method that being used in Windows OS and most Linux's DE, it's display window's title both attach to the window itself and then show a list of windows on the information bar.
 
-|Busy|Tabs|
+|Busy workspace|Tabs workspace|
 |-|-|
 |![bothBusy](https://user-images.githubusercontent.com/43980777/108809472-7ff54480-75db-11eb-8bef-8cd640e1072a.png)|![bothTab](https://user-images.githubusercontent.com/43980777/108809474-808ddb00-75db-11eb-8dbb-35b9fa59878f.png)|
 
@@ -23,7 +23,7 @@ This is the method that being used in Windows OS and most Linux's DE, it's displ
 ## Detach
 Only show a list of windows on the information bar.
 
-|Busy|Tabs|
+|Busy workspace|Tabs workspace|
 |-|-|
 |![taskBusy](https://user-images.githubusercontent.com/43980777/108809488-84b9f880-75db-11eb-8015-2729e907d094.png)|![taskTab](https://user-images.githubusercontent.com/43980777/108809489-85528f00-75db-11eb-9974-0956ba00ec1b.png)|
 
@@ -43,7 +43,7 @@ Only show a list of windows on the information bar.
 ### Attach
 Show window's title attach to the window itself.
 
-|Busy|Tabs|
+|Busy workspace|Tabs workspace|
 |-|-|
 |![titleBusy](https://user-images.githubusercontent.com/43980777/108809490-85eb2580-75db-11eb-8900-7c81a2f22a28.png)|![titleTab](https://user-images.githubusercontent.com/43980777/108809492-8683bc00-75db-11eb-8fb7-8dbe4442787f.png)|
 
@@ -64,7 +64,13 @@ Show window's title attach to the window itself.
 - Auto hide the information bar can give user a clean and focus desktop but for some this is inconvenient. All of these problems can be solved through the [fourth method](#dynamic)
 
 ### Dynamic
-|Busy|Tabs|
+Show window's title attach to the window itself but with a twist:
+- In a tabs workspace, the tab show additional information on the left and right side of the tabs bar make the tabs workspace look like one in the *Detach method*
+- In a busy workspace, additional information will keep being display on the same position on a bar
+  - The bar can automatically be transparent like how [Elementary OS](https://elementary.io)'s bar work
+  - If the desktop have gaps equal or bigger than the bar, information bar can be blended into the gap-part
+
+|Busy workspace|Tabs workspace|
 |-|-|
 |![loveBusy](https://user-images.githubusercontent.com/43980777/108809479-82579e80-75db-11eb-94de-e3f790ce07e4.png)|![loveTab](https://user-images.githubusercontent.com/43980777/108809480-82f03500-75db-11eb-9302-94b3ab8c127b.png)|
 
@@ -73,7 +79,7 @@ Show window's title attach to the window itself.
 
 **Con**:
 - .
-  |Busy|Tabs|
+  |Busy workspace|Tabs workspace|
   |-|-|
   |![hateBusy](https://user-images.githubusercontent.com/43980777/108809476-81267180-75db-11eb-93d1-cb540b6fab66.png)|![hateTab](https://user-images.githubusercontent.com/43980777/108809478-81bf0800-75db-11eb-946a-6dd00a3b11fd.png)|
 
