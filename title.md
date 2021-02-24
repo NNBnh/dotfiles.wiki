@@ -54,10 +54,14 @@ Show window's title attach to the window itself.
 
 **Con**:
 - This method take a bit more screen real estate than *Detach method* in specific conditions (in the busy workspace, you can see most window's title bar just sit on the top of the screen but `win4`'s title bar take space in the middle of the screen unlike *Detach method*, a list of all windows just sit on the information bar)
-- If you have an information bar, this method will take as much screen real estate as *legacy method*
+- If you have an information bar, this method will take as much screen real estate as *legacy method* although that space is used more efficiently
 
 **Fix**:
-- About the screen real estate issue, you can hide the information bar and only show it when holding the <kbd>Super</kbd> key like [this workflow](https://user-images.githubusercontent.com/43980777/108533634-c57bee00-730b-11eb-9b18-f17b3ca91ce6.mp4) or show it only when user switch workspace or make a hot corner for mouse user...
+- About the screen real estate issue:
+  - You can hide the information bar and only show it when holding the <kbd>Super</kbd> key like [this workflow](https://user-images.githubusercontent.com/43980777/108533634-c57bee00-730b-11eb-9b18-f17b3ca91ce6.mp4)
+  - Or only show it when user switch workspace 
+  - Make a hot corner for mouse user...
+- Auto hide the information bar can give user a clean and focus desktop but for some this is inconvenient. All of these problems can be solved through the [fourth method](#dynamic)
 
 ### Dynamic
 |Busy|Tabs|
