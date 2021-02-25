@@ -23,37 +23,39 @@
 ### UI
 Set the user interface:
 
-|Value                      |Invalid                                                                                                                                                       |Default                      |Description            |
-|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-----------------------|
-|`BUI_GTK_THEME`            |`string`                                                                                                                                                      |`Adwaita`                    |GTK theme              |
-|`BUI_GTK_TOOLBAR_STYLE`    |`(GTK_TOOLBAR_ICONS\|GTK_TOOLBAR_TEXT\|` `\|GTK_TOOLBAR_BOTH\|GTK_TOOLBAR_BOTH_HORIZ)`                                                                        |`GTK_TOOLBAR_BOTH`           |GTK toolbar style      |
-|`BUI_GTK_TOOLBAR_ICON_SIZE`|`(GTK_ICON_SIZE_MENU\|GTK_ICON_SIZE_SMALL_TOOLBAR\|` `\|GTK_ICON_SIZE_LARGE_TOOLBAR\|` `\|GTK_ICON_SIZE_BUTTON\|GTK_ICON_SIZE_DND\|` `\|GTK_ICON_SIZE_DIALOG)`|`GTK_ICON_SIZE_LARGE_TOOLBAR`|GTK toolbar icon size  |
-|`BUI_ICON_THEME`           |`string`                                                                                                                                                      |`Adwaita`                    |Icon theme             |
-|`BUI_MOUSE_CURSOR_THEME`   |`string`                                                                                                                                                      |`Adwaita`                    |Mouse cursor theme     |
-|`BUI_MOUSE_CURSOR_SIZE`    |`<number>`                                                                                                                                                    |`0.0`                        |Border size            |
-|`BUI_BUTTON_IMAGES`        |`(true\|false)`                                                                                                                                               |`true`                       |Button images          |
-|`BUI_MENU_IMAGES`          |`(true\|false)`                                                                                                                                               |`true`                       |Menu images            |
-|`BUI_EVENT_SOUNDS`         |`(true\|false)`                                                                                                                                               |`true`                       |Event sounds           |
-|`BUI_INPUT_FEEDBACK_SOUNDS`|`(true\|false)`                                                                                                                                               |`true`                       |Input feedback sounds  |
-|`BUI_GAPS_SIZE`            |`<number>`                                                                                                                                                    |`0.0`                        |Gaps size              |
-|`BUI_BORDER_SIZE`          |`<number>`                                                                                                                                                    |`1.0`                        |Border size            |
-|                           |                                                                                                                                                              |                             |                       |
-|`BUI_FONT_FAMILY`          |`string`                                                                                                                                                      |`Sans Serif`                 |Font family            |
-|`BUI_FONT_SIZE`            |`<number>`                                                                                                                                                    |`10`                         |Font size              |
-|`BUI_FONT_ANTIALIAS`       |`(true\|false)`                                                                                                                                               |`true`                       |Font antialias         |
-|`BUI_HINT_STYLE`           |`(none\|slight\|medium\|full)`                                                                                                                                |`full`                       |Hint style             |
-|`BUI_SUBPIXEL`             |`(none\|rgb\|bgr\|vrgb\|vbgr)`                                                                                                                                |`none`                       |Subpixel               |
-|                           |                                                                                                                                                              |                             |                       |
-|`BUI_CURSOR`               |`(block\|beam\|underline)`                                                                                                                                    |`block`                      |Cursor shape           |
-|`BUI_CURSOR_BLINK`         |`(true\|false)`                                                                                                                                               |`true`                       |Cursor blink           |
-|`BUI_OPACITY`              |`(0.0 - 1.0)`                                                                                                                                                 |`1.0`                        |Background opacity     |
-|`BUI_FONT_MONO_FAMILY`     |`string`                                                                                                                                                      |`Monospace`                  |Fixed-width font family|
-|`BUI_FONT_MONO_SIZE`       |`<number>`                                                                                                                                                    |`10`                         |Fixed-width font size  |
+|Value                      |Invalid                                                                                                                                                                 |Default                      |Description            |
+|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-----------------------|
+|`BUI_GTK_THEME`            |`string`                                                                                                                                                                |`Adwaita`                    |GTK theme              |
+|`BUI_GTK_TOOLBAR_STYLE`    |`(GTK_TOOLBAR_ICONS\|` `\|GTK_TOOLBAR_TEXT\|` `\|GTK_TOOLBAR_BOTH\|` `\|GTK_TOOLBAR_BOTH_HORIZ)`                                                                        |`GTK_TOOLBAR_BOTH`           |GTK toolbar style      |
+|`BUI_GTK_TOOLBAR_ICON_SIZE`|`(GTK_ICON_SIZE_MENU\|` `\|GTK_ICON_SIZE_SMALL_TOOLBAR\|` `\|GTK_ICON_SIZE_LARGE_TOOLBAR\|` `\|GTK_ICON_SIZE_BUTTON\|` `\|GTK_ICON_SIZE_DND\|` `\|GTK_ICON_SIZE_DIALOG)`|`GTK_ICON_SIZE_LARGE_TOOLBAR`|GTK toolbar icon size  |
+|`BUI_ICON_THEME`           |`string`                                                                                                                                                                |`Adwaita`                    |Icon theme             |
+|`BUI_MOUSE_CURSOR_THEME`   |`string`                                                                                                                                                                |`Adwaita`                    |Mouse cursor theme     |
+|`BUI_MOUSE_CURSOR_SIZE`    |`<number>`                                                                                                                                                              |`0.0`                        |Border size            |
+|`BUI_BUTTON_IMAGES`        |`(true\|false)`                                                                                                                                                         |`true`                       |Button images          |
+|`BUI_MENU_IMAGES`          |`(true\|false)`                                                                                                                                                         |`true`                       |Menu images            |
+|`BUI_EVENT_SOUNDS`         |`(true\|false)`                                                                                                                                                         |`true`                       |Event sounds           |
+|`BUI_INPUT_FEEDBACK_SOUNDS`|`(true\|false)`                                                                                                                                                         |`true`                       |Input feedback sounds  |
+|`BUI_GAPS_SIZE`            |`<number>`                                                                                                                                                              |`0.0`                        |Gaps size              |
+|`BUI_BORDER_SIZE`          |`<number>`                                                                                                                                                              |`1.0`                        |Border size            |
+|                           |                                                                                                                                                                        |                             |                       |
+|`BUI_FONT_FAMILY`          |`string`                                                                                                                                                                |`Sans Serif`                 |Font family            |
+|`BUI_FONT_SIZE`            |`<number>`                                                                                                                                                              |`10`                         |Font size              |
+|`BUI_FONT_ANTIALIAS`       |`(true\|false)`                                                                                                                                                         |`true`                       |Font antialias         |
+|`BUI_HINT_STYLE`           |`(none\|slight\|medium\|full)`                                                                                                                                          |`full`                       |Hint style             |
+|`BUI_SUBPIXEL`             |`(none\|rgb\|bgr\|vrgb\|vbgr)`                                                                                                                                          |`none`                       |Subpixel               |
+|                           |                                                                                                                                                                        |                             |                       |
+|`BUI_CURSOR`               |`(block\|beam\|underline)`                                                                                                                                              |`block`                      |Cursor shape           |
+|`BUI_CURSOR_BLINK`         |`(true\|false)`                                                                                                                                                         |`true`                       |Cursor blink           |
+|`BUI_OPACITY`              |`(0.0 - 1.0)`                                                                                                                                                           |`1.0`                        |Background opacity     |
+|`BUI_FONT_MONO_FAMILY`     |`string`                                                                                                                                                                |`Monospace`                  |Fixed-width font family|
+|`BUI_FONT_MONO_SIZE`       |`<number>`                                                                                                                                                              |`10`                         |Fixed-width font size  |
 
 ### Colors
 First set the hex value of all the colors: `BUI_COLOR_<NAME>="#<HEX>"`.
 
-As for me, I put all the color names that match the Minecraft wool palette (i mean 16 colors with 4 of them being grayscale, looks kinda fit with the terminal color palette)
+As for me, I put all the color names that match the [Minecraft wool palette](https://minecraft.gamepedia.com/Wool) (i mean 16 colors with 4 of them being grayscale, looks kinda fit with the terminal color palette)
+
+> ![Minecraft wool](https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/fc/JE_1.12_Dev_Wool_and_concrete.jpg/revision/latest/scale-to-width-down/800?cb=20210222155408)
 
 ```
 BUI_COLOR_BLACK
@@ -223,8 +225,9 @@ export BUI_COLOR_TERMINAL015="$BUI_COLOR_LIGHT_ALT"
 ###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env#L60) for more information and explanations.
 
 ## Integrate
-- [`bui-terminal`](https://github.com/NNBnh/bui-terminal): Terminal color scheme
-- [`bui.kak`](https://github.com/NNBnh/bui.kak): [Kakoune](http://kakoune.org) color scheme
+- [`bui-appearance`](https://github.com/NNBnh/bui-appearance): for widget toolkit ([GTK](https://www.gtk.org))
+- [`bui-terminal`](https://github.com/NNBnh/bui-terminal): for terminal
+- [`bui.kak`](https://github.com/NNBnh/bui.kak): for [Kakoune](http://kakoune.org)
 
 ## Resources
 - [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code#8-bit)
