@@ -9,7 +9,7 @@
 
 ## Blogs
 - [WH.I.CH](which)
-- [BUI colors management](bui)
+- [BUI](bui)
 - [Spring cleaning your $HOME](spring-cleaning)
 - [Design principles](design)
   - [Window manager's jobs](wm)
