@@ -23,21 +23,32 @@
 ### UI
 Set the user interface:
 
-|Value|Invalid|Default|Description|
-|-|-|-|-|
-|`BUI_GTK_THEME`|`string`||GTK theme|
-|`BUI_ICON_THEME`|`string`||Icon theme|
-|`BUI_MOUSE_CURSOR`|`string`||Mouse cursor theme|
-|`BUI_BORDER_SIZE`|`<number>`|`1.0`|Border size|
-|`BUI_GAPS_SIZE`|`<number>`|`0.0`|Gaps size|
-|`BUI_FONT_FAMILY`|`string`|`Sans Serif`|Font family|
-|`BUI_FONT_SIZE`|`<number>`|`10`|Font size|
-|||||
-|`BUI_CURSOR`|`(block\|beam\|underline)`|`block`|Cursor shape|
-|`BUI_CURSOR_BLINK`|`(true\|false)`|`true`|Cursor blink|
-|`BUI_OPACITY`|`(0.0 - 1.0)`|`1.0`|Background opacity|
-|`BUI_FONT_MONO_FAMILY`|`string`|`Monospace`|Fixed-width font family|
-|`BUI_FONT_MONO_SIZE`|`<number>`|`10`|Fixed-width font size|
+|Value                      |Invalid                                                                                                                                                       |Default                      |Description            |
+|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-----------------------|
+|`BUI_GTK_THEME`            |`string`                                                                                                                                                      |`Adwaita`                    |GTK theme              |
+|`BUI_GTK_TOOLBAR_STYLE`    |`(GTK_TOOLBAR_ICONS\|GTK_TOOLBAR_TEXT\|` `\|GTK_TOOLBAR_BOTH\|GTK_TOOLBAR_BOTH_HORIZ)`                                                                        |`GTK_TOOLBAR_BOTH`           |GTK toolbar style      |
+|`BUI_GTK_TOOLBAR_ICON_SIZE`|`(GTK_ICON_SIZE_MENU\|GTK_ICON_SIZE_SMALL_TOOLBAR\|` `\|GTK_ICON_SIZE_LARGE_TOOLBAR\|` `\|GTK_ICON_SIZE_BUTTON\|GTK_ICON_SIZE_DND\|` `\|GTK_ICON_SIZE_DIALOG)`|`GTK_ICON_SIZE_LARGE_TOOLBAR`|GTK toolbar icon size  |
+|`BUI_ICON_THEME`           |`string`                                                                                                                                                      |`Adwaita`                    |Icon theme             |
+|`BUI_MOUSE_CURSOR_THEME`   |`string`                                                                                                                                                      |`Adwaita`                    |Mouse cursor theme     |
+|`BUI_MOUSE_CURSOR_SIZE`    |`<number>`                                                                                                                                                    |`0.0`                        |Border size            |
+|`BUI_BUTTON_IMAGES`        |`(true\|false)`                                                                                                                                               |`true`                       |Button images          |
+|`BUI_MENU_IMAGES`          |`(true\|false)`                                                                                                                                               |`true`                       |Menu images            |
+|`BUI_EVENT_SOUNDS`         |`(true\|false)`                                                                                                                                               |`true`                       |Event sounds           |
+|`BUI_INPUT_FEEDBACK_SOUNDS`|`(true\|false)`                                                                                                                                               |`true`                       |Input feedback sounds  |
+|`BUI_GAPS_SIZE`            |`<number>`                                                                                                                                                    |`0.0`                        |Gaps size              |
+|`BUI_BORDER_SIZE`          |`<number>`                                                                                                                                                    |`1.0`                        |Border size            |
+|                           |                                                                                                                                                              |                             |                       |
+|`BUI_FONT_FAMILY`          |`string`                                                                                                                                                      |`Sans Serif`                 |Font family            |
+|`BUI_FONT_SIZE`            |`<number>`                                                                                                                                                    |`10`                         |Font size              |
+|`BUI_FONT_ANTIALIAS`       |`(true\|false)`                                                                                                                                               |`true`                       |Font antialias         |
+|`BUI_HINT_STYLE`           |`(none\|slight\|medium\|full)`                                                                                                                                |`full`                       |Hint style             |
+|`BUI_SUBPIXEL`             |`(none\|rgb\|bgr\|vrgb\|vbgr)`                                                                                                                                |`none`                       |Subpixel               |
+|                           |                                                                                                                                                              |                             |                       |
+|`BUI_CURSOR`               |`(block\|beam\|underline)`                                                                                                                                    |`block`                      |Cursor shape           |
+|`BUI_CURSOR_BLINK`         |`(true\|false)`                                                                                                                                               |`true`                       |Cursor blink           |
+|`BUI_OPACITY`              |`(0.0 - 1.0)`                                                                                                                                                 |`1.0`                        |Background opacity     |
+|`BUI_FONT_MONO_FAMILY`     |`string`                                                                                                                                                      |`Monospace`                  |Fixed-width font family|
+|`BUI_FONT_MONO_SIZE`       |`<number>`                                                                                                                                                    |`10`                         |Fixed-width font size  |
 
 ### Colors
 First set the hex value of all the colors: `BUI_COLOR_<NAME>="#<HEX>"`.
