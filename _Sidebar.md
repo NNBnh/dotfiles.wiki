@@ -5,7 +5,7 @@
 # [Home](https://github.com/NNBnh/dots/wiki)
 - [Gallery](https://github.com/NNBnh/dots/discussions/7)
 - [Q&A](https://github.com/NNBnh/dots/discussions/2)
-- [`#TODO`](todo)
+- [#TODO](todo)
 
 ## Blogs
 - [WH.I.CH](which)
