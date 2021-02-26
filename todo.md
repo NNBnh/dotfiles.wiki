@@ -159,4 +159,5 @@ Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_t
 - **List everythings**: (a.k.a `le`) general purpose list program using `colume`, `sed` and maybe [`jq`](https://stedolan.github.io/jq)
 - **Metadata**: `ls` and [`hulk`](https://github.com/salman-abedin/alfred/blob/master/src/hulk) alternative using [Exiftool](https://exiftool.org) with `le` (note: [Exiftool's issues](https://github.com/exiftool/exiftool/issues/73))
 - **Bottom**: `top` alternative using `ps` with `le` (note: [Procs](https://github.com/dalance/procs))
+- **Calan**: `cal` remake in the `UNIX` way (no display ANSI, just raw text to pipe to other programs)
 - **Bsession**: session manager that is [Abduco](https://www.brain-dump.org/projects/abduco) + [Scroll](https://tools.suckless.org/scroll) + [`bui-terminal`](https://github.com/NNBnh/bui-terminal) + [`scrollback_pager`](https://sw.kovidgoyal.net/kitty/conf.html?highlight=pager#opt-kitty.scrollback_pager)
