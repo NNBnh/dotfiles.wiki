@@ -38,8 +38,8 @@ Set the user interface:
 |`BUI_GAPS_SIZE`            |`<number>`                                                                                                                                                              |`0.0`                        |Gaps size              |
 |`BUI_BORDER_SIZE`          |`<number>`                                                                                                                                                              |`1.0`                        |Border size            |
 |                           |                                                                                                                                                                        |                             |                       |
-|`BUI_FONT_FAMILY`          |`string`                                                                                                                                                                |`Sans Serif`                 |Font family            |
-|`BUI_FONT_SIZE`            |`<number>`                                                                                                                                                              |`10`                         |Font size              |
+|`BUI_FONT_FAMILY`          |`string`                                                                                                                                                                |`Sans`                       |Font family            |
+|`BUI_FONT_SIZE`            |`<number>`                                                                                                                                                              |`10.0`                       |Font size              |
 |`BUI_FONT_ANTIALIAS`       |`(true\|false)`                                                                                                                                                         |`true`                       |Font antialias         |
 |`BUI_HINT_STYLE`           |`(none\|slight\|medium\|full)`                                                                                                                                          |`full`                       |Hint style             |
 |`BUI_SUBPIXEL`             |`(none\|rgb\|bgr\|vrgb\|vbgr)`                                                                                                                                          |`none`                       |Subpixel               |
@@ -85,8 +85,6 @@ Set the color of the elements so that any program can get it:
 
 |Value|Description|
 |-|-|
-|`BUI_COLOR_MAIN`|Primary color, used to associate with other element|
-|`BUI_COLOR_MAIN_ALT`|Secondary color, used to associate with other element|
 |`BUI_COLOR_FOREGROUND`|Foreground color|
 |`BUI_COLOR_BACKGROUND`|Background color|
 |`BUI_COLOR_FOREGROUND_ALT`|Alternative foreground color|
