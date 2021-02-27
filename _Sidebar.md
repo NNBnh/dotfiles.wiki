@@ -23,7 +23,7 @@
 - [Setup script](https://github.com/NNBnh/dots/blob/master/setup)
 - [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env)
 - [Text editor config](https://github.com/NNBnh/dots/blob/master/home/.config/kak/kakrc)
-- [Scripts bin](https://github.com/NNBnh/dots/tree/master/home/.local/bin)
+- [Scripts bin](https://github.com/NNBnh/dots/tree/master/extra/scripts)
 
 ## Resources
 - [Custom font](https://github.com/NNBnh/bmono)
