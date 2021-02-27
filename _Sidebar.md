@@ -18,11 +18,14 @@
 - [Build your own font](font)
 - [Become a Hackerman](hackerman)
 
-## Resources
+## Files
 - [Packages List](https://github.com/NNBnh/dots/blob/master/packageslist)
 - [Setup script](https://github.com/NNBnh/dots/blob/master/setup)
 - [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env)
 - [Text editor config](https://github.com/NNBnh/dots/blob/master/home/.config/kak/kakrc)
+- [Scripts bin](https://github.com/NNBnh/dots/tree/master/home/.local/bin)
+
+## Resources
+- [Custom font](https://github.com/NNBnh/bmono)
 - [Wallpaper collections](https://github.com/NNBnh/wallpaper-collections)
 - [Textart collections](https://github.com/NNBnh/textart-collections)
-- [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman)
