@@ -33,6 +33,7 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 │
 ├─ dots/        # Dotfiles
 ├─ test/        # This is where i clone git repo, download files and other...
+├─ sh/          # $BASHER_PACKAGES_PATH (shell script package development)
 └─ da/  -> ...  # Symlink to the Data partition
    ├─ doc/      # Documents and work related
    ├─ media/    # Images and videos then categorize it by topic
@@ -152,20 +153,19 @@ mv --interactive $HOME/Videos    $HOME/test
 This is what my `$HOME` directory structure look like:
 
 ```
-~/ # 10 items (3 XDG, 3 items, 5 junk)
+~/ # 10 items (3 XDG, 4 items, 3 junk)
 ├─ .cache/
 ├─ .config/
 ├─ .local/
 │
 ├─ dots/
 ├─ test/
+├─ sh/
 ├─ da/
 │
 ├─ .dbus/         # Hardcoded :(
 ├─ .mozilla/      # Hardcoded :((
-├─ .gnupg/        # TODO/FIXME
-├─ .ICEauthority  # TODO/FIXME
-└─ .Xauthority    # TODO/FIXME
+└─ .gnupg/        # TODO/FIXME
 ```
 
 ## Credits
