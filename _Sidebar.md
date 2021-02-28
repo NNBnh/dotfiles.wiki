@@ -9,7 +9,7 @@
 
 ## Blogs
 - [WH.I.CH](which)
-- [BUI](bui)
+- [BUI](https://github.com/NNBnh/bui)
 - [Spring cleaning your $HOME](spring-cleaning)
 - [Design principles](design)
   - [Window manager's jobs](wm)
