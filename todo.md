@@ -165,4 +165,4 @@ Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_t
   - https://wiki.archlinux.org/index.php/List_of_applications#Mount_tools
   - https://wiki.archlinux.org/index.php/Partitioning#Partitioning_tools
   - https://wiki.archlinux.org/index.php/USB_storage_devices#Auto-mounting_with_udisks
-  - https://www.youtube.com/watch?v=deW6wQ6PDYM&t=346
+  - https://www.youtube.com/watch?v=deW6wQ6PDYM&t=346 and https://www.reddit.com/r/linuxmemes/comments/lpszxu/of_course_the_highest_ascension_would_be_to_not/
