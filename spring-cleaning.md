@@ -25,19 +25,19 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 
 ```
 ~/
-├─ .cache/      # XDG_CACHE_HOME
-├─ .config/     # XDG_CONFIG_HOME
+├─ .cache/       # $XDG_CACHE_HOME
+├─ .config/      # $XDG_CONFIG_HOME
 ├─ .local/
-│  ├─ share/    # XDG_DATA_HOME
-│  └─ bin/      # PATH (store script files)
+│  ├─ share/     # $XDG_DATA_HOME
+│  └─ bin/       # $PATH
 │
-├─ dots/        # Dotfiles
-├─ test/        # This is where i clone git repo, download files and other...
-├─ sh/          # $BASHER_PACKAGES_PATH (shell script package development)
-└─ da/  -> ...  # Symlink to the Data partition
-   ├─ doc/      # Documents and work related
-   ├─ media/    # Images and videos then categorize it by topic
-   └─ music/    # Music library
+├─ c/            # Dotfiles ("c" stand for "config")
+├─ t/            # This is where i clone git repo, download files and other... ("t" stand for "test")
+├─ sh/           # $BASHER_PACKAGES_PATH (shell script package development)
+└─ d/  -> ...    # Symlink to the Data partition ("d" stand for "data")
+   ├─ doc/       # Documents and work related
+   ├─ media/     # Images and videos then categorize it by topic
+   └─ music/     # Music library
 ```
 
 ### Naming
@@ -45,9 +45,9 @@ Naming common access directories shooter with no capital letter make it easier t
 
 |Old|Keys press|New|Keys press|
 |:-|:-:|:-|:-:|
-|`Dotfiles`|8|`dots`|4|
-|`Desktop`|7|`test`|4|
-|`Data`|4|`da`|2|
+|`Dotfiles`|8|`c`|1|
+|`Desktop`|7|`t`|1|
+|`Data`|4|`d`|1|
 |`Documents`|9|`doc`|3|
 |`Images` + `Videos`|6|`media`|5|
 |`Musics`|6|`music`|5|
