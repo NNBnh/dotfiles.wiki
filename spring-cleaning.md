@@ -32,8 +32,8 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 │  └─ bin/       # $PATH
 │
 ├─ c/            # Dotfiles ("c" stand for "config")
-├─ t/            # This is where i clone git repo, download files and other... ("t" stand for "test")
-├─ sh/           # $BASHER_PACKAGES_PATH (shell script package development)
+├─ t/            # This is where i clone git repo, download files and other...
+├─ s/            # $BASHER_PACKAGES_PATH (shell script package development)
 └─ d/  -> ...    # Symlink to the Data partition ("d" stand for "data")
    ├─ doc/       # Documents and work related
    ├─ media/     # Images and videos then categorize it by topic
