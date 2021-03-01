@@ -161,3 +161,8 @@ Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_t
 - **Bottom**: `top` alternative using `ps` with `le` (note: [Procs](https://github.com/dalance/procs))
 - **Calan**: `cal` remake in the `UNIX` way (no display ANSI, just raw text to pipe to other programs)
 - **Bsession**: session manager that is [Abduco](https://www.brain-dump.org/projects/abduco) + [Scroll](https://tools.suckless.org/scroll) + [`bui-terminal`](https://github.com/NNBnh/bui-terminal) + [`scrollback_pager`](https://sw.kovidgoyal.net/kitty/conf.html?highlight=pager#opt-kitty.scrollback_pager)
+- Easy mount disk and partitioning like on windows:
+  - https://wiki.archlinux.org/index.php/List_of_applications#Mount_tools
+  - https://wiki.archlinux.org/index.php/Partitioning#Partitioning_tools
+  - https://wiki.archlinux.org/index.php/USB_storage_devices#Auto-mounting_with_udisks
+  - https://www.youtube.com/watch?v=deW6wQ6PDYM&t=346
