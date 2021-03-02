@@ -8,7 +8,7 @@ I am a fan of the hacker religion, my *p01iTIc4l st4Ndp0INt* is very similar to 
 
 > It’s less about technology for me, and more about religion (on hacking).
 
-This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/home/.local/bin/hackerman):
+This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/extra/scripts/hackerman):
 
 ## Contents
 - [About](#about)
@@ -22,7 +22,7 @@ This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blo
 ## Usage
 
 ```
-hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
+hackerman HACK [EFFECTS]
 ```
 
 ### Curl
@@ -30,7 +30,7 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 |-|-|-|
 |[`curl`](https://curl.haxx.se)|[`wget`](https://www.gnu.org/software/wget)|Get information from the internet|
 
-|Name|Command|Address|Description|
+|Name|Hack|Address|Description|
 |-|-|-|-|
 |IP|`i\|ip`|`ifconfig.me`|Get IP address|
 |Currency|`c\|currency\|money`|`rate.sx`|Cryptocurrency exchange|
@@ -40,26 +40,27 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 |Attack|`a\|attack`|`http://bit.ly/10hA8iC` or `https://raw.githubusercontent.com/keroserene/rickrollrc/master/roll.sh`|Print the [Rick roll](https://github.com/keroserene/rickrollrc) command to copy|
 
 ### Advance
-|Name|Command|Package|Alternative packages|Description|
+|Name|Hack|Package|Alternative packages|Description|
 |-|-|-|-|-|
-|Matrix|`M\|matrix`|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|[`unimatrix`](https://github.com/will8211/unimatrix)|Mimic the famous scene from "The Matrix"|
-|System monitor|`I\|info\|system`|[`glances`](https://nicolargo.github.io/glances)|[`gotop`](https://github.com/xxxserxxx/gotop),[`htop`](https://htop.dev),...|Info, table, number ...|
+|Matrix|`M\|matrix`|[`unimatrix`](https://github.com/will8211/unimatrix)|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|Mimic the famous scene from "The Matrix"|
+|System monitor|`I\|info\|system`|[`htop`](https://htop.dev),...|[`glances`](https://nicolargo.github.io/glances), [`gotop`](https://github.com/xxxserxxx/gotop)|Info, table, number ...|
 |[Rick roll](https://github.com/keroserene/rickrollrc)|`R\|run\|rick`|[`curl`](https://curl.haxx.se),[`bash`](https://www.gnu.org/software/bash)|[`wget`](https://www.gnu.org/software/wget)|[Rick roll](https://github.com/keroserene/rickrollrc) play in terminal >:)|
 |Sneakers|`S\|sneakers`|[`nms`](https://github.com/bartobri/no-more-secrets)||Mimic the famous scene from "Sneakers"|
 |Map|`A\|map`|[`telnet`](https://en.wikipedia.org/wiki/Telnet)||View world map with [MapSCII](https://github.com/rastapasta/mapscii)|
 
-> **CMatrix**
+> **Unimatrix**
 >
-> CMatrix is based on the screensaver from The Matrix website. It shows text
-> flying in and out in a terminal like as seen in "The Matrix" movie. It can
-> scroll lines all at the same rate or asynchronously and at a user-defined
-> speed.
+> Python script to simulate the display from "The Matrix" in terminal. Uses half-width katakana unicode characters by default, but can use custom character sets. Accepts keyboard controls while running.
 >
-> ![CMatrix](https://raw.githubusercontent.com/abishekvashok/cmatrix/master/data/img/capture_orig.gif)
+> Based on CMatrix by Chris Allegretta and Abishek V. Ashok
+>
+> ![Unimatrix](https://raw.githubusercontent.com/will8211/unimatrix/master/screenshot1.png)
 
 - **System monitor**:
 
-> ![Glances](https://raw.githubusercontent.com/nicolargo/glances/develop/docs/_static/glances-summary.png)
+> [![Htop](https://i.redd.it/ba9g1s7y9ik61.png)](https://www.reddit.com/r/unixporn/comments/lvop8q/dwmhtop_you_guys_know_that_it_can_be_customized)
+>
+> ###### From [*"You guys know that it can be customized, right?"*](https://i.redd.it/ba9g1s7y9ik61.png)](https://www.reddit.com/r/unixporn/comments/lvop8q/dwmhtop_you_guys_know_that_it_can_be_customized) by [u/SalastroG](https://www.reddit.com/user/SalastroG)
 
 - **Rick roll**:
 
@@ -83,14 +84,7 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 ### Effect
 |Name|Command|Package|Description|
 |-|-|-|-|
-|Rainbow|`r\|l\|rainbow\|lolcat`|[`lolcat`](https://github.com/busyloop/lolcat)|Make output rainbow|
 |Decrypt|`d\|n\|decrypt\|nms`|[`nms`](https://github.com/bartobri/no-more-secrets)|Decrypting output|
-
-- **Rainbow**:
-
-> **Rainbows and unicorns!**
->
-> ![LOLcat](https://github.com/busyloop/lolcat/raw/master/ass/screenshot.png)
 
 - **Decrypt**:
 
@@ -114,6 +108,12 @@ hackerman [PRINT|ADVANCE] (EFFECT1) (EFFECT2) ...
 >
 > A curated list of awesome console services (reachable via HTTP, HTTPS and other network protocols).
 > Structured data of the list (kept in sync) is in [structured.yaml](structured.yaml).
+
+- [LOLcat](https://github.com/busyloop/lolcat):
+
+> **Rainbows and unicorns!**
+>
+> ![LOLcat](https://github.com/busyloop/lolcat/raw/master/ass/screenshot.png)
 
 - [Genact](https://github.com/svenstaro/genact):
 
