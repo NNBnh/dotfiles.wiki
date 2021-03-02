@@ -14,9 +14,7 @@
 
 > **Dotfiles** are User-specific application **configuration** is traditionally stored in so called dotfiles (files whose filename starts with a dot).
 >
-> It is common practice to track dotfiles with a version control system such as [**Git**](https://git-scm.com) to keep track of changes and synchronize dotfiles across various hosts.
->
-> There are various approaches to managing your dotfiles (e.g. directly tracking dotfiles in the home directory v.s. storing them in a subdirectory and symlinking/copying/generating files with a shell script or a dedicated tool).
+> Dotfiles manager is a tool/framework that help you store dotfiles (or any files) in a way that can easily be re-installed (bootstrap) on other computer or when you re-install your OS, this is especially useful for distro-hopper.
 
 ###### There are various approaches to managing your dotfiles, one of them are [*SuperB Bootstrap*](https://github.com/NNBnh/superb-bootstrap)
 
