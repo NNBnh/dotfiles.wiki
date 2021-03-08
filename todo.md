@@ -14,7 +14,7 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
 - [Other](#other)
 
 ## Backpack
-A "One for all" package manager, a package manager wrapper that works on any distro that finds and matches an exact package between the package manager.
+A "all for one" package manager, a package manager wrapper that works on any distro that finds and matches an exact package between the package manager.
 
 Example:
 
@@ -28,7 +28,7 @@ bpack install godot
 |[AUR](https://wiki.archlinux.org/index.php/Arch_User_Repository)|`yay -Sy godot-bin`|
 |[XBPS](https://docs.voidlinux.org/xbps/index.html)|`xbps-install --sync godot`|
 
-it's package repository will be a `.json` or `.toml` file kile this:
+~~it's package repository will be a `.json` or `.toml` file kile this:~~
 
 ```toml
 [godot]
@@ -42,9 +42,11 @@ xbps = "godot"
 # ...
 ```
 
-People can help add or improve packages on package repository like how [Launchbox](https://gamesdb.launchbox-app.com) manager it database.
+~~People can help add or improve packages on package repository like how [Launchbox](https://gamesdb.launchbox-app.com) manager it database.~~
 
-###### Should take a look at [Repology](https://repology.org/).
+###### ~~Should take a look at [Repology](https://repology.org).~~
+
+Use [Repology](https://repology.org) directly.
 
 ## Editor
 - **Text field**: [XI](https://xi-editor.io) frontend
