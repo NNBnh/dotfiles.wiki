@@ -26,8 +26,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
     - [Font](#font)
     - [Color scheme](#color-scheme)
   - [Terminal (CLI & TUI)](#terminal-cli--tui)
-    - [Shell](#shell)
-    - [Script](#shell)
+    - [Interactive shell](#interactive-shell)
+    - [Scripting programing language](#scripting-programing-language)
     - [Finder](#finder)
     - [Terminal multiplexers](#terminal-multiplexers)
     - [Files manager](#files-manager)
@@ -80,9 +80,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect|
 
 #### Window managers
-
 ###### The less addition the window managers have, the lighter and better it is
-
 |Name|[Structure](https://github.com/NNBnh/dots/wiki/structure)|[Bar](https://en.wikipedia.org/wiki/Taskbar)|[Menu](https://en.wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
 |[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3) 1|Tree|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is the best window managers because it's using tree-base tiling system, this allows for more flexible layouts than the column-based approach used by other window managers|
@@ -104,9 +102,7 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by [Mozilla](https://www.mozilla.org), highly recommended if you are a coder and you only care about ligatures|
 
 #### Color scheme
-
 ###### Paid color schemes are not included
-
 |Name|Color|Description|
 |-|-|-|
 |[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Warm|Made by [Chris Kempson](https://github.com/chriskempson), a surprisingly good color scheme, a perfect blend between Gruvbox (harmony) and Srcery (pop)|
@@ -119,21 +115,24 @@ Here is a list of software that I have experience and knowledge of, what i choos
 
 ### Terminal (CLI & TUI)
 ###### For terminal emulator, see [here](#terminal-emulator)
-#### Shell
-###### Advance completion: completion from man-page and other.
-|Name|POSIX compliance|Syntax highlighting|Advance completion|Description|
-|-|-|-|-|-|
-|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com) 1|No|Yes|Yes|Everything is already there by default but bye bye POSIX :(|
-|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash) 2|Yes|With [`ble.sh`](https://github.com/akinomyoga/ble.sh)|With [`sh-manpage-completions`](https://github.com/nevesnunes/sh-manpage-completions) but meh|Legacy shell, it's handy to have|
-|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Zsh)|Not fully|With [plugin](https://github.com/zsh-users/zsh-syntax-highlighting)|With [`sh-manpage-completions`](https://github.com/nevesnunes/sh-manpage-completions) but meh|Takes a lot of time to config and still dissatisfied|
-|[![ELVISH](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|No|Yes|Meh|Still very new|
-|[![XONSH](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|No|Yes|Meh|[Python](https://www.python.org) but buggy|
+#### Interactive shell
+[Comparison of command shells](https://en.wikipedia.org/wiki/Comparison_of_command_shells)
 
-#### Script
+|Name|Description|
+|-|-|
+|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com) 1||
+|[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)||
+|[![Ion](https://img.shields.io/badge/ion%20-%23000000.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://doc.redox-os.org/ion-manual/html)||
+|[![XONSH](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|[Python](https://www.python.org)|
+|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)||
+|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Zsh)||
+|[![ELVISH](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)||
+
+#### Scripting programing language
 |Name|Description|
 |-|-|
 |[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) 1|Super [minimalistic and fast](https://unix.stackexchange.com/questions/148035/is-dash-or-some-other-shell-faster-than-bash) [POSIX compliance](https://en.wikipedia.org/wiki/POSIX) shell|
-|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash) 2|Legacy shell, it's handy to run script from other people|
+|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Legacy shell, it's handy to run script from other people|
 |[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 3|The most popular programming language, it's handy to run script from other people|
 |[![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|it encouraging users to write portable shell scripts, but not released yet|
 
