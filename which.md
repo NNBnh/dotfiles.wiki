@@ -132,8 +132,8 @@ Here is a list of software that I have experience and knowledge of, what i choos
 |Name|Description|
 |-|-|
 |[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) 1|Super [minimalistic and fast](https://unix.stackexchange.com/questions/148035/is-dash-or-some-other-shell-faster-than-bash) [POSIX compliance](https://en.wikipedia.org/wiki/POSIX) shell|
+|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 2|The most popular programming language, it's handy to run script from other people|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Legacy shell, it's handy to run script from other people|
-|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 3|The most popular programming language, it's handy to run script from other people|
 |[![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|it encouraging users to write portable shell scripts, but not released yet|
 
 #### Finder
