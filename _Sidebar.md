@@ -15,6 +15,8 @@
   - [Window manager's jobs](wm)
   - [Window manager's structure](structure)
   - [Window's title](title)
+  - [Terminal's jobs](terminal)
+  - [Command shell's jobs](shell)
 - [Build your own font](font)
 - [Become a Hackerman](hackerman)
 
