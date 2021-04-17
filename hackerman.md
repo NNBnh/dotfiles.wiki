@@ -8,7 +8,7 @@ I am a fan of the hacker religion, my *p01iTIc4l st4Ndp0INt* is very similar to 
 
 > It’s less about technology for me, and more about religion (on hacking).
 
-This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blob/master/extra/scripts/hackerman):
+This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blob/a8c7061229ae264fdfc310ed34cadb9f09b8ef16/extra/scripts/hackerman):
 
 ## Contents
 - [About](#about)
