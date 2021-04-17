@@ -117,7 +117,7 @@ export GTK2_RC_FILES="$XDG_CONFIG_HOME/gtk-2.0/gtkrc"
 mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
 ```
 
-###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env) for more information and explanations.
+###### See my [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env/rc) for more information and explanations.
 
 ### Remove junks
 Final remove those junks that got left behind:
