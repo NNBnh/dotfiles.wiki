@@ -9,7 +9,6 @@
 
 ## Blogs
 - [WH.I.CH](which)
-- [BUI](https://github.com/NNBnh/bui)
 - [Spring cleaning your $HOME](spring-cleaning)
 - [Design principles](design)
   - [Window manager's jobs](wm)
@@ -23,7 +22,7 @@
 ## Files
 - [Packages List](https://github.com/NNBnh/dots/blob/master/packageslist)
 - [Setup script](https://github.com/NNBnh/dots/blob/master/setup)
-- [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env)
+- [Environment variables](https://github.com/NNBnh/dots/blob/master/home/.config/env/rc)
 - [Text editor config](https://github.com/NNBnh/dots/blob/master/home/.config/kak/kakrc)
 - [Scripts bin](https://github.com/NNBnh/dots/tree/master/extra/scripts)
 
