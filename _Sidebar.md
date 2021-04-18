@@ -3,12 +3,12 @@
 <p align="center"><img width="50%" src="https://github.com/NNBnh/dots/blob/master/extra/logo.png"></p>
 
 ## [🏠 Home](https://github.com/NNBnh/dots/wiki)
-- [**🖼️ Gallery**](https://github.com/NNBnh/dots/discussions/7)
-- [**❔ Q&A**](https://github.com/NNBnh/dots/discussions/2)
-- [**#️⃣ Todo**](todo)
+- [🖼️ **Gallery**](https://github.com/NNBnh/dots/discussions/7)
+- [🤔 **WH.I.CH**](which)
+- [❔ **Q&A**](https://github.com/NNBnh/dots/discussions/2)
+- [#️⃣ **TODO**](todo)
 
 ## 📰 Blogs
-- [WH.I.CH](which)
 - [Spring cleaning your `$HOME`](spring-cleaning)
 - [Build your own font](font)
 - [Become a Hackerman](hackerman)
