@@ -15,8 +15,8 @@
 
 ## 📐 Design principles
 - [Window manager's jobs](wm)
-- [Window manager's structure](structure)
-- [Window's title](title)
+  - [Window manager's structure](structure)
+  - [Window's title](title)
 - [Terminal's jobs](terminal)
 - [Command shell's jobs](shell)
 
