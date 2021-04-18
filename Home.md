@@ -20,10 +20,10 @@
 
 ## 📟 Terminal
 
-> **Terminal** allows the user access to a text terminal and all its applications such as [**command-line interfaces (CLI)**](https://en.wikipedia.org/wiki/Command-line_interface) and [**text user interface (TUI)**](https://en.wikipedia.org/wiki/Text-based_user_interface) applications.
+> **Terminal** allows the user access to a text terminal and all its applications such as [**command-line interfaces** (`CLI`)](https://en.wikipedia.org/wiki/Command-line_interface) and [**text user interface** (`TUI`)](https://en.wikipedia.org/wiki/Text-based_user_interface) applications.
 
-Why choose terminal applications over GUI?
--  This is because terminal applications may be more difficult to use but it is way more **advanced** and can be easily **integrated with each other**, which is not possible with most GUI applications.
+Why choose [`CLI` (command-line interfaces)](https://en.wikipedia.org/wiki/Command-line_interface) applications over [`GUI` (graphical user interface)](https://en.wikipedia.org/wiki/Graphical_user_interface) applications?
+-  This is because `CLI` applications may be more difficult to use but it is way more **advanced** and can be easily **integrated with each other**, which is not possible with most `GUI` applications.
 
 ## 🧰 Applications & Utilities
 - [WH.I.CH](https://github.com/NNBnh/dots/wiki/which): list of software that I have experience and knowledge of, what i choose and **why i choose**
