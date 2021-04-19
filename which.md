@@ -219,7 +219,7 @@ Chrome
 |[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)||
 |[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)||
 |[![Elvish](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)||
-|[![ZSH](https://img.shields.io/badge/zsh%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Zsh)||
+|[![ZSH](https://img.shields.io/badge/zsh%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://wiki.archlinux.org/index.php/Zsh)||
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)||
 
 > *For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells).*
@@ -231,12 +231,12 @@ Chrome
 |-|-|-|
 |[![Rust](https://img.shields.io/badge/rust%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://www.rust-lang.org) 1|Software|"A language empowering everyone to build reliable and efficient software", it's might be difficult to learn but the products it make is blazingly fast, guarantee memory/thread-safety...|
 |[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh) 1|Portable utilities, small scripts|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small `CLI` utilities but if the product has more than 100 lines of code it will be really frustrating to maintain.|
-|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 1|Web dev, small scripts|Popular, easy and fun to write but a bit slow|
+|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 1|Small scripts, web dev|Popular, easy and fun to write but a bit slow|
 |[![TypeScript](https://img.shields.io/badge/typescript%20-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=FFFFFF)](https://www.typescriptlang.org) 1|Web dev|"It is a strict syntactical superset of JavaScript and adds optional static typing to the language. TypeScript is designed for the development of large applications and transcompiles to JavaScript."|
 |[![Go](https://img.shields.io/badge/go%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://golang.org)|Software|For me, [*Rust > Go*](https://www.youtube.com/watch?v=ZJ6dVVobjaI)|
-|[![JavaScript](https://img.shields.io/badge/javascript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=FFFFFF)](https://www.javascript.com)|Web dev|[*TypeScript > JavaScript*](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)|
-|[![Nim](https://img.shields.io/badge/nim%20-%23FFE953.svg?style=for-the-badge&logo=nim&logoColor=FFFFFF)](https://nim-lang.org)|Software|Nim is easy/fun, fast and neat (Top 1 in [The best (productivity-enhancing, well-designed, and concise, rather than just popular or time-tested) programming languages](https://www.slant.co/topics/5984/~productivity-enhancing-well-designed-and-concise-rather-than-just-popular-or-time-tested-programming-lang)) But i already have Python as a easy/fun language, For fast products just use Rust|
-|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Small scripts|Doesn't better as much as DASH/MKSH and doesn't even portable|
+|[![JavaScript](https://img.shields.io/badge/javascript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=333333)](https://www.javascript.com)|Web dev|[*TypeScript > JavaScript*](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)|
+|[![Nim](https://img.shields.io/badge/nim%20-%23FFE953.svg?style=for-the-badge&logo=nim&logoColor=333333)](https://nim-lang.org)|Software|Nim is easy/fun, fast and neat (Top 1 in [The best (productivity-enhancing, well-designed, and concise, rather than just popular or time-tested) programming languages](https://www.slant.co/topics/5984/~productivity-enhancing-well-designed-and-concise-rather-than-just-popular-or-time-tested-programming-lang)) But i already have Python as a easy/fun language, For fast products just use Rust|
+|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Small scripts|Doesn't better much than DASH/MKSH and doesn't even that portable|
 
 ### Web framework
 `#TODO`
@@ -244,10 +244,10 @@ Chrome
 |Name|Description|
 |-|-|
 |[![Svelte](https://img.shields.io/badge/svelte%20-%23FF3E00.svg?style=for-the-badge&logo=svelte&logoColor=FFFFFF)](https://svelte.dev)||
-|[![Vue](https://img.shields.io/badge/vue%20-%234FC08D.svg?style=for-the-badge&logo=vuejs&logoColor=FFFFFF)](https://vuejs.org)||
-|[![React](https://img.shields.io/badge/react%20-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=FFFFFF)](https://reactjs.org)||
+|[![Vue](https://img.shields.io/badge/vue%20-%234FC08D.svg?style=for-the-badge&logo=vue.js&logoColor=FFFFFF)](https://vuejs.org)||
+|[![React](https://img.shields.io/badge/react%20-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=000000)](https://reactjs.org)||
 |[![Angular](https://img.shields.io/badge/angular%20-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=FFFFFF)](https://angular.io)||
-|[![HTML](https://img.shields.io/badge/html%20-%23E34F26.svg?style=for-the-badge&logo=html&logoColor=FFFFFF)](https://html.spec.whatwg.org)||
+|[![HTML](https://img.shields.io/badge/html%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=FFFFFF)](https://html.spec.whatwg.org)||
 
 ### Web styling
 `#TODO`
@@ -255,16 +255,16 @@ Chrome
 |Name|Description|
 |-|-|
 |[![SASS](https://img.shields.io/badge/sass%20-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=FFFFFF)](https://sass-lang.com)||
-|[![CSS](https://img.shields.io/badge/css%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=FFFFFF)](https://www.w3.org/TR/CSS/#css)||
-|[![Tailwindcss](https://img.shields.io/badge/tailwindcss%20-%2338B2AC.svg?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF)](https://tailwindcss.com)||
+|[![Tailwindcss](https://img.shields.io/badge/tailwindcss%20-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=FFFFFF)](https://tailwindcss.com)||
 |[![Bootstrap](https://img.shields.io/badge/bootstrap%20-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=FFFFFF)](https://getbootstrap.com)||
+|[![CSS](https://img.shields.io/badge/css%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=FFFFFF)](https://www.w3.org/TR/CSS/#css)||
 
 ## Utilities
 ### Terminal multiplexers
 |Name|Weight|Description|
 |-|-|-|
 |[![Job Control](https://img.shields.io/badge/job_control%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_job_control.html)|Minimalism|Builtin to the shell, so simple yet so pure|
-|[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Minimalism|Some time terminal sessions is all you want, everything else is the job of the window manager|
+|[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Light|Some time terminal sessions is all you want, everything else is the job of the window manager|
 |[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For n00b|
