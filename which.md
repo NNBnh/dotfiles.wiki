@@ -83,7 +83,9 @@ The lists have been sorted by most recommended to the least.
 |[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect|
 
 ### Window managers
-> *The less addition the window managers have, the lighter and better it is (this has been explained in [Window manager's jobs](https://github.com/NNBnh/dots/wiki/wm)).*
+> *The less addition the window managers have, the lighter and better it is*
+>
+> *(this has been explained in [Window manager's jobs](https://github.com/NNBnh/dots/wiki/wm)).*
 
 |Name|[Structure](https://github.com/NNBnh/dots/wiki/structure)|[Bar](https://en.wikipedia.org/wiki/Taskbar)|[Menu](https://en.wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
@@ -265,6 +267,7 @@ Chrome
 |-|-|-|
 |[![Job Control](https://img.shields.io/badge/job_control%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_job_control.html)|Minimalism|Builtin to the shell, so simple yet so pure|
 |[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Light|Some time terminal sessions is all you want, everything else is the job of the window manager  (I even make a session managers with it call [SSmana](https://gist.github.com/NNBnh/2e36c30a7c24d33fb3f5058f16a02c42))|
+|[![Zellij](https://img.shields.io/badge/zellij%20-%237E9FBE.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://zellij.dev)|Meh|Written in [Rust](https://www.rust-lang.org): "At its core, it is a terminal multiplexer, but this is merely its infrastructure layer"|
 |[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For n00b|
