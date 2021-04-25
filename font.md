@@ -1,6 +1,6 @@
 <h1 align="center">Build your own font</h1>
 <p align="center">With Iosevka customized build</p>
-<p align="center"><img src="https://user-images.githubusercontent.com/43980777/115988712-26ae8f00-a5e5-11eb-88ff-ee54fd76609a.png"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/43980777/115989432-85c1d300-a5e8-11eb-9eb9-974865659754.png"></p>
 
 ## About
 > Build a custom [Iosevka](https://github.com/be5invis/Iosevka) font is easier than i thought.
