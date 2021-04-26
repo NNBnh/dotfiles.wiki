@@ -23,7 +23,7 @@ The lists have been sorted by most recommended to the least.
 - [System](#system)
   - [Operating system](#operating-system)
   - [Desktop environment](#desktop-environments)
-  - [Window managers](#window-managers)
+  - [Windows manager](#windows-manager)
   - [Font](#font)
   - [Color scheme](#color-scheme)
 - [Applications](#applications)
@@ -75,25 +75,25 @@ The lists have been sorted by most recommended to the least.
 ### Desktop environment
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
-|[![WM Only](https://img.shields.io/badge/wm_only%20-%23000000.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Window_manager) 1|Minimalism|Most advance|Using just window managers is hard and take time to config and get used to, othe than that a window managers can give you endless customizability freedom to build your lightning fast as workflow|
+|[![WM Only](https://img.shields.io/badge/wm_only%20-%23000000.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Window_manager) 1|Minimalism|Most advance|Using just windows manager is hard and take time to config and get used to, othe than that a windows manager can give you endless customizability freedom to build your lightning fast as workflow|
 |[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org) 2|Light|Advance|XFCE embodies the traditional [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability, it is actually slower than KDE so it's not recommend to use it over KDE but to use as a backup desktop environment along side your window manager|
 |[![KDE Plasma](https://img.shields.io/badge/kde%20-%231D99F3.svg?style=for-the-badge&logo=kde-plasma&logoColor=FFFFFF)](https://www.kde.org/plasma-desktop)|Normal|Semi advance|A [KDE](https://develop.kde.org/products/frameworks) base desktop environment, this is the most advanced and easy to customize desktop environment, it's perfect for new Linux user that looking to customizability because it can be rice to how ever you desire|
 |[![Gnome](https://img.shields.io/badge/gnome%20-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](www.gnome.org)|Normal|Normal|A [GTK](https://www.gtk.org) base desktop environment, it's very polished and consistent in design but it's very restrictive in terms of customization and you have to commit to it's workflow|
 |[![Pantheon](https://img.shields.io/badge/pantheon%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io)|Normal|Meh|An [Mac OS](https://www.apple.com/macos) looking desktop environment, it's very well designed|
 |[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect|
 
-### Window managers
-> *The less addition the window managers have, the lighter and better it is*
+### Windows manager
+> *The less addition the windows manager have, the lighter and better it is*
 >
-> *(this has been explained in [Window manager's jobs](https://github.com/NNBnh/dots/wiki/wm)).*
+> *(this has been explained in [Windows manager's jobs](https://github.com/NNBnh/dots/wiki/wm)).*
 
 |Name|[Structure](https://github.com/NNBnh/dots/wiki/structure)|[Bar](https://en.wikipedia.org/wiki/Taskbar)|[Menu](https://en.wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
-|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3) 1|Tree|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is the best window managers because it's using tree-base tiling system, this allows for more flexible layouts than the column-based approach used by other window managers|
+|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3) 1|Tree|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is the best windows manager because it's using tree-base tiling system, this allows for more flexible layouts than the column-based approach used by other windows manager|
 |[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge&logo=analogue&logoColor=FFFFFF)](https://herbstluftwm.org)|Tree|No|No|Border|Normal|Script|A perfect blend between I3 (Tree tiling structure) and Xmonad (dynamic)|
-|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge&logo=tiktok&logoColor=FFFFFF)](https://github.com/baskerville/bspwm)|Binary tree|No|No|Border|Normal|Script|My first window managers, very minimalistic but it's using **binary** tree tiling system which is confusing|
+|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge&logo=tiktok&logoColor=FFFFFF)](https://github.com/baskerville/bspwm)|Binary tree|No|No|Border|Normal|Script|My first windows manager, very minimalistic but it's using **binary** tree tiling system which is confusing|
 |[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge&logo=the-spriters-resource&logoColor=FFFFFF)](https://github.com/conformal/spectrwm)|Dynamic list|Yes|Yes|Border|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|Xmonad but better|
-|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235D4F85.svg?style=for-the-badge&logo=haskell&logoColor=FFFFFF)](https://xmonad.org)|Dynamic list|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|A dynamic window managers but lighter and way easier to config than Awesome WM|
+|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235D4F85.svg?style=for-the-badge&logo=haskell&logoColor=FFFFFF)](https://xmonad.org)|Dynamic list|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|A dynamic windows manager but lighter and way easier to config than Awesome WM|
 |[![Awesome WM](https://img.shields.io/badge/awesomewm%20-%23535D6C.svg?style=for-the-badge&logo=awesomewm&logoColor=FFFFFF)](https://awesomewm.org)|Dynamic list|Yes|Yes|Advance|Hard|[Lua](https://www.lua.org)|It's have a powerful widget system that can be any UI elements from taskbar to menu, dashboard ,lockscreen..., its takes a lot of time to config and you have to learn [Awesome API](https://awesomewm.org/apidoc/index.html)|
 |[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|Awesome WM without widgets|
 |[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://en.wikipedia.org/wiki/Init)|Openbox but a bit more advance|
