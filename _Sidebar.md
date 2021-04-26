@@ -6,7 +6,7 @@
 - [🖼️ **Gallery**](https://github.com/NNBnh/dots/discussions/7)
 - [🤔 **WH.I.CH**](which)
 - [❔ **Q&A**](https://github.com/NNBnh/dots/discussions/2)
-- [#️⃣ **TODO**](todo)
+- [📝 **TODO**](todo)
 
 ## 📰 Blogs
 - [Spring cleaning your `$HOME`](spring-cleaning)
@@ -14,9 +14,9 @@
 - [Become a Hackerman](hackerman)
 
 ## 📐 Design principles
-- [Window manager's jobs](wm)
-  - [Window manager's structure](structure)
-  - [Window's title](title)
+- [Windows manager's jobs](wm)
+  - [Windows manager's structure](structure)
+  - [Windows's title](title)
 - [Terminal's jobs](terminal)
 - [Command shell's jobs](shell)
 
