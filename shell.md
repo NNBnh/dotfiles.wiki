@@ -1,4 +1,4 @@
-# The job of the shell
+# The job of the shell (WIP)
 ## General characteristics
 |`#TODO` |Feature                                                                    |
 |--------|---------------------------------------------------------------------------|
