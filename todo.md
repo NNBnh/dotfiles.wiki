@@ -7,11 +7,38 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
 ## Contents
 - [About](#about)
 - [Contents](#contents)
+- [Bterminal](#bterminal)
 - [Backpack](#backpack)
 - [Editor](#editor)
-- [Bterminal](#bterminal)
 - [Container](#container)
 - [Other](#other)
+
+## Bterminal
+[ST-base](https://st.suckless.org) terminal with:
+- Windows:
+  - https://st.suckless.org/patches/alpha
+  - https://st.suckless.org/patches/anysize
+  - https://st.suckless.org/patches/vertcenter
+  - https://st.suckless.org/patches/hidecursor
+  - https://st.suckless.org/patches/desktopentry
+  - https://st.suckless.org/patches/netwmicon
+- Display:
+  - https://st.suckless.org/patches/bold-is-not-bright
+  - https://st.suckless.org/patches/ligatures
+  - https://st.suckless.org/patches/sync
+- Escapes:
+  - https://st.suckless.org/patches/blinking_cursor
+  - https://st.suckless.org/patches/osc_10_11_12_2
+  - https://st.suckless.org/patches/xclearwin
+- Inputs:
+  - https://st.suckless.org/patches/delkey
+  - https://st.suckless.org/patches/universcroll
+- Supports:
+  - https://st.suckless.org/patches/w3m
+  - https://st.suckless.org/patches/workingdir
+  - Emoji
+
+###### Should take a look at [Contour](https://github.com/christianparpart/contour) and [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html).
 
 ## Backpack
 A "all for one" package manager, a package manager wrapper that works on any distro that finds and matches an exact package between the package manager.
@@ -123,33 +150,6 @@ find: re█______________ (16/24)
 
 ###### Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions).
 
-## Bterminal
-[ST-base](https://st.suckless.org) terminal with:
-- Windows:
-  - https://st.suckless.org/patches/alpha
-  - https://st.suckless.org/patches/anysize
-  - https://st.suckless.org/patches/vertcenter
-  - https://st.suckless.org/patches/hidecursor
-  - https://st.suckless.org/patches/desktopentry
-  - https://st.suckless.org/patches/netwmicon
-- Display:
-  - https://st.suckless.org/patches/bold-is-not-bright
-  - https://st.suckless.org/patches/ligatures
-  - https://st.suckless.org/patches/sync
-- Escapes:
-  - https://st.suckless.org/patches/blinking_cursor
-  - https://st.suckless.org/patches/osc_10_11_12_2
-  - https://st.suckless.org/patches/xclearwin
-- Inputs:
-  - https://st.suckless.org/patches/delkey
-  - https://st.suckless.org/patches/universcroll
-- Supports:
-  - https://st.suckless.org/patches/w3m
-  - https://st.suckless.org/patches/workingdir
-  - Emoji
-
-###### Should take a look at [Contour](https://github.com/christianparpart/contour) and [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html).
-
 ## Container
 Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_the_container_layout) like [tabbed](https://tools.suckless.org/tabbed) than can be config via [CSS](https://en.wikipedia.org/wiki/CSS):
 - Container can be inside container (can emulate workspace)
@@ -158,12 +158,6 @@ Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_t
 - Because container config with [CSS](https://en.wikipedia.org/wiki/CSS) so it can do gaps, borders, rounded corners and maybe even blur
 
 ## Other
-- Alternative prompt [Starship](https://starship.rs)
-- [Nushell](https://www.nushell.sh) (big idea meet together):
-  - **List everythings**: (a.k.a `le`) general purpose list program using `colume`, `sed` and maybe [`jq`](https://stedolan.github.io/jq)
-  - **Metadata**: `ls` and [`hulk`](https://github.com/salman-abedin/alfred/blob/master/src/hulk) alternative using [Exiftool](https://exiftool.org) with `le` (note: [Exiftool's issues](https://github.com/exiftool/exiftool/issues/73))
-  - **Bottom**: `top` alternative using `ps` with `le` (note: [Procs](https://github.com/dalance/procs))
-  - **Calan**: `cal` remake in the `UNIX` way (no display ANSI, just raw text to pipe to other programs)
 - **Bsession**: session manager that is [Abduco](https://www.brain-dump.org/projects/abduco) + [Scroll](https://tools.suckless.org/scroll) + [`bui-terminal`](https://github.com/NNBnh/bui-terminal) + [`scrollback_pager`](https://sw.kovidgoyal.net/kitty/conf.html?highlight=pager#opt-kitty.scrollback_pager)
 - Easy mount disk and partitioning like on windows:
   - https://wiki.archlinux.org/index.php/List_of_applications#Mount_tools
