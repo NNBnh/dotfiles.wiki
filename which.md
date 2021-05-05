@@ -124,9 +124,9 @@ The lists have been sorted by most recommended to the least.
 ### Terminal emulator
 |Name|Support fonts ligatures|Weight|Customizable|Description|
 |-|-|-|-|-|
-|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty) 1|Yes|Semi bloat|Easy|It has everything i need but also has a lot of features that conflict with my [terminal multiplexer](#terminal-multiplexer) (which can be easily disabled). Kitty is easy to configure, strip down to make it run faster, even faster than Alacritty in some cases|
-|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence", that all|
-|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. Looking forward to [InstantOS ST](https://github.com/instantOS/st-instantos)|
+|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty) 1|Yes|Semi bloat|Easy|It has everything i need but also has a lot of features that conflict with my [terminal multiplexer](#terminal-multiplexer) (which can be easily disabled). Kitty is easy to configure, strip down to make it run faster, even faster than Alacritty in some cases|
+|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence", that all|
+|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. Looking forward to [InstantOS ST](https://github.com/instantOS/st-instantos)|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Light|Meh|Meh, i might prefer ST over URXVT|
 
 ### Files manager
@@ -144,8 +144,10 @@ The lists have been sorted by most recommended to the least.
 ### Image viewer
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
-|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Light|Advance|MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer|
+|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Light|Most advance|MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer|
+|[![Image Glass](https://img.shields.io/badge/image_glass%20-%233C58AD.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://imageglass.org)|Meh|Advance||
 |[![IMV](https://img.shields.io/badge/imv%20-%23000000.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/eXeC64/imv) |Light|Easy|Very customizable and minimalistic, it also supports Wayland natively|
+|[![Qview](https://img.shields.io/badge/qview%20-%23E75D5B.svg?style=for-the-badge&logo=qt&logoColor=FFFFFF)](https://interversehq.com/qview)|Light|Meh||
 |[![SXIV](https://img.shields.io/badge/sxiv%20-%23222222.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/muennich/sxiv)|Light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more|
 |[![FEH](https://img.shields.io/badge/feh%20-%23CA022E.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://feh.finalrewind.org)|Meh|Meh|Meh|
 
@@ -179,7 +181,7 @@ Chrome
 |[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a lot of epic `GUI`](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"[Vim](https://www.vim.org)-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
 |[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI` and shitty `TUI`|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
 |[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|`GUI`|Bloat|Advance|"Free/Libre Open Source Software Binaries of [VSCode](https://code.visualstudio.com)", it's have the best [LPS](https://langserver.org) support|
-|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|`GUI`|Meh|Semi advance|Booting up a bit slow, more customizable than VScode and VScodium|
+|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|`GUI`|Meh|Semi advance|Booting up a bit slow, *more customizable than VScode and VScodium*|
 |[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|`GUI`|Meh|Meh|Booting up very fast, (often pop up asking you to buy license)|
 |[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI`|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
 
