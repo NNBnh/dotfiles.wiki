@@ -178,10 +178,12 @@ Chrome
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
 |[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI`|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best `TUI` text editor if it's more popular|
-|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io) [![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a lot of epic `GUI`](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|Neovim > Vim: "Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
-|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI` and shitty `TUI`|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
-|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com) [![VScode](https://img.shields.io/badge/vscode%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://code.visualstudio.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|`GUI`|Bloat|Advance|VScodium > VScode: "Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
-|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|`GUI`|Meh|Semi advance|Booting up a bit slow, *more customizable than VScode and VScodium*|
+|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a lot of epic `GUI`](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|Neovim > Vim: "Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
+|[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a shitty `GUI`](https://vimhelp.org/gui.txt.html)|Light|Easy|[*Neovim > Vim*](https://neovim.io/doc/user/nvim.html#nvim-from-vim)|
+|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI` and a shitty `TUI`|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
+|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|`GUI`|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
+|[![VScode](https://img.shields.io/badge/vscode%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://code.visualstudio.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|`GUI`|Bloat|Advance|[*VScodium > VScode*](https://vscodium.com/#why)|
+|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|`GUI`|Meh|Semi advance|Booting up a bit slow, more customizable (but harder) than VScode and VScodium|
 |[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|`GUI`|Meh|Meh|Booting up very fast, (often pop up asking you to buy license)|
 |[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI`|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
 
@@ -261,6 +263,7 @@ Chrome
 |Name|Description|
 |-|-|
 |[![SASS](https://img.shields.io/badge/sass%20-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=FFFFFF)](https://sass-lang.com)||
+|[![Less](https://img.shields.io/badge/less%20-%231D365D.svg?style=for-the-badge&logo=less&logoColor=FFFFFF)](https://lesscss.org)||
 |[![Tailwindcss](https://img.shields.io/badge/tailwindcss%20-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=FFFFFF)](https://tailwindcss.com)||
 |[![Bootstrap](https://img.shields.io/badge/bootstrap%20-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=FFFFFF)](https://getbootstrap.com)||
 |[![CSS](https://img.shields.io/badge/css%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=FFFFFF)](https://www.w3.org/TR/CSS/#css)||
@@ -269,7 +272,7 @@ Chrome
 ### Terminal multiplexers
 |Name|Weight|Description|
 |-|-|-|
-|[![Job Control](https://img.shields.io/badge/job_control%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_job_control.html)|Minimalism|Builtin to the shell, so simple yet so pure|
+|[![Job Control](https://img.shields.io/badge/job_control%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_job_control.html) 1|Minimalism|Builtin to the shell, *so simple~*, *so pure~*|
 |[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Light|Some time terminal sessions is all you want, everything else is the job of the window manager  (I even make a session managers with it call [SSmana](https://gist.github.com/NNBnh/2e36c30a7c24d33fb3f5058f16a02c42))|
 |[![Zellij](https://img.shields.io/badge/zellij%20-%237E9FBE.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://zellij.dev)|Meh|Written in [Rust](https://www.rust-lang.org): "At its core, it is a terminal multiplexer, but this is merely its infrastructure layer"|
 |[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
@@ -279,7 +282,9 @@ Chrome
 ### Download tool
 [![CURL](https://img.shields.io/badge/curl%20-%23073551.svg?style=for-the-badge&logo=curl&logoColor=FFFFFF)](https://curl.haxx.se)
 
-Why not use [Wget2](https://www.gnu.org/software/wget) or [Aria2](https://aria2.github.io), just look at this [Download tool's comparison table](https://curl.se/docs/comparison-table.html).
+> Q: Why not use [Wget2](https://www.gnu.org/software/wget) or [Aria2](https://aria2.github.io)?
+>
+> A: Just look at this [Download tool's comparison table](https://curl.se/docs/comparison-table.html).
 
 ### Selector
 |Name|Description|
@@ -291,6 +296,8 @@ Why not use [Wget2](https://www.gnu.org/software/wget) or [Aria2](https://aria2.
 ### System monitor
 |Name|Description|
 |-|-|
+|[![PS](https://img.shields.io/badge/ps%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://en.wikipedia.org/wiki/Ps_(Unix)) 1|Builtin to almost all `*NIX` system, it follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy)|
+|[![Procs](https://img.shields.io/badge/procs%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/dalance/procs)|A replacement for `ps` written in [Rust](https://www.rust-lang.org), lighter than most other options but still pretty bloat compared to the real real `ps`|
 |[![Glances](https://img.shields.io/badge/glances%20-%2359D16C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://nicolargo.github.io/glances)|Have the most functionality|
 |[![Bpytop](https://img.shields.io/badge/bpytop%20-%23FFA50A.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/aristocratos/bpytop)|Style and *Hackerman* looking but a bit clutter|
 |[![Gotop](https://img.shields.io/badge/gotop%20-%23C1392B.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/xxxserxxx/gotop)|Clean and *gamer* looking|
