@@ -138,7 +138,7 @@ The lists have been sorted by most recommended to the least.
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/jarun/nnn)|`TUI`|Bloat|Way faster and more customizble than Ranger with [too many features](https://github.com/jarun/nnn#features)|
 |[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|`TUI`|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
 |[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|`TUI`|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
-|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=py&logoColor=FFFFFF)](https://github.com/ranger/ranger)|`TUI`|Bloat|Takes a lot of time to config and still dissatisfied|
+|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/ranger/ranger)|`TUI`|Bloat|Takes a lot of time to config and still dissatisfied|
 |[![VIFM](https://img.shields.io/badge/vifm%20-%2300677A.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://vifm.info/)|`TUI`|Bloat|Faster than Ranger but have an outdated design and again: takes a lot of time to config and still dissatisfied|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|`GUI` (XFCE)|Meh|Not as clean and functional as Nemo, dosen't even have undo|
 
