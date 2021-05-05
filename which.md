@@ -135,21 +135,27 @@ The lists have been sorted by most recommended to the least.
 |[![CLI](https://img.shields.io/badge/cli%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_common_commands.html) 1|`CLI`|Minimalism|Just using the `CLI` (command-line interfaces), `cd`/`ls` around might be clumsy at first but if you can get over it, `CLI` is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times|
 |[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|`TUI`|Light|Very customizable and follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
 |[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|`GUI` (Cinnamon)|Less meh|It has everything a backup files manager should have|
+|[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/jarun/nnn)|`TUI`|Bloat|Way faster and more customizble than Ranger with [too many features](https://github.com/jarun/nnn#features)|
 |[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|`TUI`|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
 |[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|`TUI`|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
-|[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/jarun/nnn)|`TUI`|Light|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile NNN yourself to config which it's suck more|
-|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/ranger/ranger)|`TUI`|Bloat|Takes a lot of time to config and still dissatisfied|
-|[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|`GUI` (XFCE)|Meh|Not as clean and functional as Nemo, don't have undo and other|
+|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=py&logoColor=FFFFFF)](https://github.com/ranger/ranger)|`TUI`|Bloat|Takes a lot of time to config and still dissatisfied|
+|[![VIFM](https://img.shields.io/badge/vifm%20-%2300677A.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://vifm.info/)|`TUI`|Bloat|Faster than Ranger but have an outdated design and again: takes a lot of time to config and still dissatisfied|
+|[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|`GUI` (XFCE)|Meh|Not as clean and functional as Nemo, dosen't even have undo|
 
 ### Image viewer
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
 |[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Less meh|Most advance|MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer|
-|[![Image Glass](https://img.shields.io/badge/image_glass%20-%233C58AD.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://imageglass.org)|Meh|Advance|It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat|
 |[![IMV](https://img.shields.io/badge/imv%20-%23000000.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/eXeC64/imv) |Light|Easy|Very customizable and minimalistic, it also supports Wayland natively|
 |[![Qview](https://img.shields.io/badge/qview%20-%23E75D5B.svg?style=for-the-badge&logo=qt&logoColor=FFFFFF)](https://interversehq.com/qview)|Light|Meh|Minimum and clean like IMV but have little to no customizability, it's can also run on Windows|
 |[![SXIV](https://img.shields.io/badge/sxiv%20-%23222222.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/muennich/sxiv)|Light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more|
 |[![FEH](https://img.shields.io/badge/feh%20-%23CA022E.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://feh.finalrewind.org)|Meh|Meh|Meh|
+
+> 📢 **Honorable Mention**:
+>
+> |Name|Weight|Customizable|Description|
+> |-|-|-|-|
+> |[![Image Glass](https://img.shields.io/badge/image_glass%20-%233C58AD.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://imageglass.org)|Meh|Advance|It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat|
 
 ### Media player
 |Name|Weight|Description|
