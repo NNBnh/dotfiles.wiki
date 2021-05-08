@@ -29,6 +29,7 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
 - Escapes:
   - https://st.suckless.org/patches/blinking_cursor
   - https://st.suckless.org/patches/osc_10_11_12_2
+  - https://st.suckless.org/patches/undercurl/
   - https://st.suckless.org/patches/xclearwin
 - Inputs:
   - https://st.suckless.org/patches/delkey
