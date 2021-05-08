@@ -22,18 +22,18 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
   - [Themed cursor](https://st.suckless.org/patches/themed_cursor)
   - [Hide cursor](https://st.suckless.org/patches/hidecursor)
   - [Spoiler](https://st.suckless.org/patches/spoiler)
-  - [Desktop entry](https://st.suckless.org/patches/desktopentry) *(missing)*
-  - [Net wm icon](https://st.suckless.org/patches/netwmicon) *(missing)*
+  - [Desktop entry](https://st.suckless.org/patches/desktopentry)
+  - [Net wm icon](https://st.suckless.org/patches/netwmicon)
 - Display:
   - [Bold is not bright](https://st.suckless.org/patches/bold-is-not-bright)
   - [Ligatures](https://st.suckless.org/patches/ligatures)
   - [Wide glyphs](https://www.reddit.com/r/suckless/comments/jt90ai/update_support_for_proper_glyph_rendering_in_st/)
-  - [Sync](https://st.suckless.org/patches/sync) *(missing)*
+  - [Synchronized rendering](https://st.suckless.org/patches/sync) *(missing)*
 - Escapes:
-  - [Blinking cursor](https://st.suckless.org/patches/blinking_cursor) *(missing)*
+  - [Blinking cursor](https://st.suckless.org/patches/blinking_cursor)
   - [Osc 10 11 12 2](https://st.suckless.org/patches/osc_10_11_12_2) *(missing)*
-  - [Xclearwin](https://st.suckless.org/patches/xclearwin) *(missing)*
-  - [Undercurl](https://st.suckless.org/patches/undercurl) *(missing)*
+  - [Xclearwin](https://st.suckless.org/patches/xclearwin)
+  - [Undercurl](https://st.suckless.org/patches/undercurl)
 - Inputs:
   - [Del key](https://st.suckless.org/patches/delkey) *(missing)*
   - [Univer scroll](https://st.suckless.org/patches/universcroll) *(missing)*
