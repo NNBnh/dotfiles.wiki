@@ -17,26 +17,31 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
 [ST-base](https://st.suckless.org) terminal with:
 - Windows:
   - [Alpha](https://st.suckless.org/patches/alpha)
-  - [Anysize](https://st.suckless.org/patches/anysize)
-  - [Vertcenter](https://st.suckless.org/patches/vertcenter)
-  - [Hidecursor](https://st.suckless.org/patches/hidecursor)
-  - [Desktopentry](https://st.suckless.org/patches/desktopentry) *(missing)*
-  - [Netwmicon](https://st.suckless.org/patches/netwmicon) *(missing)*
+  - [Any size](https://st.suckless.org/patches/anysize)
+  - [Vert center](https://st.suckless.org/patches/vertcenter)
+  - [Themed cursor](https://st.suckless.org/patches/themed_cursor)
+  - [Hide cursor](https://st.suckless.org/patches/hidecursor)
+  - [Spoiler](https://st.suckless.org/patches/spoiler)
+  - [Desktop entry](https://st.suckless.org/patches/desktopentry) *(missing)*
+  - [Net wm icon](https://st.suckless.org/patches/netwmicon) *(missing)*
 - Display:
   - [Bold is not bright](https://st.suckless.org/patches/bold-is-not-bright)
   - [Ligatures](https://st.suckless.org/patches/ligatures)
+  - [Wide glyphs](https://www.reddit.com/r/suckless/comments/jt90ai/update_support_for_proper_glyph_rendering_in_st/)
   - [Sync](https://st.suckless.org/patches/sync) *(missing)*
 - Escapes:
   - [Blinking cursor](https://st.suckless.org/patches/blinking_cursor) *(missing)*
   - [Osc 10 11 12 2](https://st.suckless.org/patches/osc_10_11_12_2) *(missing)*
-  - [Undercurl](https://st.suckless.org/patches/undercurl) *(missing)*
   - [Xclearwin](https://st.suckless.org/patches/xclearwin) *(missing)*
+  - [Undercurl](https://st.suckless.org/patches/undercurl) *(missing)*
 - Inputs:
-  - [Delkey](https://st.suckless.org/patches/delkey) *(missing)*
-  - [Universcroll](https://st.suckless.org/patches/universcroll) *(missing)*
+  - [Del key](https://st.suckless.org/patches/delkey) *(missing)*
+  - [Univer scroll](https://st.suckless.org/patches/universcroll) *(missing)*
 - Supports:
+  - Sixel
   - [W3M](https://st.suckless.org/patches/w3m)
-  - [Workingdir](https://st.suckless.org/patches/workingdir)
+  - [Working dir](https://st.suckless.org/patches/workingdir)
+  - St-embedder
   - [Emoji](https://www.youtube.com/watch?v=f9qNXV01yzg)
 
 > *Maybe even [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html).*
