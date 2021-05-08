@@ -28,15 +28,15 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
   - [Bold is not bright](https://st.suckless.org/patches/bold-is-not-bright)
   - [Ligatures](https://st.suckless.org/patches/ligatures)
   - [Wide glyphs](https://www.reddit.com/r/suckless/comments/jt90ai/update_support_for_proper_glyph_rendering_in_st/)
-  - [Synchronized rendering](https://st.suckless.org/patches/sync) *(missing)*
+  - [Synchronized rendering](https://st.suckless.org/patches/sync)
 - Escapes:
   - [Blinking cursor](https://st.suckless.org/patches/blinking_cursor)
-  - [Osc 10 11 12 2](https://st.suckless.org/patches/osc_10_11_12_2) *(missing)*
+  - [Osc 10 11 12 2](https://st.suckless.org/patches/osc_10_11_12_2)
   - [Xclearwin](https://st.suckless.org/patches/xclearwin)
   - [Undercurl](https://st.suckless.org/patches/undercurl)
 - Inputs:
-  - [Del key](https://st.suckless.org/patches/delkey) *(missing)*
-  - [Univer scroll](https://st.suckless.org/patches/universcroll) *(missing)*
+  - [Del key](https://st.suckless.org/patches/delkey)
+  - [Univer scroll](https://st.suckless.org/patches/universcroll)
 - Supports:
   - Sixel
   - [W3M](https://st.suckless.org/patches/w3m)
