@@ -36,9 +36,13 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
 - Supports:
   - https://st.suckless.org/patches/w3m
   - https://st.suckless.org/patches/workingdir
-  - Emoji
+  - [Emoji](https://www.youtube.com/watch?v=f9qNXV01yzg)
 
-###### Should take a look at [Contour](https://github.com/christianparpart/contour) and [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html).
+> *Maybe even [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html).*
+
+Using [st-flexipatch](https://github.com/bakkeby/st-flexipatch)
+
+Then [Create Portable Packages With AppImage](https://youtu.be/Wy63jwjpNg4).
 
 ## Backpack
 A "all for one" package manager, a package manager wrapper that works on any distro that finds and matches an exact package between the package manager.
