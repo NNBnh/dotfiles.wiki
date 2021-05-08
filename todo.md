@@ -16,27 +16,27 @@ This my `#todo` list, list of things that i wish i (or anyone) could make theme 
 ## Bterminal
 [ST-base](https://st.suckless.org) terminal with:
 - Windows:
-  - https://st.suckless.org/patches/alpha
-  - https://st.suckless.org/patches/anysize
-  - https://st.suckless.org/patches/vertcenter
-  - https://st.suckless.org/patches/hidecursor
-  - https://st.suckless.org/patches/desktopentry
-  - https://st.suckless.org/patches/netwmicon
+  - [Alpha](https://st.suckless.org/patches/alpha)
+  - [Anysize](https://st.suckless.org/patches/anysize)
+  - [Vertcenter](https://st.suckless.org/patches/vertcenter)
+  - [Hidecursor](https://st.suckless.org/patches/hidecursor)
+  - [Desktopentry](https://st.suckless.org/patches/desktopentry) *(missing)*
+  - [Netwmicon](https://st.suckless.org/patches/netwmicon) *(missing)*
 - Display:
-  - https://st.suckless.org/patches/bold-is-not-bright
-  - https://st.suckless.org/patches/ligatures
-  - https://st.suckless.org/patches/sync
+  - [Bold is not bright](https://st.suckless.org/patches/bold-is-not-bright)
+  - [Ligatures](https://st.suckless.org/patches/ligatures)
+  - [Sync](https://st.suckless.org/patches/sync) *(missing)*
 - Escapes:
-  - https://st.suckless.org/patches/blinking_cursor
-  - https://st.suckless.org/patches/osc_10_11_12_2
-  - https://st.suckless.org/patches/undercurl/
-  - https://st.suckless.org/patches/xclearwin
+  - [Blinking cursor](https://st.suckless.org/patches/blinking_cursor) *(missing)*
+  - [Osc 10 11 12 2](https://st.suckless.org/patches/osc_10_11_12_2) *(missing)*
+  - [Undercurl](https://st.suckless.org/patches/undercurl) *(missing)*
+  - [Xclearwin](https://st.suckless.org/patches/xclearwin) *(missing)*
 - Inputs:
-  - https://st.suckless.org/patches/delkey
-  - https://st.suckless.org/patches/universcroll
+  - [Delkey](https://st.suckless.org/patches/delkey) *(missing)*
+  - [Universcroll](https://st.suckless.org/patches/universcroll) *(missing)*
 - Supports:
-  - https://st.suckless.org/patches/w3m
-  - https://st.suckless.org/patches/workingdir
+  - [W3M](https://st.suckless.org/patches/w3m)
+  - [Workingdir](https://st.suckless.org/patches/workingdir)
   - [Emoji](https://www.youtube.com/watch?v=f9qNXV01yzg)
 
 > *Maybe even [Kitty's Extensions to the xterm protocol](https://sw.kovidgoyal.net/kitty/protocol-extensions.html).*
