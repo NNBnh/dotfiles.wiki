@@ -2,28 +2,20 @@
 <p align="center">With Iosevka customized build</p>
 <p align="center"><img src="https://user-images.githubusercontent.com/43980777/115989432-85c1d300-a5e8-11eb-9eb9-974865659754.png"></p>
 
-## About
+## 💡 About
 > Build a custom [Iosevka](https://github.com/be5invis/Iosevka) font is easier than i thought.
 
 This tutorial shows you how to build a [custom Iosevka](https://github.com/be5invis/Iosevka#customized-build) font with three lines of command, this is also how i made [*Bmono*](https://github.com/NNBnh/bmono).
 
-## Contents
-- [About](#about)
-- [Contents](#contents)
-- [Dependencies](#dependencies)
-- [Configuration](#configuration)
-- [Build](#build)
-- [Credits](#credits)
-
-## Dependencies
+## 🧾 Dependencies
 - [`docker`](https://www.docker.com) to handling the build environment
 
-## Configuration
+## ⚙️ Configuration
 You can use [the Customizer](https://be5invis.github.io/Iosevka/customizer) to create the build plan, and/or manulally edit them, following [this instructions](https://github.com/be5invis/Iosevka#configuring-custom-build).
 
 Then write it into a file name `private-build-plans.toml`
 
-## Build
+## 🔨 Build
 1. Make sure docker daemon is running in the background:
 
 ```sh
@@ -52,7 +44,7 @@ sudo docker run -it -v path/to/font:/build avivace/iosevka-build
 sudo chown -R $USER path/to/font/dist
 ```
 
-## Credits
+## 💌 Credits
 Special thanks to:
 - [**Iosevka**](https://github.com/be5invis/Iosevka) by [Belleve](https://github.com/be5invis)
 - [**Iosevka docker**](https://github.com/avivace/iosevka-docker) by [Antonio Vivace](https://github.com/avivace)
