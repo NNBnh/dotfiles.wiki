@@ -1,6 +1,6 @@
 <h1 align="center"><code>Đotfiles</code> <code>Wiki</code></h1>
 <p align="center">The most ambitious OS rice guide</p>
-<p align="center"><img width="25%" src="https://github.com/NNBnh/dots/blob/master/extra/logo.png"></p>
+<p align="center"><img width="25%" src="https://github.com/NNBnh/dots/blob/main/extra/logo.png"></p>
 
 ## 🐧 Linux
 
@@ -49,4 +49,4 @@ Why choose [`CLI` (command-line interfaces)](https://en.wikipedia.org/wiki/Comma
 - [Muktazam Hasbi Ashidiqi's theme collections](https://github.com/reorr/my-theme-collection) by [Muktazam Hasbi Ashidiqi](https://github.com/reorr)
 - [Dotfiles for wlroots compositors, optimized for sway](https://github.com/snakedye/wlr_config) by [Snakedye](https://github.com/snakedye)
 
-###### HINT: There are more at the contents bar
+> *HINT: There are more at the contents bar*
