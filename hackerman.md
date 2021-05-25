@@ -1,31 +1,22 @@
 <h1 align="center">Become a <i>Hackerman</i></h1>
 <p align="center"><code>4E67 20 4E68 20 426E68</code></p>
 <p align="center"><a href="https://knowyourmeme.com/memes/hackerman"><img width="50%" src="https://i.kym-cdn.com/photos/images/newsfeed/001/176/251/4d7.png"></a></p>
-<h6 align="center">Artwork from <a href="https://knowyourmeme.com/memes/hackerman">this</a></h6>
+<p align="center">Artwork from <a href="https://knowyourmeme.com/memes/hackerman">this</a></p>
 
-## About
+## 💡 About
 I am a fan of the hacker religion, my *p01iTIc4l st4Ndp0INt* is very similar to this quote i copy from the internet:
 
 > It’s less about technology for me, and more about religion (on hacking).
 
-This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blob/a8c7061229ae264fdfc310ed34cadb9f09b8ef16/extra/scripts/hackerman):
+This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blob/a8c7061229ae264fdfc310ed34cadb9f09b8ef16/extra/scripts/hackerman)
 
-## Contents
-- [About](#about)
-- [Contents](#contents)
-- [Usage](#usage)
-  - [Curl](#curl)
-  - [Advance](#advance)
-  - [Effect](#effect)
-- [Honorable Mention](#honorable-mention)
-
-## Usage
+## ⌨️ Usage
 
 ```
 hackerman HACK [EFFECTS]
 ```
 
-### Curl
+### 📃 Curl
 |Package|Alternative packages|Description|
 |-|-|-|
 |[`curl`](https://curl.haxx.se)|[`wget`](https://www.gnu.org/software/wget)|Get information from the internet|
@@ -39,7 +30,7 @@ hackerman HACK [EFFECTS]
 |Weather|`2\|weather2`|`V2.wttr.in`|[Weather forecast 2](https://github.com/chubin/wttr.in#data-rich-output-format-v2)|
 |Attack|`a\|attack`|`http://bit.ly/10hA8iC` or `https://raw.githubusercontent.com/keroserene/rickrollrc/master/roll.sh`|Print the [Rick roll](https://github.com/keroserene/rickrollrc) command to copy|
 
-### Advance
+### 🖥️ Advance
 |Name|Hack|Package|Alternative packages|Description|
 |-|-|-|-|-|
 |Matrix|`M\|matrix`|[`unimatrix`](https://github.com/will8211/unimatrix)|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|Mimic the famous scene from "The Matrix"|
@@ -60,7 +51,7 @@ hackerman HACK [EFFECTS]
 
 > [![Htop](https://i.redd.it/ba9g1s7y9ik61.png)](https://www.reddit.com/r/unixporn/comments/lvop8q/dwmhtop_you_guys_know_that_it_can_be_customized)
 >
-> ###### From [*"You guys know that it can be customized, right?"*](https://i.redd.it/ba9g1s7y9ik61.png)](https://www.reddit.com/r/unixporn/comments/lvop8q/dwmhtop_you_guys_know_that_it_can_be_customized) by [u/SalastroG](https://www.reddit.com/user/SalastroG)
+> *From ["You guys know that it can be customized, right?"](https://www.reddit.com/r/unixporn/comments/lvop8q/dwmhtop_you_guys_know_that_it_can_be_customized) by [u/SalastroG](https://www.reddit.com/user/SalastroG)*
 
 - **Rick roll**:
 
@@ -81,7 +72,7 @@ hackerman HACK [EFFECTS]
 >
 > ![Sneakers](http://www.brianbarto.info/extern/images/nms/sneakers.gif)
 
-### Effect
+### 🎀 Effect
 |Name|Command|Package|Description|
 |-|-|-|-|
 |Decrypt|`d\|n\|decrypt\|nms`|[`nms`](https://github.com/bartobri/no-more-secrets)|Decrypting output|
@@ -100,7 +91,7 @@ hackerman HACK [EFFECTS]
 >
 > ![NMS](http://www.brianbarto.info/extern/images/nms/nms.gif)
 
-## Honorable Mention
+## 📢 Honorable Mention
 
 - [Awesome console services](https://github.com/chubin/awesome-console-services):
 
