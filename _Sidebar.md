@@ -26,7 +26,7 @@
 - [Scripts bin](https://github.com/NNBnh/dots/tree/main/extra/scripts)
 
 ## 📦 Resources
-- [Custom terminal](https://github.com/NNBnh/superbst)
+- [Custom terminal](https://github.com/NNBnh/superb-st)
 - [Custom font](https://github.com/NNBnh/bmono)
 - [Wallpaper collections](https://github.com/NNBnh/wallpaper-collections)
 - [Textart collections](https://github.com/NNBnh/textart-collections)
