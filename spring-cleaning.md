@@ -9,7 +9,7 @@
 After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA)'s video [Spring Cleaning your Home! (~/, That is...)](https://youtu.be/yy8RoDSdhIQ), i decided to clean up my ugly messy `$HOME` that have over 50 items.
 
 ## 🚀 Setup
-### 🗂️ Directory structure
+### 📁 File structure
 
 ```console
 ~/
@@ -40,7 +40,7 @@ Naming common access directories shooter with no capital letter make it easier t
 |`Images` + `Videos`|     7    |`d/media`|     7    |
 |`Musics`           |     7    |`d/music`|     7    |
 
-### 📂 XDG base directory
+### 🗂️ XDG base directory
 From [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html):
 
 > Various specifications specify files and file formats. This specification defines where these files should be looked for by defining one or more base directories relative to which files should be located.
