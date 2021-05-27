@@ -10,6 +10,7 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 
 ## 🚀 Setup
 ### 📁 File structure
+This is the file structure that we desire:
 
 ```console
 ~/
@@ -31,14 +32,16 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 ### 🏷️ Naming
 Naming common access directories shooter with no capital letter make it easier to type, you don't have to hold <kbd>Shift</kbd> at the start of press <kbd>Tab</kbd> to quickly extend it with your pinky:
 
-|        Old        |Keys press|   New   |Keys press|
-|-------------------|:--------:|---------|:--------:|
-|`Dotfiles`         |     9    |`c`      |     1    |
-|`Desktop`          |     8    |`t`      |     1    |
-|`Datas`            |     6    |`d`      |     1    |
-|`Documents`        |    10    |`d/doc`  |     5    |
-|`Images` + `Videos`|     7    |`d/media`|     7    |
-|`Musics`           |     7    |`d/music`|     7    |
+|        Old        |Keypress|   New   |Keypress|
+|-------------------|:------:|---------|:------:|
+|`Dotfiles`         |    9   |`c`      |    1   |
+|`Desktop`          |    8   |`t`      |    1   |
+|`Datas`            |    6   |`d`      |    1   |
+|`Documents`        |   10   |`d/doc`  |    5   |
+|`Images` + `Videos`|    7   |`d/media`|    7   |
+|`Musics`           |    7   |`d/music`|    7   |
+
+> *Yes, holding <kbd>Shift</kbd>  is count as a keypress.*
 
 ### 🗂️ XDG base directory
 From [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html):
