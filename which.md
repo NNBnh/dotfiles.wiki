@@ -134,12 +134,13 @@ The lists have been sorted by most recommended to the least.
 |-|-|-|-|
 |[![CLI](https://img.shields.io/badge/cli%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_common_commands.html) 1|`CLI`|Minimalism|Just using the `CLI` (command-line interfaces), `cd`/`ls` around might be clumsy at first but if you can get over it, `CLI` is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times|
 |[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|`TUI`|Light|Very customizable and follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
-|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|`GUI` (Cinnamon)|Less meh|It has everything a backup files manager should have|
+|[![XPLR](https://img.shields.io/badge/xplr%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/sayanarijit/xplr)|`TUI`|Light|Although it's UI kind of overwhelming, it's extremely hackable and integrate well with other `cli` tools|
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/jarun/nnn)|`TUI`|Bloat|Way faster and more customizble than Ranger with [too many features](https://github.com/jarun/nnn#features)|
 |[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|`TUI`|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
 |[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|`TUI`|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
 |[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/ranger/ranger)|`TUI`|Bloat|Takes a lot of time to config and still dissatisfied|
 |[![VIFM](https://img.shields.io/badge/vifm%20-%2300677A.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://vifm.info/)|`TUI`|Bloat|Faster than Ranger but have an outdated design and again: takes a lot of time to config and still dissatisfied|
+|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|`GUI` (Cinnamon)|Less meh|It has everything a backup files manager should have|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|`GUI` (XFCE)|Meh|Not as clean and functional as Nemo, dosen't even have undo|
 
 ### Image viewer
@@ -231,8 +232,8 @@ Chrome
 |-|-|
 |[![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|[Python](https://www.python.org)|
 |[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)||
-|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)||
 |[![Elvish](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)||
+|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)||
 |[![ZSH](https://img.shields.io/badge/zsh%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://wiki.archlinux.org/index.php/Zsh)||
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)||
 
@@ -279,7 +280,8 @@ Chrome
 |Name|Weight|Description|
 |-|-|-|
 |[![Job Control](https://img.shields.io/badge/job_control%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_job_control.html) 1|Minimalism|Builtin to the shell, *so simple~*, *so pure~*|
-|[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Light|Some time terminal sessions is all you want, everything else is the job of the window manager  (I even make a session managers with it call [SSmana](https://gist.github.com/NNBnh/2e36c30a7c24d33fb3f5058f16a02c42))|
+|[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Very light|Some time terminal sessions is all you want, everything else is the job of the window manager  (I even make a session managers with it call [SSmana](https://gist.github.com/NNBnh/2e36c30a7c24d33fb3f5058f16a02c42))|
+|[![Tab](https://img.shields.io/badge/tab%20-%234932E7.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/austinjones/tab-rs)|Light|It's like Abduco but with more features|
 |[![Zellij](https://img.shields.io/badge/zellij%20-%237E9FBE.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://zellij.dev)|Meh|Written in [Rust](https://www.rust-lang.org): "At its core, it is a terminal multiplexer, but this is merely its infrastructure layer"|
 |[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
