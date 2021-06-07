@@ -5,7 +5,7 @@
 # [🏠 Home](https://github.com/NNBnh/dots/wiki)
 - [🖼️ **Gallery**](https://github.com/NNBnh/dots/discussions/7)
 - [🤔 **WH.I.CH**](which)
-- [❔ **Q&A**](https://github.com/NNBnh/dots/discussions/2)
+- [🙏 **FAQ**](https://github.com/NNBnh/dots/discussions/2)
 - [📝 **TODO**](todo)
 
 ## 📰 Blogs
