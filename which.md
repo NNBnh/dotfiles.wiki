@@ -175,20 +175,24 @@ The lists have been sorted by most recommended to the least.
 ### Web browser
 ***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com))
 
+> *Remember to install [recommended privacy/security add-ons from Privacytools.io](https://www.privacytools.io/browsers/#addons)*
+>
+> *Also take a look at* [`/wg/ - /stpg/`](https://stpg.tk) *to create your own startpages*
+
 |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 |-|-|-|-|-|-|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [Flexible](https://www.reddit.com/r/firefox/wiki/userchrome)|[Good](https://www.privacytools.io/browsers)|Meh|It's the only not chromium based browser on this list, took a bit to configure, after that Firefox become perfection|
-|[![UnGoogle Chromium](https://img.shields.io/badge/ungoogle_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|Good|Good||
-|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|Meh|Meh|Meh|Good||
+|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `css`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacytools.io/browsers)|Meh|It's the only not chromium based browser on this list, took a bit to configure, after that Firefox become perfection|
+|[![UnGoogle Chromium](https://img.shields.io/badge/ungoogle_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Meh|UnGoogle Chromium is Google Chromium, sans dependency on Google web services, retains the default Chromium experience as closely as possible and features tweaks to enhance privacy, control, and transparency|
+|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|Meh|Meh|Meh|Good|It's have the best default security, great for non tech-savvy user|
 |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh||
-|[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh||
-|[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Meh|Bad||
+|[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome|
 
 > 📢 **Honorable Mention**:
 >
 > |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 > |-|-|-|-|-|-|
 > |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh||
+> |[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh|It's come default with the Windows 10 installation so you don't need to install Chrome, that all|
 
 ## Productivity
 ### Text editor
