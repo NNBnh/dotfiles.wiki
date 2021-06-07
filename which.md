@@ -98,7 +98,7 @@ The lists have been sorted by most recommended to the least.
 |[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|Awesome WM without widgets|
 |[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://en.wikipedia.org/wiki/Init)|Openbox but a bit more advance|
 |[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [`GUI`](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|User friendly, it's window decoration isn't as good as other|
-|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic list|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile DWM yourself to config which it's suck more|
+|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic list|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile DWM yourself to config which it's suck more, just use Awesome WM which it's *secretly* a fork of DWM|
 
 ### Font
 |Name|Aesthetic|Ligatures|Description|
@@ -110,23 +110,25 @@ The lists have been sorted by most recommended to the least.
 ### Color scheme
 > *Paid color schemes are not included.*
 
-|Name|Color|Description|
+|Name|Temperature|Description|
 |-|-|-|
-|[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Warm|The Base16 Default Schemes made by [Chris Kempson](https://github.com/chriskempson), a surprisingly good color scheme, a perfect blend between Gruvbox (harmony) and Srcery (pop)|
+|[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Both|The Base16 Default Schemes made by [Chris Kempson](https://github.com/chriskempson) (the author that previously made [Tomorrow color scheme](https://github.com/chriskempson/tomorrow-theme)), a surprisingly good color scheme, a perfect blend between Gruvbox (harmony) and Srcery (pop)|
+|[![Material](https://img.shields.io/badge/material%20-%2389DDFF.svg?style=for-the-badge&logo=visual-studio-code&logoColor=333333)](https://material-theme.site)|Both|It was created using [Material Design](https://design.google), it's look very marketable|
+|[![One](https://img.shields.io/badge/one%20-%2361AFF0.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://github.com/atom/atom/tree/master/packages/one-dark-syntax)|Cool|Originally came from [Atom](https://atom.io), the color vibrant like neon lights, in contrast the light variant look like clay >:(|
 |[![Nord](https://img.shields.io/badge/nord%20-%235E81AC.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://www.nordtheme.com)|Cool|Made by [Arctic Ice Studio](https://github.com/arcticicestudio): "An arctic, north-bluish color palette. Created for the clean and uncluttered design pattern to achieve a optimal focus and readability for code syntax highlighting and UI components."|
-|[![Gruvbox](https://img.shields.io/badge/gruvbox%20-%23FE8019.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://github.com/morhetz/gruvbox)|Warm|Made by [Pavel Pertsev](https://github.com/morhetz): "Designed as a bright theme with pastel 'retro groove' colors and light/dark mode switching in the way of solarized. The main focus when developing Gruvbox is to keep colors easily distinguishable, contrast enough and still pleasant for the eyes."|
-|[![Srcery](https://img.shields.io/badge/srcery%20-%2398BC37.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://srcery-colors.github.io)|Warm|Made by the [Srcery team](https://github.com/srcery-colors), a good alternative to Gruvbox, with colors that pop out and more vibrant than Gruvbox|
-|[![Dracula](https://img.shields.io/badge/dracula%20-%23BD93f9.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://draculatheme.com)|Cool|Made by [Zeno Rocha](https://zenorocha.com), it's a purple-ly color scheme that look nice and *sweet*, the story behind this color scheme is also very interesting|
-|[![Monokai](https://img.shields.io/badge/monokai%20-%23F92672.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://monokai.pro)|Warm|Made by [Monokai](https://monokai.nl), Monokai (not pro) is my first color scheme that i use, the background color is not dark enough, and the color scheme isn't fit well with the terminal|
+|[![Gruvbox](https://img.shields.io/badge/gruvbox%20-%23FE8019.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://github.com/morhetz/gruvbox)|Warm|Made by [Pavel Pertsev](https://github.com/morhetz): "Designed as a bright theme with pastel 'retro groove' colors and light/dark mode switching in the way of solarized. The main focus when developing Gruvbox is to keep colors easily distinguishable, contrast enough and still pleasant for the eyes."|
+|[![Srcery](https://img.shields.io/badge/srcery%20-%2398BC37.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://srcery-colors.github.io)|Warm|Made by the [Srcery team](https://github.com/srcery-colors), a good alternative to Gruvbox, with colors that pop out and more vibrant than Gruvbox|
+|[![Dracula](https://img.shields.io/badge/dracula%20-%23BD93f9.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://draculatheme.com)|Cool|Made by [Zeno Rocha](https://zenorocha.com), it's a purple-ly color scheme that look nice and *sweet*, the story behind this color scheme is also very interesting|
 |[![Solarized](https://img.shields.io/badge/solarized%20-%23528DA2.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://ethanschoonover.com/solarized)|Cool|Made by [Ethan Schoonover](https://ethanschoonover.com), he designed this colorscheme with both precise CIELAB lightness relationships and a refined set of hues based on fixed color wheel relationships. It has been tested extensively in real world use on color calibrated displays and in a variety of lighting conditions... and it available/pre-installed everywhere. But i never find it nice|
+|[![Monokai](https://img.shields.io/badge/monokai%20-%23F92672.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://monokai.pro)|Warm|Made by [Monokai](https://monokai.nl), Monokai (not pro) is my first color scheme that i use, the background color is not dark enough, and the color scheme isn't fit well with the terminal|
 
 ## Applications
 ### Terminal emulator
 |Name|Support fonts ligatures|Weight|Customizable|Description|
 |-|-|-|-|-|
-|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty) 1|Yes|Semi bloat|Easy|It has everything i need but also has a lot of features that conflict with my [terminal multiplexer](#terminal-multiplexer) (which can be easily disabled). Kitty is easy to configure, strip down to make it run faster, even faster than Alacritty in some cases|
-|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence", that all|
-|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. Looking forward to [InstantOS ST](https://github.com/instantOS/st-instantos)|
+|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures) 1|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. |
+|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Yes|Semi bloat|Easy|It has everything i need but also has a lot of features that conflict|
+|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence"|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Light|Meh|Meh, i might prefer ST over URXVT|
 
 ### Files manager
@@ -134,14 +136,20 @@ The lists have been sorted by most recommended to the least.
 |-|-|-|-|
 |[![CLI](https://img.shields.io/badge/cli%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_common_commands.html) 1|`CLI`|Minimalism|Just using the `CLI` (command-line interfaces), `cd`/`ls` around might be clumsy at first but if you can get over it, `CLI` is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times|
 |[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|`TUI`|Light|Very customizable and follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
+|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|`GUI` (Cinnamon)|Less meh|It has everything a backup files manager should have|
 |[![XPLR](https://img.shields.io/badge/xplr%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/sayanarijit/xplr)|`TUI`|Light|Although it's UI kind of overwhelming, it's extremely hackable and integrate well with other `cli` tools|
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/jarun/nnn)|`TUI`|Bloat|Way faster and more customizble than Ranger with [too many features](https://github.com/jarun/nnn#features)|
 |[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|`TUI`|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
 |[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|`TUI`|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
 |[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/ranger/ranger)|`TUI`|Bloat|Takes a lot of time to config and still dissatisfied|
 |[![VIFM](https://img.shields.io/badge/vifm%20-%2300677A.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://vifm.info/)|`TUI`|Bloat|Faster than Ranger but have an outdated design and again: takes a lot of time to config and still dissatisfied|
-|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|`GUI` (Cinnamon)|Less meh|It has everything a backup files manager should have|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|`GUI` (XFCE)|Meh|Not as clean and functional as Nemo, dosen't even have undo|
+
+> 📢 **Honorable Mention**:
+>
+> |Name|UI|Weight|Description|
+> |-|-|-|-|
+> |[![Files](https://img.shields.io/badge/files%20-%23FFFFFF.svg?style=for-the-badge&logo=windows&logoColor=333333)](https://github.com/files-community/Files)|`GUI`|Meh|"An enthusiast take on what a modern file explorer should be", it's only run on Windows but it's a good alternative to *file explorer*|
 
 ### Image viewer
 |Name|Weight|Customizable|Description|
