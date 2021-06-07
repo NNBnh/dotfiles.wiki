@@ -105,7 +105,7 @@ The lists have been sorted by most recommended to the least.
 |-|-|-|-|
 |[![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka) 1|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono)|
 |[![JetBrains](https://img.shields.io/badge/jetBrains%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), a perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
-|[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|Made by [Mozilla](https://www.mozilla.org), highly recommended if you are a coder and you only care about ligatures|
+|[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|The base font ([Fira mono](https://mozilla.github.io/Fira)) is made by [Mozilla](https://www.mozilla.org), the ligatures variant (Fira code) is made by [Nikita Prokopov](https://github.com/tonsky), highly recommended if you are a coder and you only care about ligatures|
 
 ### Color scheme
 > *Paid color schemes are not included.*
@@ -113,7 +113,7 @@ The lists have been sorted by most recommended to the least.
 |Name|Temperature|Description|
 |-|-|-|
 |[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Both|The Base16 Default Schemes made by [Chris Kempson](https://github.com/chriskempson) (the author that previously made [Tomorrow color scheme](https://github.com/chriskempson/tomorrow-theme)), a surprisingly good color scheme, a perfect blend between Gruvbox (harmony) and Srcery (pop)|
-|[![Material](https://img.shields.io/badge/material%20-%2389DDFF.svg?style=for-the-badge&logo=visual-studio-code&logoColor=333333)](https://material-theme.site)|Both|It was created using [Material Design](https://design.google), it's look very marketable|
+|[![Material](https://img.shields.io/badge/material%20-%2389DDFF.svg?style=for-the-badge&logo=visual-studio-code&logoColor=333333)](https://material-theme.site)|Both|made by [Mattia Astorino](https://github.com/equinusocio), it was created using [Material Design](https://design.google), it's look very marketable|
 |[![One](https://img.shields.io/badge/one%20-%2361AFF0.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://github.com/atom/atom/tree/master/packages/one-dark-syntax)|Cool|Originally came from [Atom](https://atom.io), the color vibrant like neon lights, in contrast the light variant look like clay >:(|
 |[![Nord](https://img.shields.io/badge/nord%20-%235E81AC.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://www.nordtheme.com)|Cool|Made by [Arctic Ice Studio](https://github.com/arcticicestudio): "An arctic, north-bluish color palette. Created for the clean and uncluttered design pattern to achieve a optimal focus and readability for code syntax highlighting and UI components."|
 |[![Gruvbox](https://img.shields.io/badge/gruvbox%20-%23FE8019.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://github.com/morhetz/gruvbox)|Warm|Made by [Pavel Pertsev](https://github.com/morhetz): "Designed as a bright theme with pastel 'retro groove' colors and light/dark mode switching in the way of solarized. The main focus when developing Gruvbox is to keep colors easily distinguishable, contrast enough and still pleasant for the eyes."|
@@ -126,7 +126,7 @@ The lists have been sorted by most recommended to the least.
 ### Terminal emulator
 |Name|Support fonts ligatures|Weight|Customizable|Description|
 |-|-|-|-|-|
-|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures) 1|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. |
+|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org) 1|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. |
 |[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Yes|Semi bloat|Easy|It has everything i need but also has a lot of features that conflict|
 |[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence"|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Light|Meh|Meh, i might prefer ST over URXVT|
@@ -175,18 +175,20 @@ The lists have been sorted by most recommended to the least.
 ### Web browser
 ***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com))
 
-|Name|Conscience|Customizable|Privacy|Privacy by default|Web dev tools|Description|
-|-|-|-|-|-|-|-|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [Flexible](https://www.reddit.com/r/FirefoxCSS)|[Good](https://www.privacytools.io/browsers)|Meh|[Good](https://developer.mozilla.org/en-US/docs/Tools)|It took a bit to configure, after that Firefox become perfection|
-|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|Meh (tamed evil)|Meh|Meh|Good|[Meh](https://developers.google.com/web/tools/chrome-devtools)|It's a chromium based browser. Good: almost everyone uses chromium based browser. Bad: Google try to manipulate the internet industry with it proprietary technology, bad! very bad!. More info [here](https://www.maketecheasier.com/why-so-many-chromium-based-browsers)|
+|Name|Conscience|Customizable|Privacy|Privacy by default|Description|
+|-|-|-|-|-|-|
+|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [Flexible](https://www.reddit.com/r/firefox/wiki/userchrome)|[Good](https://www.privacytools.io/browsers)|Meh|It's the only not chromium based browser on this list, took a bit to configure, after that Firefox become perfection|
+|[![UnGoogle Chromium](https://img.shields.io/badge/ungoogle_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|Good|Good||
+|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|Meh|Meh|Meh|Good||
+|[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh||
+|[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh||
+|[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Meh|Bad||
 
-[//]: # "#TODO
-UnGoogle Chromium
-Coc Coc
-Vivaldi
-Edge
-Chrome
-"
+> 📢 **Honorable Mention**:
+>
+> |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
+> |-|-|-|-|-|-|
+> |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh||
 
 ## Productivity
 ### Text editor
