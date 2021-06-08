@@ -124,12 +124,12 @@ The lists have been sorted by most recommended to the least.
 
 ## Applications
 ### Terminal emulator
-|Name|Support fonts ligatures|Weight|Customizable|Description|
-|-|-|-|-|-|
-|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org) 1|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. |
-|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|Yes|Semi bloat|Easy|It has everything i need but also has a lot of features that conflict|
-|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence"|
-|[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Light|Meh|Meh, i might prefer ST over URXVT|
+|Name|Ligatures|XIM support|Graphics rendering|Weight|Customizable|Description|
+|-|-|-|-|-|-|-|
+|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org) 1|[With patch](https://st.suckless.org/patches/ligatures)|Very light|Yes|[With patch](https://st.suckless.org/patches/w3m)|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more. |
+|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|[Meh](https://github.com/kovidgoyal/kitty/issues/297)|[No](https://github.com/kovidgoyal/kitty/issues/459#issuecomment-381344194)|[Yes](https://sw.kovidgoyal.net/kitty/graphics-protocol.html)|Bloat|Easy|It has everything i need but also has a lot of features that conflict|
+|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|No|Yes|No|Meh|Easy|"Alacritty is the fastest terminal emulator in existence"|
+|[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Yes|Yes|Light|Meh|Meh, i prefer ST over URXVT|
 
 ### Files manager
 |Name|UI|Weight|Description|
@@ -175,7 +175,7 @@ The lists have been sorted by most recommended to the least.
 ### Web browser
 ***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com))
 
-> *Remember to install [recommended privacy/security add-ons from Privacytools.io](https://www.privacytools.io/browsers/#addons)*
+> *Remember to install [recommended privacy/security add-ons by Privacytools.io](https://www.privacytools.io/browsers/#addons)*
 >
 > *Also take a look at* [`/wg/ - /stpg/`](https://stpg.tk) *to create your own startpages*
 
