@@ -128,7 +128,7 @@ The lists have been sorted by most recommended to the least.
 |-|-|-|-|-|-|-|
 |[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org) 1|[With patch](https://st.suckless.org/patches/ligatures)|Yes|[With patch](https://st.suckless.org/patches/w3m)|Very light|~~Hard~~ [Easy](https://github.com/NNBnh/superb-st#%EF%B8%8F-configuration)|It's follow [Suckless philosophy](https://suckless.org/philosophy), ~~you have to compile and add a bunch of patches to ST yourself to config which it's suck more~~, but with [ST-flexipatch](https://github.com/bakkeby/st-flexipatch) we are able to transform ST into a perfect terminal: [SuperB ST](https://github.com/NNBnh/superb-st)|
 |[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|[No](https://github.com/alacritty/alacritty/issues/50)|Yes|Yes|Semi light|Easy|"Alacritty is the fastest terminal emulator in existence", except some [bloated features](https://github.com/alacritty/alacritty/blob/master/docs/features.md) it's very minimalistic|
-|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|[Meh](https://github.com/kovidgoyal/kitty/issues/297)|[No](https://github.com/kovidgoyal/kitty/issues/459#issuecomment-381344194)|[Yes](https://sw.kovidgoyal.net/kitty/graphics-protocol.html)|Bloat|Easy|It has everything i need but also has a lot of bloated features that conflict with a terminal multiplexers or other tool|
+|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|[Meh](https://github.com/kovidgoyal/kitty/issues/297)|[No](https://github.com/kovidgoyal/kitty/issues/459#issuecomment-381344194)|[Yes](https://sw.kovidgoyal.net/kitty/graphics-protocol.html)|Bloat|Easy|It has everything i need but also has a lot of bloated features that conflict with a terminal multiplexer or other tool|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Yes|Yes|Light|Meh|ST beat URXVT in almost every category|
 
 ### Files manager
@@ -245,6 +245,7 @@ The lists have been sorted by most recommended to the least.
 |Name|Description|
 |-|-|
 |[![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|[Python](https://www.python.org)|
+|[![Powershell](https://img.shields.io/badge/powershell%20-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=FFFFFF)](https://github.com/powershell/powershell)||
 |[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)||
 |[![Elvish](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)||
 |[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)||
@@ -273,7 +274,7 @@ The lists have been sorted by most recommended to the least.
 |Name|Description|
 |-|-|
 |[![Svelte](https://img.shields.io/badge/svelte%20-%23FF3E00.svg?style=for-the-badge&logo=svelte&logoColor=FFFFFF)](https://svelte.dev)||
-|[![Vue](https://img.shields.io/badge/vue%20-%234FC08D.svg?style=for-the-badge&logo=vue.js&logoColor=FFFFFF)](https://vuejs.org)||
+|[![Vue](https://img.shields.io/badge/vue%20-%234FC08D.svg?style=for-the-badge&logo=vue-dot-js&logoColor=FFFFFF)](https://vuejs.org)||
 |[![React](https://img.shields.io/badge/react%20-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=000000)](https://reactjs.org)||
 |[![Angular](https://img.shields.io/badge/angular%20-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=FFFFFF)](https://angular.io)||
 |[![HTML](https://img.shields.io/badge/html%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=FFFFFF)](https://html.spec.whatwg.org)||
