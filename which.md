@@ -191,7 +191,7 @@ The lists have been sorted by most recommended to the least.
 >
 > |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 > |-|-|-|-|-|-|
-> |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh|It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time can even out-shine [`youtube-dl`](https://youtube-dl.org/) because it can't process every website but Cốc Cốc dose|
+> |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh|It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does|
 > |[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh|It's come default with the Windows 10 installation so you don't need to install Chrome, that all|
 
 ## Productivity
@@ -236,21 +236,24 @@ The lists have been sorted by most recommended to the least.
 
 ## Programing
 ### Interactive shell
-> *I rank these shells by only it's interactive usage and some light function writing.*
+> *I rank these shells only by it's interactive usage and some light function writing.*
 >
 > *This list dosen't include specs comparison. For that, take a look at [Comparison of command shells](https://en.wikipedia.org/wiki/Comparison_of_command_shells)*
-
-`#TODO`
 
 |Name|Description|
 |-|-|
 |[![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|[Python](https://www.python.org)|
+|[![Elvish](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|This shell is like if Powershell's modern language features are combined with FISH's interactive features, it's built-in menu system is extremely powerful, it can become a tab completion selector, command/directory history searcher and even a files manager|
+|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)|It's the most popular non-`POSIX` shell, it's lived up to its name as a "friendly interactive shell" because it have many interactive features without requiring extensive configuration|
 |[![Powershell](https://img.shields.io/badge/powershell%20-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=FFFFFF)](https://github.com/powershell/powershell)||
-|[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)||
-|[![Elvish](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)||
-|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)||
-|[![ZSH](https://img.shields.io/badge/zsh%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://wiki.archlinux.org/index.php/Zsh)||
-|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)||
+|[![ZSH](https://img.shields.io/badge/zsh%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://wiki.archlinux.org/index.php/Zsh)|Because it's (mostly) compatible with BASH, it's the most popular shell out there, it isn't offer many interactive features and most must be installed through plugins and took a lot of time to config and even then you will still feel unsatisfied|
+|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|It's too old and barebone in term of interactive features, use anything else but it|
+
+> 📢 **Honorable Mention**:
+>
+> |Name|Description|
+> |-|-|
+> |[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)|It's an alternative to Powershell, still a `WIP`|
 
 > *For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells).*
 
