@@ -12,7 +12,7 @@
 - [Spring cleaning your `$HOME`](spring-cleaning)
 - [Build your own font](font)
 - [Become a Hackerman](hackerman)
-- [Readme with me](readme)
+- [README with Me](readme)
 
 ## 📐 Design principles
 - [Windows manager's jobs](wm)
