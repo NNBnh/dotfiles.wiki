@@ -1,5 +1,6 @@
 <h1 align="center">README with Me</h1>
 <p align="center">My personal list of Markup stuff</p>
+<p align="center"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/282/page-with-curl_1f4c3.png"></p>
 
 ## 💡 About
 **README with Me** is my personal list of tools, services and other resources about Markup languages.
