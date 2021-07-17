@@ -54,7 +54,7 @@ The lists have been sorted by most recommended to the least.
 >
 > |Packages and software|Description                                                                                                                                    |
 > |---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-> |`*NIX`               |`CLI` and `TUI` tools for Coder and *hackerman*                                                                                                |
+> |`*NIX`               |`CLI` and `TUI` tools for programer and *hackerman*                                                                                            |
 > |Advance              |Extremely large amount of packager                                                                                                             |
 > |Stable               |Self explain                                                                                                                                   |
 > |Addition             |Package manager with some packages pre-added to the repository                                                                                 |
@@ -64,14 +64,14 @@ The lists have been sorted by most recommended to the least.
 
 |Name|Conscience|Weight|Packages and software|Customizable|Description|
 |-|-|-|-|-|-|
-|[![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Minimalism|`*NIX`, advance, stable|Flexible|`#TODO`|
+|[![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Minimalism|`*NIX`, advance|Flexible|It has the 2nd largest package library (just behind Arch), it's like [Gentoo](https://www.gentoo.org) (meaning you have to wait for it to build everything) but after that, you will have a nice, clean system. Every time you rebuild the OS it will save a generation so if your system some how break you can alway roll back|
 |[![Void Linux](https://img.shields.io/badge/void_linux%20-%23478061.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://voidlinux.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Minimalism|`*NIX`, advance, stable|Flexible|Enter the void and get the best of everything, the package list is rich! It's may not as rich as Arch but it's easier to install (no more tinkering with AUR and break the whole system) and a bit more stable. The installation is hardcore but way easier than Arch and the system files manager is more organized similar to BSD|
 |[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Light|`*NIX`, advance|Flexible|I used to play with Arch BTW. An advanced distribution for an OS ricer. It has the largest number of packages due to [AUR](https://aur.archlinux.org), you don't have to install many packages manually but at the cost of breaking your system at any point|
 |[![Debian](https://img.shields.io/badge/debian%20-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=FFFFFF)](https://www.debian.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Light|`*NIX`, most stable|Flexible|Very very stable but a bit lacking in software compared to Arch and Void. It's not that bad, you'll still find most of the stuff you want but it lacks a lot of cool packages for an OS ricer (you can still install it manually)|
 |[![Manjaro](https://img.shields.io/badge/manjaro%20-%2335BF5C.svg?style=for-the-badge&logo=manjaro&logoColor=FFFFFF)](https://manjaro.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Bloat|`*NIX`, advance, addition|Flexible|Arch based distro a.k.a Arch for n00b, recommend over Debian (and Debian based distro) if you are a thinker|
 |[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com) [![Pop!_OS](https://img.shields.io/badge/pop!__os%20-%23FAA41A.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](https://pop.system76.com) [![Elementary OS](https://img.shields.io/badge/elementary_os%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io) [![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org)|Meh|Bloat|`*NIX`, most stable, addition|Flexible|Debian based distro a.k.a Debian for n00b, recommend if you are not a thinker|
 |[![Windows](https://img.shields.io/badge/windows_9%20-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://www.microsoft.com/en-gb/software-download/windows10) 2|Evil|Very bloat|Legacy, games|Limit|Windows 10 with [windows 10 Debloater](https://github.com/sycnex/windows10debloater). As an OS ricer and a dev, Windows has a lot of limitations, hard to customize, most `CLI` tool isn't as good and easy to use as it is with `*NIX` even with [`wsl`](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux). Still handy to have in some cases|
-|[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|`*NIX`, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker and an Apple fanboy/fangirl|
+|[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|`*NIX`, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker or you are an Apple fan|
 
 ### Desktop environment
 |Name|Weight|Customizable|Description|
@@ -84,13 +84,14 @@ The lists have been sorted by most recommended to the least.
 |[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org) 2|Light|Advance|XFCE embodies the traditional [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability, it is actually slower than KDE so it's not recommend to use it over KDE but to use as a backup desktop environment along side your window manager|
 
 ### Windows manager
-> *The less addition the windows manager have, the lighter and better it is*
+> *The less addition (bar, menu, window decoration) the windows manager have, the lighter and better it is*
 >
 > *(this has been explained in [Windows manager's jobs](https://github.com/NNBnh/dots/wiki/wm)).*
 
 |Name|[Structure](https://github.com/NNBnh/dots/wiki/structure)|[Bar](https://en.wikipedia.org/wiki/Taskbar)|[Menu](https://en.wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
-|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3) 1|Tree|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is the best windows manager because it's using tree-base tiling system, this allows for more flexible layouts than the column-based approach used by other windows manager|
+|[![Qtile](https://img.shields.io/badge/qtile%20-%233776AB.svg?style=for-the-badge&logo=quicktime&logoColor=FFFFFF)](http://www.qtile.org) 1|Tree|Yes|No|Border|Easy|[Python](https://www.python.org)|With [Plasma](https://github.com/numirias/qtile-plasma) it can be use tree-base tiling system like I3 and Sway but because Qtile is [Python-base](https://www.python.org), it's way more hackable|
+|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3)|Tree|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is two of the best windows manager because it's using tree-base tiling system, this allows for more flexible layouts than the list-based approach used by other windows manager|
 |[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge&logo=analogue&logoColor=FFFFFF)](https://herbstluftwm.org)|Tree|No|No|Border|Normal|Script|A blend between I3 (Tree tiling structure) and Xmonad (dynamic)|
 |[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge&logo=tiktok&logoColor=FFFFFF)](https://github.com/baskerville/bspwm)|Binary tree|No|No|Border|Normal|Script|My first windows manager, very minimalistic but it's using **binary** tree tiling system which is confusing|
 |[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge&logo=the-spriters-resource&logoColor=FFFFFF)](https://github.com/conformal/spectrwm)|Dynamic list|Yes|Yes|Border|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|Xmonad but better|
@@ -265,10 +266,10 @@ The lists have been sorted by most recommended to the least.
 
 |Name|Purposes|Description|
 |-|-|-|
+|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 1|Utilities, small scripts, web dev, prototype|Popular, easy and fun to write but a bit slow. Although it isn't as portable as shell script, it's still pre install on many big OS or come with many popular software. It's a great alternative to shell script|
 |[![Rust](https://img.shields.io/badge/rust%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://www.rust-lang.org) 1|Software|"A language empowering everyone to build reliable and efficient software", it's might be difficult to learn but the products it make is blazingly fast, guarantee memory/thread-safety...|
-|[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh) 1|Portable utilities, small scripts|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small `CLI` utilities but if the product has more than 100 lines of code it will be really frustrating to maintain.|
-|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 1|Small scripts, web dev|Popular, easy and fun to write but a bit slow|
 |[![TypeScript](https://img.shields.io/badge/typescript%20-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=FFFFFF)](https://www.typescriptlang.org) 1|Web dev|"It is a strict syntactical superset of JavaScript and adds optional static typing to the language. TypeScript is designed for the development of large applications and transcompiles to JavaScript."|
+|[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|Utilities, small scripts|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small `CLI` utilities but if the product has more than 80 lines of code it will be really frustrating to maintain, for that reason i now switch to Python (but but if you still want to write shell script i highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck))|
 |[![Go](https://img.shields.io/badge/go%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://golang.org)|Software|For me, [*Rust > Go*](https://www.youtube.com/watch?v=ZJ6dVVobjaI)|
 |[![JavaScript](https://img.shields.io/badge/javascript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=333333)](https://www.javascript.com)|Web dev|[*TypeScript > JavaScript*](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)|
 |[![Nim](https://img.shields.io/badge/nim%20-%23FFE953.svg?style=for-the-badge&logo=nim&logoColor=333333)](https://nim-lang.org)|Software|Nim is easy/fun, fast and neat (Top 1 in [The best (productivity-enhancing, well-designed, and concise, rather than just popular or time-tested) programming languages](https://www.slant.co/topics/5984/~productivity-enhancing-well-designed-and-concise-rather-than-just-popular-or-time-tested-programming-lang)) But i already have Python as a easy/fun language, and for making big software i just use Rust|
@@ -309,6 +310,8 @@ The lists have been sorted by most recommended to the least.
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For n00b|
 
 ### Download tool
+Because now i move from writing shell script to [Python](https://www.python.org), i use [requests](https://pypi.org/project/requests) and don't often need a download tool. But when i do, i would use:
+
 [![CURL](https://img.shields.io/badge/curl%20-%23073551.svg?style=for-the-badge&logo=curl&logoColor=FFFFFF)](https://curl.haxx.se)
 
 > Q: Why not use [Wget2](https://www.gnu.org/software/wget) or [Aria2](https://aria2.github.io)?
@@ -316,9 +319,11 @@ The lists have been sorted by most recommended to the least.
 > A: Just look at this [Download tool's comparison table](https://curl.se/docs/comparison-table.html).
 
 ### Selector
+I no longer found a selector useful so i don't use any, but here is my ranking anyway:
+
 |Name|Description|
 |-|-|
-|[![FZF](https://img.shields.io/badge/fzf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/junegunn/fzf) 1|Extremely customizable|
+|[![FZF](https://img.shields.io/badge/fzf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/junegunn/fzf)|Extremely customizable|
 |[![Skim](https://img.shields.io/badge/skim%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/lotabout/skim)|Not as customizable as FZF, [it's exclusive feature](https://github.com/lotabout/skim#differences-to-fzf) isn't useful enough to use it over FZF|
 |[![FZY](https://img.shields.io/badge/fzy%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/jhawthorn/fzy)|Super fast and minimalistic, other than that it have nothing|
 
@@ -337,8 +342,9 @@ The lists have been sorted by most recommended to the least.
 ### Text banner generator
 |Name|Description|
 |-|-|
-|[![FIGiglet](https://img.shields.io/badge/figlet%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://www.figlet.org) 1|Minimalistic and available everywhere|
-|[![TOilet](https://img.shields.io/badge/toilet%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/cacalabs/toilet)|Have a lot of bloat features, like color filter that can easily be replaced with [Lolcat](https://github.com/busyloop/lolcat) follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)|
+|[![PyFIGlet](https://img.shields.io/badge/pyfiglet%20-%233776AB.svg?style=for-the-badge&python&logoColor=FFFFFF)](http://www.figlet.org)|Like FIGlet but integrate well with [Python](https://www.python.org)|
+|[![FIGlet](https://img.shields.io/badge/figlet%20-%23A8B9CC.svg?style=for-the-badge&c&logoColor=FFFFFF)](http://www.figlet.org)|Minimalistic and available everywhere|
+|[![TOilet](https://img.shields.io/badge/toilet%20-%23A8B9CC.svg?style=for-the-badge&c&logoColor=FFFFFF)](https://github.com/cacalabs/toilet)|Have a lot of bloat features, like color filter that can easily be replaced with [Lolcat](https://github.com/busyloop/lolcat) to follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)|
 
 ### Matrix
 |Name|Description|
