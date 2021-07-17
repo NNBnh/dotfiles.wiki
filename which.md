@@ -342,9 +342,9 @@ I no longer found a selector useful so i don't use any, but here is my ranking a
 ### Text banner generator
 |Name|Description|
 |-|-|
-|[![PyFIGlet](https://img.shields.io/badge/pyfiglet%20-%233776AB.svg?style=for-the-badge&python&logoColor=FFFFFF)](http://www.figlet.org)|Like FIGlet but integrate well with [Python](https://www.python.org)|
-|[![FIGlet](https://img.shields.io/badge/figlet%20-%23A8B9CC.svg?style=for-the-badge&c&logoColor=FFFFFF)](http://www.figlet.org)|Minimalistic and available everywhere|
-|[![TOilet](https://img.shields.io/badge/toilet%20-%23A8B9CC.svg?style=for-the-badge&c&logoColor=FFFFFF)](https://github.com/cacalabs/toilet)|Have a lot of bloat features, like color filter that can easily be replaced with [Lolcat](https://github.com/busyloop/lolcat) to follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)|
+|[![PyFIGlet](https://img.shields.io/badge/pyfiglet%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](http://www.figlet.org)|Like FIGlet but integrate well with [Python](https://www.python.org)|
+|[![FIGlet](https://img.shields.io/badge/figlet%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](http://www.figlet.org)|Minimalistic and available everywhere|
+|[![TOilet](https://img.shields.io/badge/toilet%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/cacalabs/toilet)|Have a lot of bloat features, like color filter that can easily be replaced with [Lolcat](https://github.com/busyloop/lolcat) to follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)|
 
 ### Matrix
 |Name|Description|
