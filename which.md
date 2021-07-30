@@ -264,16 +264,27 @@ The lists have been sorted by most recommended to the least.
 ### Programing language
 > *This list dosen't include specs comparison. For that, take a look at [Comparison of programming languages](https://en.wikipedia.org/wiki/Comparison_of_programming_languages).*
 
-|Name|Purposes|Description|
-|-|-|-|
-|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 1|Utilities, small scripts, web dev, prototype|Popular, easy and fun to write but a bit slow. Although it isn't as portable as shell script, it's still pre install on many big OS or come with many popular software. It's a great alternative to shell script|
-|[![Rust](https://img.shields.io/badge/rust%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://www.rust-lang.org) 1|Software|"A language empowering everyone to build reliable and efficient software", it's might be difficult to learn but the products it make is blazingly fast, guarantee memory/thread-safety...|
-|[![TypeScript](https://img.shields.io/badge/typescript%20-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=FFFFFF)](https://www.typescriptlang.org) 1|Web dev|"It is a strict syntactical superset of JavaScript and adds optional static typing to the language. TypeScript is designed for the development of large applications and transcompiles to JavaScript."|
-|[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|Utilities, small scripts|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small `CLI` utilities but if the product has more than 80 lines of code it will be really frustrating to maintain, for that reason i now switch to Python (but but if you still want to write shell script i highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck))|
-|[![Go](https://img.shields.io/badge/go%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://golang.org)|Software|For me, [*Rust > Go*](https://www.youtube.com/watch?v=ZJ6dVVobjaI)|
-|[![JavaScript](https://img.shields.io/badge/javascript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=333333)](https://www.javascript.com)|Web dev|[*TypeScript > JavaScript*](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)|
-|[![Nim](https://img.shields.io/badge/nim%20-%23FFE953.svg?style=for-the-badge&logo=nim&logoColor=333333)](https://nim-lang.org)|Software|Nim is easy/fun, fast and neat (Top 1 in [The best (productivity-enhancing, well-designed, and concise, rather than just popular or time-tested) programming languages](https://www.slant.co/topics/5984/~productivity-enhancing-well-designed-and-concise-rather-than-just-popular-or-time-tested-programming-lang)) But i already have Python as a easy/fun language, and for making big software i just use Rust|
-|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Small scripts|Doesn't better much than DASH/MKSH and doesn't even that portable|
+|Name|Description|
+|-|-|
+|[![Rust](https://img.shields.io/badge/rust%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://www.rust-lang.org) 1|"A language empowering everyone to build reliable and efficient software", it's might be difficult to learn but the products it make is blazingly fast, guarantee memory/thread-safety...|
+|[![Go](https://img.shields.io/badge/go%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://golang.org)|For me, [*Rust > Go*](https://www.youtube.com/watch?v=ZJ6dVVobjaI)|
+|[![Nim](https://img.shields.io/badge/nim%20-%23FFE953.svg?style=for-the-badge&logo=nim&logoColor=333333)](https://nim-lang.org)|Nim is easy/fun, fast and neat (Top 1 in [The best (productivity-enhancing, well-designed, and concise, rather than just popular or time-tested) programming languages](https://www.slant.co/topics/5984/~productivity-enhancing-well-designed-and-concise-rather-than-just-popular-or-time-tested-programming-lang)) But i already have Python as a easy/fun language, and for making big software i just use Rust|
+
+### Scripting language
+
+|Name|Description|
+|-|-|
+|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 1|Popular, easy and fun to write but a bit slow. Although it isn't as portable as shell script, it's still pre install on many big OS or come with many popular software. It's a great alternative to shell script|
+|[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small `CLI` utilities but if the product has more than 80 lines of code it will be really frustrating to maintain, for that reason i now switch to Python (but but if you still want to write shell script i highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck))|
+|[![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)|Although it's better than BASH, Perl is less portable than BASH and have many [Criticism](https://en.wikipedia.org/wiki/Perl#Criticism)|
+|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Doesn't better much than DASH/MKSH and doesn't even that portable|
+
+### Web development language
+
+|Name|Description|
+|-|-|
+|[![TypeScript](https://img.shields.io/badge/typescript%20-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=FFFFFF)](https://www.typescriptlang.org) 1|"It is a strict syntactical superset of JavaScript and adds optional static typing to the language. TypeScript is designed for the development of large applications and transcompiles to JavaScript."|
+|[![JavaScript](https://img.shields.io/badge/javascript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=333333)](https://www.javascript.com)|[*TypeScript > JavaScript*](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)|
 
 ### Web framework
 `#TODO`
