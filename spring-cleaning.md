@@ -21,25 +21,26 @@ This is the file structure that we desire:
 │  └─ bin/       # $PATH
 │
 ├─ c/            # Dotfiles ("c" stand for "config")
-├─ t/            # This is where i clone git repo, download files and other...
-├─ s/            # $BASHER_PACKAGES_PATH (shell script package development)
+├─ t/            # Test, clone git repo, download files...
 └─ d/  -> ...    # Symlink to the Data partition ("d" stand for "data")
-   ├─ doc/       # Documents and work related
-   ├─ media/     # Images and videos then categorize it by topic
-   └─ music/     # Music library
+   ├─ 1/         # Documents (mp1 !?)
+   ├─ 2/         # Images (mp2 !?)
+   ├─ 3/         # Musics (mp3)
+   └─ 4/         # Videos (mp4)
 ```
 
 ### 🏷️ Naming
 Naming common access directories shooter with no capital letter make it easier to type, you don't have to hold <kbd>Shift</kbd> at the start of press <kbd>Tab</kbd> to quickly extend it with your pinky:
 
-|        Old        |Keypress|   New   |Keypress|
-|-------------------|:------:|---------|:------:|
-|`Dotfiles`         |    9   |`c`      |    1   |
-|`Desktop`          |    8   |`t`      |    1   |
-|`Datas`            |    6   |`d`      |    1   |
-|`Documents`        |   10   |`d/doc`  |    5   |
-|`Images` + `Videos`|    7   |`d/media`|    7   |
-|`Musics`           |    7   |`d/music`|    7   |
+| Old         | Keypress | New   | Keypress |
+| ----------- | :------: | ----- | :------: |
+| `Dotfiles`  |    9     | `c`   |    1     |
+| `Desktop`   |    8     | `t`   |    1     |
+| `Datas`     |    6     | `d`   |    1     |
+| `Documents` |    10    | `d/1` |    3     |
+| `Images`    |    7     | `d/2` |    3     |
+| `Musics`    |    7     | `d/3` |    3     |
+| `Videos`    |    7     | `d/4` |    3     |
 
 > *Yes, holding <kbd>Shift</kbd>  is count as a keypress.*
 
@@ -138,7 +139,6 @@ This is what my `$HOME` directory structure look like:
 ~/ # 10 items (4 items, 3 XDG, 3 junk)
 ├─ c/
 ├─ d/
-├─ s/
 ├─ t/
 │
 ├─ .cache/
