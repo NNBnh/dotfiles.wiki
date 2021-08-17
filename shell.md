@@ -1,4 +1,6 @@
-# The job of the shell (WIP)
+# ~~The job of the shell (WIP)~~
+> Just use a proper programing language.
+
 ## General characteristics
 |`#TODO` |Feature                                                                    |
 |--------|---------------------------------------------------------------------------|
