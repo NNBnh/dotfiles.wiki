@@ -9,6 +9,7 @@
 - [**Github Flavored Markdown**](https://guides.github.com/features/mastering-markdown) [=](https://github.com "Github") The most popular simple markup language.
 - [**Asciidoctor**](https://asciidoctor.org) [=](https://github.com/asciidoctor "Asciidoctor's Github page") A fast text processor & publishing toolchain for converting AsciiDoc to HTML5, DocBook & more.
 - [**Practical Markup Language (PML)**](https://www.pml-lang.dev) [=](https://github.com/pml-lang "Christian Neumanns's Github page") PML simplifies the process of writing technical and non-technical web articles and books that look good out-of-the-box and are highly customizable.
+- [**Orange markup language (ORML)**](https://github.com/NNBnh/orml) [=](https://github.com/NNBnh "NNB's Github page") A simple and powerful markup language design to replace both Markdown and HTML5.
 
 ## 🧰 Tools & Services
 - [**Shields.io**](https://shields.io) [=](https://github.com/badges "Shields.io's Github page") A service for concise, consistent, and legible badges in SVG and raster format.
