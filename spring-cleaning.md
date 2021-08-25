@@ -14,33 +14,29 @@ This is the file structure that we desire:
 
 ```console
 ~/
-├─ .cache/       # $XDG_CACHE_HOME
-├─ .config/      # $XDG_CONFIG_HOME
+├─ .cache/    # $XDG_CACHE_HOME
+├─ .config/   # $XDG_CONFIG_HOME
 ├─ .local/
-│  ├─ share/     # $XDG_DATA_HOME
-│  └─ bin/       # $PATH
+│  ├─ share/  # $XDG_DATA_HOME
+│  └─ bin/    # $PATH
 │
-├─ c/            # Dotfiles ("c" stand for "config")
-├─ t/            # Test, clone git repo, download files...
-└─ d/  -> ...    # Symlink to the Data partition ("d" stand for "data")
-   ├─ 1/         # Documents (mp1 !?)
-   ├─ 2/         # Images (mp2 !?)
-   ├─ 3/         # Musics (mp3)
-   └─ 4/         # Videos (mp4)
+├─ c/         # Dotfiles ("c" stand for "config")
+├─ t/         # Test, clone git repo, download files...
+├─ d/         # Documents
+├─ i/         # Images (and videos)
+└─ m/         # Musics
 ```
 
 ### 🏷️ Naming
 Naming common access directories shooter with no capital letter make it easier to type, you don't have to hold <kbd>Shift</kbd> at the start of press <kbd>Tab</kbd> to quickly extend it with your pinky:
 
-| Old         | Keypress | New   | Keypress |
-| ----------- | :------: | ----- | :------: |
-| `Dotfiles`  |    9     | `c`   |    1     |
-| `Desktop`   |    8     | `t`   |    1     |
-| `Datas`     |    6     | `d`   |    1     |
-| `Documents` |    10    | `d/1` |    3     |
-| `Images`    |    7     | `d/2` |    3     |
-| `Musics`    |    7     | `d/3` |    3     |
-| `Videos`    |    7     | `d/4` |    3     |
+| Old               | Keypress | New | Keypress |
+| ----------------- | -------- | --- | -------- |
+| `Dotfiles`        | 9        | `c` | 1        |
+| `Desktop`         | 8        | `t` | 1        |
+| `Documents`       | 10       | `d` | 1        |
+| `Images`/`Videos` | 7        | `i` | 1        |
+| `Musics`          | 7        | `m` | 1        |
 
 > *Yes, holding <kbd>Shift</kbd>  is count as a keypress.*
 
@@ -102,7 +98,7 @@ This method involves around export environment variables with a separate file [`
 
 > *See my [Environment variables](https://github.com/NNBnh/dots/blob/main/home/.config/env/rc) for more information and explanations.*
 
-### Remove junks
+### 🚮 Remove junks
 Final remove those junks that got left behind:
 
 ```sh
@@ -132,13 +128,15 @@ mv --interactive $HOME/Videos    $HOME/test
 
 > *See my [Setup script](https://github.com/NNBnh/dots/blob/master/setup) for more information and explanations.*
 
-## Result
+## 🎉 Result
 This is what my `$HOME` directory structure look like:
 
 ```console
 ~/ # 10 items (4 items, 3 XDG, 3 junk)
 ├─ c/
 ├─ d/
+├─ i/
+├─ m/
 ├─ t/
 │
 ├─ .cache/
