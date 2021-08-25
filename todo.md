@@ -1,17 +1,7 @@
 <h1 align="center"><code>#TODO</code></h1>
 <p align="center">List of things that i what to make</p>
 
-## Contents
-- [Contents](#contents)
-- [Todo](#todo)
-  - [Editor](#editor)
-  - [Container](#container)
-  - [Other](#other)
-- [Abandoned](#abandoned)
-  - [Backpack](#backpack)
-
-## Todo
-### Editor
+## Editor
 - **Text field**: [XI](https://xi-editor.io) frontend
   - Have all [Kakoune](http://kakoune.org) cool feature (or be a [Kakoune](http://kakoune.org) remake)
   - Use [I-beam cursor base selection/interaction](https://vi.stackexchange.com/questions/12607/extend-visual-selection-til-the-last-character-on-the-line-excluding-the-new-li/18571#18571)
@@ -42,14 +32,14 @@
 
 > *Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions).*
 
-### Container
+## Container
 Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_the_container_layout) like [tabbed](https://tools.suckless.org/tabbed) than can be config via [CSS](https://en.wikipedia.org/wiki/CSS):
 - Container can be inside container (can emulate workspace)
 - Container can be any layout (tabbed, splith/splitv, stacking, [other layout from Awesome WM](https://awesomewm.org/doc/api/libraries/awful.layout.html), ...) via [CSS layout](https://www.w3schools.com/css/css_website_layout.asp)
 - Support for title, icon and button from script or use widget system like [EWW](https://github.com/elkowar/eww)
 - Because container config with [CSS](https://en.wikipedia.org/wiki/CSS) so it can do gaps, borders, rounded corners and maybe even blur
 
-### Other
+## Other
 - **Bsession**: session manager that is [Abduco](https://www.brain-dump.org/projects/abduco) + [Scroll](https://tools.suckless.org/scroll) + [`bui-terminal`](https://github.com/NNBnh/bui-terminal) + [`scrollback_pager`](https://sw.kovidgoyal.net/kitty/conf.html?highlight=pager#opt-kitty.scrollback_pager)
 - Easy mount disk and partitioning like on windows:
   - https://wiki.archlinux.org/index.php/List_of_applications#Mount_tools
