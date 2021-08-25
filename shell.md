@@ -1,5 +1,5 @@
 # ~~The job of the shell (WIP)~~
-> Just use a proper programing language.
+> Just use a proper programing language (e.g: [Ruby](https://www.ruby-lang.org)).
 
 ## General characteristics
 |`#TODO` |Feature                                                                    |
