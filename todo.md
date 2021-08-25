@@ -1,37 +1,6 @@
 <h1 align="center"><code>#TODO</code></h1>
 <p align="center">List of things that i what to make</p>
 
-## 📝 Editor
-- **Text field**: [XI](https://xi-editor.io) frontend
-  - Have all [Kakoune](http://kakoune.org) cool feature (or be a [Kakoune](http://kakoune.org) remake)
-  - Use [I-beam cursor base selection/interaction](https://vi.stackexchange.com/questions/12607/extend-visual-selection-til-the-last-character-on-the-line-excluding-the-new-li/18571#18571)
-- **ANSI-UI**: CLI tool that add colors to a text stream like [colout](https://nojhan.github.io/colout) or [BAT](https://github.com/sharkdp/bat) to support syntax highlighting (work like [colout](https://nojhan.github.io/colout) and can even replace [LOLcat](https://github.com/busyloop/lolcat)).
-- **Menu**: drop down menu that can use **Text field** to get text or be use inside **Text field** as a popup complete menu
-  - Have all [Fish](https://fishshell.com) and [Elvish](https://elv.sh) cool feature:
-    - Advance completion:
-      - Can get from:
-        - Via script/config or [any completion method that Kakoune's `define-command` command have](https://github.com/mawww/kakoune/blob/master/doc/pages/commands.asciidoc#declaring-new-commands)
-      - Highlight mentioned items on readline
-      - Can preview item
-      - Items can change dynamically, real-time
-      - Finder mode:
-        - Handle case (match case, smart case ...)
-        - Regex support (can turn on/off and what type of regex)
-      - Usage:
-        - Press <kbd>ESC</kbd> on readline to focus on completion, completion key-bind can execute `sh` script (for file manager feature)
-        - Press <kbd>:</kbd> or <kbd>;</kbd> (can be re-bind) on completion to focus on back to readline (keep display the file manager)
-        - Focus back to readline will auto type the selected item before cursor (can be wraped by `'` or anythings you want):
-          ```
-          ~/test $ kak 'item1' 'item2' 'item3' █
-          ```
-  - Can be use as [FZF](https://github.com/junegunn/fzf) or [Rofi](https://github.com/davatorium/rofi) altenetive (Start `yar` in finder mode) with all of those features:
-    - [FZF features](https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1#L35)
-    - [Skim feature](https://github.com/lotabout/skim#differences-to-fzf)
-    - [Rofi features](https://github.com/davatorium/rofi/tree/next/doc)
-- **LSP CLI**: [language server protocol](https://microsoft.github.io/language-server-protocol) CLI to integrate with **Text field** or other editor
-
-> *Should take a look at [RustyLine](https://github.com/kkawakam/rustyline), [Prompts](https://github.com/terkelg/prompts) and [Bat's syntaxes-language definitions](https://github.com/sharkdp/bat#adding-new-syntaxes--language-definitions).*
-
 ## 🎒 Backpack (~~Abandoned~~ WIP)
 > ~~*Backpack is obsoleted by [Nix package manager](https://nixos.org).*~~
 
