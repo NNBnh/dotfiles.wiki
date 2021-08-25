@@ -2,7 +2,7 @@
 <p align="center"><i>Why ~ ?</i></p>
 <p align="center"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/281/thinking-face_1f914.png"></p>
 
-## About
+## 💡 About
 People may ask:
 
 > Why?
@@ -17,39 +17,8 @@ The lists have been sorted by most recommended to the least.
 > |1  |Primary: main uses           |
 > |2  |Secondary: backup, additional|
 
-## Contents
-- [About](#about)
-- [Contents](#contents)
-- [System](#system)
-  - [Operating system](#operating-system)
-  - [Desktop environment](#desktop-environments)
-  - [Windows manager](#windows-manager)
-  - [Font](#font)
-  - [Color scheme](#color-scheme)
-- [Applications](#applications)
-  - [Terminal emulator](#terminal-emulator)
-  - [Files manager](#files-manager)
-  - [Image viewer](#image-viewer)
-  - [Media player](#media-player)
-  - [Web browser](#web-browser)
-- [Productivity](#productivity)
-  - [Text editor](#text-editor)
-  - [Image editor](#image-editor)
-  - [Motion graphics](#motion-graphics)
-  - [Game engine](#game-engine)
-- [Programing](#programing)
-  - [Interactive shell](#interactive-shell)
-  - [Programing language](#programing-language)
-  - [Web framework](#web-framework)
-  - [Web styling](#web-styling)
-- [Utilities](#utilities)
-  - [Terminal multiplexers](#terminal-multiplexers)
-  - [Selector](#selector)
-  - [System monitor](#system-monitor)
-  - [Text banner generator](#text-banner-generator)
-
-## System
-### Operating system
+## 🖥️ System
+### 💾 Operating system
 > NOTE:
 >
 > |Packages and software|Description                                                                                                                                    |
@@ -73,7 +42,7 @@ The lists have been sorted by most recommended to the least.
 |[![Windows](https://img.shields.io/badge/windows_9%20-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://www.microsoft.com/en-gb/software-download/windows10) 2|Evil|Very bloat|Legacy, games|Limit|Windows 10 with [windows 10 Debloater](https://github.com/sycnex/windows10debloater). As an OS ricer and a dev, Windows has a lot of limitations, hard to customize, most `CLI` tool isn't as good and easy to use as it is with `*NIX` even with [`wsl`](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux). Still handy to have in some cases|
 |[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|`*NIX`, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker or you are an Apple fan|
 
-### Desktop environment
+### 🏞️ Desktop environment
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
 |[![WM Only](https://img.shields.io/badge/wm_only%20-%23000000.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Window_manager) 1|Minimalism|Most advance|Using just windows manager is hard and take time to config and get used to, othe than that a windows manager can give you endless customizability freedom to build your lightning fast as workflow|
@@ -83,7 +52,7 @@ The lists have been sorted by most recommended to the least.
 |[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect|
 |[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org) 2|Light|Advance|XFCE embodies the traditional [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability, it is actually slower than KDE so it's not recommend to use it over KDE but to use as a backup desktop environment along side your window manager|
 
-### Windows manager
+### 🪟 Windows manager
 > *The less addition (bar, menu, window decoration) the windows manager have, the lighter and better it is*
 >
 > *(this has been explained in [Windows manager's jobs](https://github.com/NNBnh/dots/wiki/wm)).*
@@ -102,14 +71,14 @@ The lists have been sorted by most recommended to the least.
 |[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [`GUI`](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|User friendly, it's window decoration isn't as good as other|
 |[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic list|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile DWM yourself to config which it's suck more, just use Awesome WM which it's *secretly* a fork of DWM|
 
-### Font
+### 🔤 Font
 |Name|Aesthetic|Ligatures|Description|
 |-|-|-|-|
 |[![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka) 1|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Meh|Made by [Belleve](https://github.com/be5invis), *Iosevka Curly* is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono)|
 |[![JetBrains](https://img.shields.io/badge/jetBrains%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), a perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|The base font ([Fira mono](https://mozilla.github.io/Fira)) is made by [Mozilla](https://www.mozilla.org), the ligatures variant (Fira code) is made by [Nikita Prokopov](https://github.com/tonsky), highly recommended if you are a coder and you only care about ligatures|
 
-### Color scheme
+### 🎨 Color scheme
 > *I rank these color scheme only by it's color and not by it's availability because i use [Base16 theme architecture](http://www.chriskempson.com/projects/base16).*
 >
 > *Paid color schemes are not included.*
@@ -126,8 +95,8 @@ The lists have been sorted by most recommended to the least.
 |[![Solarized](https://img.shields.io/badge/solarized%20-%23528DA2.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://ethanschoonover.com/solarized)|Both|Made by [Ethan Schoonover](https://ethanschoonover.com), he designed this colorscheme with both precise CIELAB lightness relationships and a refined set of hues based on fixed color wheel relationships. It has been tested extensively in real world use on color calibrated displays and in a variety of lighting conditions... and it available/pre-installed everywhere. But i never find it nice|
 |[![Monokai](https://img.shields.io/badge/monokai%20-%23F92672.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://monokai.pro)|Warm|Made by [Monokai](https://monokai.nl), Monokai (not pro) is my first color scheme that i use, the background color is not dark enough, and the color scheme isn't fit well with the terminal|
 
-## Applications
-### Terminal emulator
+## ⚡️ Applications
+### 📟 Terminal emulator
 |Name|[Ligatures](https://en.wikipedia.org/wiki/Ligature_(writing))|[XIM support](https://www.x.org/releases/X11R7.7/doc/libX11/XIM/xim.html)|Graphics rendering|Weight|Customizable|Description|
 |-|-|-|-|-|-|-|
 |[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org) 1|[With patch](https://st.suckless.org/patches/ligatures)|Yes|[With patch](https://st.suckless.org/patches/w3m)|Very light|~~Hard~~ [Easy](https://github.com/NNBnh/superb-st#%EF%B8%8F-configuration)|It's follow [Suckless philosophy](https://suckless.org/philosophy), ~~you have to compile and add a bunch of patches to ST yourself to config which it's suck more~~, but with [ST-flexipatch](https://github.com/bakkeby/st-flexipatch) we are able to transform ST into a perfect terminal: [SuperB ST](https://github.com/NNBnh/superb-st)|
@@ -135,7 +104,7 @@ The lists have been sorted by most recommended to the least.
 |[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty)|[Meh](https://github.com/kovidgoyal/kitty/issues/297)|[No](https://github.com/kovidgoyal/kitty/issues/459#issuecomment-381344194)|[Yes](https://sw.kovidgoyal.net/kitty/graphics-protocol.html)|Bloat|Easy|It has everything i need but also has a lot of bloated features that conflict with a terminal multiplexer or other tool|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Yes|Yes|Light|Meh|ST beat URXVT in almost every category|
 
-### Files manager
+### 📁 Files manager
 |Name|UI|Weight|Description|
 |-|-|-|-|
 |[![CLI](https://img.shields.io/badge/cli%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_common_commands.html) 1|`CLI`|Minimalism|Just using the `CLI` (command-line interfaces), `cd`/`ls` around might be clumsy at first but if you can get over it, `CLI` is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times|
@@ -155,7 +124,7 @@ The lists have been sorted by most recommended to the least.
 > |-|-|-|-|
 > |[![Files](https://img.shields.io/badge/files%20-%23FFFFFF.svg?style=for-the-badge&logo=windows&logoColor=333333)](https://github.com/files-community/Files)|`GUI`|Meh|"An enthusiast take on what a modern file explorer should be", it's only run on Windows but it's a good alternative to *file explorer*|
 
-### Image viewer
+### 🖼️ Image viewer
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
 |[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Less meh|Most advance|MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer|
@@ -170,13 +139,13 @@ The lists have been sorted by most recommended to the least.
 > |-|-|-|-|
 > |[![Image Glass](https://img.shields.io/badge/image_glass%20-%233C58AD.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://imageglass.org)|Meh|Advance|It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat|
 
-### Media player
+### 🎞️ Media player
 |Name|Weight|Description|
 |-|-|-|
 |[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Light|It's play music and video, that is all i need|
 |[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)|Bloat|Customizable and have a lot of features but the default clutter|
 
-### Web browser
+### 🌏 Web browser
 ***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com))
 
 > *Remember to install [recommended privacy/security add-ons by Privacytools.io](https://www.privacytools.io/browsers/#addons)*
@@ -198,8 +167,8 @@ The lists have been sorted by most recommended to the least.
 > |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh|It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does|
 > |[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh|It's come default with the Windows 10 installation so you don't need to install Chrome, that all|
 
-## Productivity
-### Text editor
+## 👓 Productivity
+### 📝 Text editor
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
 |[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI`|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best `TUI` text editor if it's more popular|
@@ -212,7 +181,7 @@ The lists have been sorted by most recommended to the least.
 |[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|`GUI`|Meh|Meh|Booting up very fast, (often pop up asking you to buy license)|
 |[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI`|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
 
-### Image editor
+### 🖌️ Image editor
 |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
 |-|-|-|-|-|-|
 |[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Best|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org) and less clutter than Krita). It's a pretty good image manipulation. GIMP is also using GTK so it looks good with my OS rice|
@@ -222,7 +191,7 @@ The lists have been sorted by most recommended to the least.
 |[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|Meh|Best|Meh|Good|Best alternative to Photoshop|
 |[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Evil|Good|Meh|Good|I use (crack) Photoshop longer than any other image editor. It was heavy, laggy and crash all the time. Then i switched to Affinity Photo and my life got better|
 
-### Motion graphics
+### 🎥 Motion graphics
 [![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)
 
 ***Motion graphics*** + ***3D modeling*** + ***Video editor***
@@ -230,7 +199,7 @@ The lists have been sorted by most recommended to the least.
 - It's a great 3D modeling tool for creating game asset
 - Can use as a hardcore video editor (Yes, i know what you're thinking)
 
-### Game engine
+### 🎮 Game engine
 |Name|Conscience|2D|3D|Weight|Description|
 |-|-|-|-|-|-|
 |[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Semi meh|Very light|Godot is the fastest growing game engine. It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game. Godot is also free so give it a try first|
@@ -238,8 +207,8 @@ The lists have been sorted by most recommended to the least.
 |[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game|
 |[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version|
 
-## Programing
-### Interactive shell
+## ⌨️ Programing
+### 🐚 Interactive shell
 > *I rank these shells only by it's interactive usage and some light shell scripting.*
 >
 > *This list dosen't include specs comparison. For that, take a look at [Comparison of command shells](https://en.wikipedia.org/wiki/Comparison_of_command_shells)*
@@ -261,7 +230,7 @@ The lists have been sorted by most recommended to the least.
 
 > *For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells).*
 
-### Programing language
+### 📖 Programing language
 > *This list dosen't include specs comparison. For that, take a look at [Comparison of programming languages](https://en.wikipedia.org/wiki/Comparison_of_programming_languages).*
 
 |Name|Description|
@@ -270,7 +239,7 @@ The lists have been sorted by most recommended to the least.
 |[![Go](https://img.shields.io/badge/go%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://golang.org)|For me, [*Rust > Go*](https://www.youtube.com/watch?v=ZJ6dVVobjaI)|
 |[![Nim](https://img.shields.io/badge/nim%20-%23FFE953.svg?style=for-the-badge&logo=nim&logoColor=333333)](https://nim-lang.org)|Nim is easy/fun, fast and neat (Top 1 in [The best (productivity-enhancing, well-designed, and concise, rather than just popular or time-tested) programming languages](https://www.slant.co/topics/5984/~productivity-enhancing-well-designed-and-concise-rather-than-just-popular-or-time-tested-programming-lang)) But i already have Python as a easy/fun language, and for making big software i just use Rust|
 
-### Scripting language
+### 📜 Scripting language
 
 |Name|Description|
 |-|-|
@@ -279,6 +248,7 @@ The lists have been sorted by most recommended to the least.
 |[![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)|Although it's better than BASH, Perl is less portable than BASH and have many [Criticism](https://en.wikipedia.org/wiki/Perl#Criticism)|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Doesn't better much than DASH/MKSH and doesn't even that portable|
 
+<!--
 ### Web development language
 
 |Name|Description|
@@ -307,9 +277,10 @@ The lists have been sorted by most recommended to the least.
 |[![Tailwindcss](https://img.shields.io/badge/tailwindcss%20-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=FFFFFF)](https://tailwindcss.com)||
 |[![Bootstrap](https://img.shields.io/badge/bootstrap%20-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=FFFFFF)](https://getbootstrap.com)||
 |[![CSS](https://img.shields.io/badge/css%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=FFFFFF)](https://www.w3.org/TR/CSS/#css)||
+-->
 
-## Utilities
-### Terminal multiplexers
+## 🧰 Utilities
+### 🖼️ Terminal multiplexers
 |Name|Weight|Description|
 |-|-|-|
 |[![Job Control](https://img.shields.io/badge/job_control%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_job_control.html) 1|Minimalism|Builtin to the shell, *so simple~*, *so pure~*|
@@ -320,7 +291,7 @@ The lists have been sorted by most recommended to the least.
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For n00b|
 
-### Download tool
+### 📥 Download tool
 Because now i move from writing shell script to [Python](https://www.python.org), i use [requests](https://pypi.org/project/requests) and don't often need a download tool. But when i do, i would use:
 
 [![CURL](https://img.shields.io/badge/curl%20-%23073551.svg?style=for-the-badge&logo=curl&logoColor=FFFFFF)](https://curl.haxx.se)
@@ -329,7 +300,7 @@ Because now i move from writing shell script to [Python](https://www.python.org)
 >
 > A: Just look at this [Download tool's comparison table](https://curl.se/docs/comparison-table.html).
 
-### Selector
+### 🧲 Selector
 I no longer found a selector useful so i don't use any, but here is my ranking anyway:
 
 |Name|Description|
@@ -338,7 +309,7 @@ I no longer found a selector useful so i don't use any, but here is my ranking a
 |[![Skim](https://img.shields.io/badge/skim%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/lotabout/skim)|Not as customizable as FZF, [it's exclusive feature](https://github.com/lotabout/skim#differences-to-fzf) isn't useful enough to use it over FZF|
 |[![FZY](https://img.shields.io/badge/fzy%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/jhawthorn/fzy)|Super fast and minimalistic, other than that it have nothing|
 
-### System monitor
+### 📊 System monitor
 |Name|Description|
 |-|-|
 |[![PS](https://img.shields.io/badge/ps%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://en.wikipedia.org/wiki/Ps_(Unix)) 1|Builtin to almost all `*NIX` system, it follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy)|
@@ -350,14 +321,14 @@ I no longer found a selector useful so i don't use any, but here is my ranking a
 
 > *For more, take a look at [Top's alternatives](https://github.com/xxxserxxx/gotop#alternatives).*
 
-### Text banner generator
+### 🏳️ Text banner generator
 |Name|Description|
 |-|-|
 |[![PyFIGlet](https://img.shields.io/badge/pyfiglet%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](http://www.figlet.org)|Like FIGlet but integrate well with [Python](https://www.python.org)|
 |[![FIGlet](https://img.shields.io/badge/figlet%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](http://www.figlet.org)|Minimalistic and available everywhere|
 |[![TOilet](https://img.shields.io/badge/toilet%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/cacalabs/toilet)|Have a lot of bloat features, like color filter that can easily be replaced with [Lolcat](https://github.com/busyloop/lolcat) to follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)|
 
-### Matrix
+### 🈯 Matrix
 |Name|Description|
 |-|-|
 |[![Unimatrix](https://img.shields.io/badge/unimatrix%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/will8211/unimatrix) 1|Every cool and customizable, the only drawback is that it's not widely available|
