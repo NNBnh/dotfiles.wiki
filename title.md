@@ -2,7 +2,7 @@
 <p align="center">And it's position on the desktop</p>
 <p align="center"><img width="50%" src="https://user-images.githubusercontent.com/43980777/108809490-85eb2580-75db-11eb-8900-7c81a2f22a28.png"></p>
 
-## About
+## 💡 About
 Window's title is the most underrated aspect of a desktop when in fact it's very useful:
 - It show information about the program we are running in a standard way
 - It displays the titles of multiple windows which help us identify similar open applications (like when you open a bunch of text file and they're all look similar)
@@ -12,18 +12,7 @@ Window's title is the most underrated aspect of a desktop when in fact it's very
 
 But what is the best way to display window's title, let's take a look at some method.
 
-## Contents
-- [About](#about)
-- [Contents](#contents)
-- [Clarify](#clarify)
-- [Method](#method)
-  - [Legacy](#legacy)
-  - [Detach](#detach)
-  - [Attach](#attach)
-  - [Dynamic](#dynamic)
-- [Conclusion](#conclusion)
-
-## Clarify
+## ℹ️ Clarify
 - **Busy workspace**: a workspace that have split layout container as it's first child
 - **Tabs workspace**: a workspace that have tabs layout container as it's first child. Because i turn `smart_gaps on` so a tabs workspace will not have gaps
 - **The bar**: (usually called taskbar) will be refer as information bar
@@ -32,8 +21,7 @@ But what is the best way to display window's title, let's take a look at some me
 |-|-|-|
 |![taskbarWorkspace](https://user-images.githubusercontent.com/43980777/108809487-84b9f880-75db-11eb-9bb4-220176bccc3b.png)|![taskbarTitle](https://user-images.githubusercontent.com/43980777/108809484-84216200-75db-11eb-80af-911c6d254b21.png)|![taskbarClock](https://user-images.githubusercontent.com/43980777/108809482-8388cb80-75db-11eb-9e03-7c5d02c88719.png)|
 
-## Method
-### Legacy
+## 🪟 Legacy
 This is the method that being used in Windows OS and most Linux's DE, it's display window's title both attach to the window itself and then show a list of windows on the information bar.
 
 |Busy workspace|Tabs workspace|
@@ -51,7 +39,7 @@ This is the method that being used in Windows OS and most Linux's DE, it's displ
 **Fix**:
 - Just used other method...
 
-### Detach
+## 📏 Detach
 Only show a list of windows on the information bar.
 
 |Busy workspace|Tabs workspace|
@@ -71,7 +59,7 @@ Only show a list of windows on the information bar.
 **Fix**:
 - *"you can't even tell if the container have tabs or not"*: You can make a container show title bar if it's has tabs but this is redundant to show title in two place
 
-### Attach
+## 🏷️ Attach
 Show window's title attach to the window itself.
 
 |Busy workspace|Tabs workspace|
@@ -94,7 +82,7 @@ Show window's title attach to the window itself.
   - Make a hot corner for mouse user...
 - Auto hide the information bar can give user a clean and focus desktop but for some this is inconvenient. All of these problems can be solved through the [fourth method](#dynamic)
 
-### Dynamic
+## 💝 Dynamic
 Show window's title attach to the window itself but with a twist:
 - In a tabs workspace, the tab show additional information on the left and right side of the tabs bar make the tabs workspace look like one in the *Detach method*
 - In a busy workspace, additional information will keep being display on the same position on a bar
@@ -123,7 +111,7 @@ Show window's title attach to the window itself but with a twist:
 **Fix**:
 - Just use that empty space on the information bar to display more stuffs (`CPU`, `MEM`, `DISK`, `TEMP`, `PLAYING`...), then collapsed most of it to an arrow icon when switch to a tabs workspace
 
-## Conclusion
+## 🎉 Conclusion
 After considering all the methods we conclude as follows:
 
 |Method |     Busy workspace     |Tabs workspace|           Information bar          |       Recommend      |
