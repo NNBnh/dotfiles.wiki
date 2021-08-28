@@ -280,7 +280,7 @@ The lists have been sorted by most recommended to the least.
 -->
 
 ## 🧰 Utilities
-### 🖼️ Terminal multiplexers
+### ❇️ Terminal multiplexers
 |Name|Weight|Description|
 |-|-|-|
 |[![Job Control](https://img.shields.io/badge/job_control%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_job_control.html) 1|Minimalism|Builtin to the shell, *so simple~*, *so pure~*|
@@ -290,6 +290,12 @@ The lists have been sorted by most recommended to the least.
 |[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For n00b|
+
+### ✂️ Media manipulation
+|Name|Description|
+|-|-|
+|[![FFmpeg](https://img.shields.io/badge/ffmpeg%20-%23007808.svg?style=for-the-badge&logo=ffmpeg&logoColor=FFFFFF)](https://ffmpeg.org)|Can manipulate image/video/audio and convert between them. Although for image it isn't as advance as ImageMagick, it can do anything that i need|
+|[![ImageMagick](https://img.shields.io/badge/imagemagick%20-%23253994.svg?style=for-the-badge&logo=reverbnation&logoColor=FFFFFF)](https://imagemagick.org)|Can only manipulate image :(|
 
 ### 📥 Download tool
 Because now i move from writing shell script to [Python](https://www.python.org), i use [requests](https://pypi.org/project/requests) and don't often need a download tool. But when i do, i would use:
