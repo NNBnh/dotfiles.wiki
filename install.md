@@ -18,9 +18,7 @@ USB khởi động là một chiếc USB có chức năng nạp thông tin 
 
 Có rất nhiều phần mềm để tạo ra một USB khởi động (vd: Rufus) nhưng ta sẽ chọn Ventoy vì nó có thể Boot được nhiều hệ điều hành trong một USB và vẫn làm USB giữ được khả năng lưu trữ files cá nhân.
 
-### Bước 1: tải phần mềm
-
-#### Ventoy
+### Ventoy
 
 Vào đường link: https://github.com/ventoy/Ventoy/releases
 
@@ -79,5 +77,22 @@ Cuối cùng chuyển file ISO đấy vào USB:
 ![14](https://user-images.githubusercontent.com/43980777/131069003-acec9b1f-169c-447f-b2c3-f394a24b4b8b.PNG)
 
 ## 3. Cài đặt hệ điều hành
+### Boot máy tính bằng USB
+Cắm USB vào máy rồi bật máy tính lên.
+
+Nhấn liên tục vào nút F12 để vào menu khởi chạy (tùy vào từng dòng máy nút này có thể là từ F7 đến F12).
+
+Chọn USB bằng nút mũi tên trên bàn phím rồi nhấn Enter để chọn.
+
+Khi đã khởi động vào Ventoy, chọn `manjaro.iso`.
+
+Nhấn `Boot with open source drivers`.
+
+Đợi một lúc để máy chạy một số thủ tục trên terminal...
+
+Ở đây ta có thể sử dụng linux luôn rồi nhưng ta muốn cài đặt nó luôn vào máy. Để làm vậy,
+kết nối Wifi rồi nhấn vào nút `Launch installer` để bắt đầu quá trình cài đặt.
+
+### 
 
 ## 4. Sử dụng hệ điều hành
