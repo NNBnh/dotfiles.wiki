@@ -43,7 +43,6 @@ Cắm USB vào và chọn USB trong phần Device:
 Ở đây họ hỏi 2 lần răng mình muốn format USB không vì nếu làm vậy tất cả dữ liệu trong USB sẽ bị mất, ta trả lời `Yes` cả hai:
 
 ![6](https://user-images.githubusercontent.com/43980777/131068986-6e6ed0fa-1237-4424-ae5c-3c2ff4c8d504.PNG)
-
 ![7](https://user-images.githubusercontent.com/43980777/131068987-d1f5794f-09e9-4223-8fb4-5e7773a387bf.PNG)
 
 Giờ ta đã có một USB tên là `Ventoy`:
@@ -84,28 +83,48 @@ Nhấn liên tục vào nút F12 để vào menu khởi chạy (tùy vào từng
 
 Chọn USB bằng nút mũi tên trên bàn phím rồi nhấn Enter để chọn.
 
+![1](https://user-images.githubusercontent.com/43980777/131235662-f617c255-f9c3-4d10-9af7-d3a081116211.PNG)
+
 Khi đã khởi động vào Ventoy, chọn `manjaro.iso`.
+
+![2](https://user-images.githubusercontent.com/43980777/131235665-b2bb17b8-f6e4-45c9-9708-01e64d1b0441.PNG)
 
 Nhấn `Boot with open source drivers`.
 
+![3](https://user-images.githubusercontent.com/43980777/131235666-834398b9-8fa9-4c3e-91ba-b2d4428f36f4.PNG)
+
 Đợi một lúc để máy chạy một số thủ tục trên terminal...
+
+![4](https://user-images.githubusercontent.com/43980777/131235667-61249bef-8789-4a15-a654-9a107606e466.PNG)
 
 Ở đây ta có thể sử dụng linux luôn rồi nhưng ta muốn cài đặt nó luôn vào máy. Để làm vậy,
 kết nối Wifi rồi nhấn vào nút `Launch installer` để bắt đầu quá trình cài đặt.
 
+![5](https://user-images.githubusercontent.com/43980777/131235668-7714c960-997c-43d3-a51d-21ce276c64e0.PNG)
+![6](https://user-images.githubusercontent.com/43980777/131235671-4afe4d87-ecb9-48a4-8f1b-ab5fb533df4b.PNG)
+
 ### 3.2. Quá trình cài đặt:
 Chọn múi giờ và loại bàn phím phù hợp với người dùng.
+
+![7](https://user-images.githubusercontent.com/43980777/131235672-704e43e6-072d-450e-972a-91df5187f7fa.PNG)
+![8](https://user-images.githubusercontent.com/43980777/131235673-1c653fcc-b5d7-4853-8a30-386d23711b2e.PNG)
 
 Cài đặt ổ cứng:
   - Ta sẽ thay thế một mảng trong ổ cứng, chọn Replace a partition.
   - Nhờ việc phân chia ổ cứng lúc trước mà giờ ta chỉ cần chọn mảng chứa 62GB.
+
+![9](https://user-images.githubusercontent.com/43980777/131235674-24d0056b-ae1c-4782-b1c5-41dccae7700f.PNG)
 
 Cài đặt người dùng:
   - Điền tên của người dùng (dạng đầy đủ và dạng đơn giản để máy tính có thể hiểu).
   - Đặt tên cho máy tính.
   - Cuối cùng là đặt mật khẩu cho người dùng (tích vào ô vuông thứ hai để sử dụng mật khẩu đấy cho quản lí cả hệ thông luôn).
 
+![10](https://user-images.githubusercontent.com/43980777/131235676-7089debf-8b5c-487f-8084-5c69562330c7.PNG)
+
 Và thế là xong, hãy xem lại thông kê tổng kết xem ta có sai sót ở đâu không.
+
+![11](https://user-images.githubusercontent.com/43980777/131235683-cb809410-7d24-4bfa-8a93-c476c1ad0410.PNG)
 
 Chạy cài đặt, đợi máy cài đặt hoàn thiện rồi khởi động lại máy.
 
