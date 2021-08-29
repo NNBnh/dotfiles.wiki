@@ -18,7 +18,7 @@ USB khởi động là một chiếc USB có chức năng nạp thông tin 
 
 Có rất nhiều phần mềm để tạo ra một USB khởi động (vd: Rufus) nhưng ta sẽ chọn Ventoy vì nó có thể Boot được nhiều hệ điều hành trong một USB và vẫn làm USB giữ được khả năng lưu trữ files cá nhân.
 
-### Ventoy
+### 2.1. Ventoy
 
 Vào đường link: https://github.com/ventoy/Ventoy/releases
 
@@ -56,7 +56,7 @@ Ta có thể đổi tên nó:
 
 ![10](https://user-images.githubusercontent.com/43980777/131068993-d2c1bd31-7217-498b-b615-d47a1967df55.PNG)
 
-### Manjaro ISO
+### 2.2. Manjaro ISO
 
 Vào đường link: https://manjaro.org/download
 
@@ -77,7 +77,7 @@ Cuối cùng chuyển file ISO đấy vào USB:
 ![14](https://user-images.githubusercontent.com/43980777/131069003-acec9b1f-169c-447f-b2c3-f394a24b4b8b.PNG)
 
 ## 3. Cài đặt hệ điều hành
-### Boot máy tính bằng USB
+### 3.1. Boot máy tính bằng USB
 Cắm USB vào máy rồi bật máy tính lên.
 
 Nhấn liên tục vào nút F12 để vào menu khởi chạy (tùy vào từng dòng máy nút này có thể là từ F7 đến F12).
@@ -93,6 +93,29 @@ Nhấn `Boot with open source drivers`.
 Ở đây ta có thể sử dụng linux luôn rồi nhưng ta muốn cài đặt nó luôn vào máy. Để làm vậy,
 kết nối Wifi rồi nhấn vào nút `Launch installer` để bắt đầu quá trình cài đặt.
 
-### 
+### 3.2. Quá trình cài đặt:
+Chọn múi giờ và loại bàn phím phù hợp với người dùng.
+
+Cài đặt ổ cứng:
+  - Ta sẽ thay thế một mảng trong ổ cứng, chọn Replace a partition.
+  - Nhờ việc phân chia ổ cứng lúc trước mà giờ ta chỉ cần chọn mảng chứa 62GB.
+
+Cài đặt người dùng:
+  - Điền tên của người dùng (dạng đầy đủ và dạng đơn giản để máy tính có thể hiểu).
+  - Đặt tên cho máy tính.
+  - Cuối cùng là đặt mật khẩu cho người dùng (tích vào ô vuông thứ hai để sử dụng mật khẩu đấy cho quản lí cả hệ thông luôn).
+
+Và thế là xong, hãy xem lại thông kê tổng kết xem ta có sai sót ở đâu không.
+
+Chạy cài đặt, đợi máy cài đặt hoàn thiện rồi khởi động lại máy.
 
 ## 4. Sử dụng hệ điều hành
+Đây là một số phần mềm ta có thể chạy:
+- Firefox.
+- GIMP.
+- SuperB ST (một terminal do em thiết kế).
+- Python.
+- Neofetch
+- Unimatrix
+- Vim (Kakoune)
+- Figlet + No-more-secret
