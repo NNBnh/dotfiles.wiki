@@ -22,7 +22,7 @@ Có rất nhiều phần mềm để tạo ra một USB khởi động (vd: Rufu
 
 Vào đường link: https://github.com/ventoy/Ventoy/releases
 
-![1]()
+![1](https://user-images.githubusercontent.com/43980777/131239608-8701532e-9d9b-4f8b-a09a-0cd755de3105.png)
 
 Nhấn vào tải `ventoy-VER-windows.zip` trong đấy `VER` là mã phiên bản mới nhất của ventoy. vào thời điểm hiện tại nó là `1.0.50`. Sau khi tải về xong ta giải nén:
 
