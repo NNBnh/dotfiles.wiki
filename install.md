@@ -110,7 +110,7 @@ Chọn múi giờ và loại bàn phím phù hợp với người dùng.
 ![8](https://user-images.githubusercontent.com/43980777/131235673-1c653fcc-b5d7-4853-8a30-386d23711b2e.PNG)
 
 Cài đặt ổ cứng:
-  - Ta sẽ thay thế một mảng trong ổ cứng, chọn Replace a partition.
+  - Ta sẽ thay thế một mảng trong ổ cứng, chọn `Replace a partition`.
   - Nhờ việc phân chia ổ cứng lúc trước mà giờ ta chỉ cần chọn mảng chứa 62GB.
 
 ![9](https://user-images.githubusercontent.com/43980777/131235674-24d0056b-ae1c-4782-b1c5-41dccae7700f.PNG)
