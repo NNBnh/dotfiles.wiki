@@ -53,9 +53,9 @@ From [XDG Base Directory Specification](https://specifications.freedesktop.org/b
 This method involves around export environment variables with a separate file [`env`](https://github.com/NNBnh/dots/blob/master/home/.config/env) so the variables will be set on any shell that the system start with:
 - First set the [user directories](https://wiki.archlinux.org/index.php/XDG_Base_Directory#User_directories):
   ```sh
+  export XDG_CACHE_HOME="$HOME/.cache"
   export XDG_CONFIG_HOME="$HOME/.config"
   export XDG_DATA_HOME="$HOME/.local/share"
-  export XDG_CACHE_HOME="$HOME/.cache"
 
   export XDG_DESKTOP_DIR="$HOME/t"
   export XDG_DOWNLOAD_DIR="$XDG_DESKTOP_DIR"
@@ -69,13 +69,13 @@ This method involves around export environment variables with a separate file [`
 - Remember to change XDG directories:
   ```sh
   xdg-user-dirs-update --set DESKTOP     "$XDG_DESKTOP_DIR"
-  xdg-user-dirs-update --set DOCUMENTS   "$XDG_DOCUMENTS_DIR"
   xdg-user-dirs-update --set DOWNLOAD    "$XDG_DOWNLOAD_DIR"
-  xdg-user-dirs-update --set MUSIC       "$XDG_MUSIC_DIR"
-  xdg-user-dirs-update --set PICTURES    "$XDG_PICTURES_DIR"
   xdg-user-dirs-update --set PUBLICSHARE "$XDG_PUBLICSHARE_DIR"
   xdg-user-dirs-update --set TEMPLATES   "$XDG_TEMPLATES_DIR"
+  xdg-user-dirs-update --set DOCUMENTS   "$XDG_DOCUMENTS_DIR"
+  xdg-user-dirs-update --set PICTURES    "$XDG_PICTURES_DIR"
   xdg-user-dirs-update --set VIDEOS      "$XDG_VIDEOS_DIR"
+  xdg-user-dirs-update --set MUSIC       "$XDG_MUSIC_DIR"
   ```
 - For applications and other just take a look at [this list](https://wiki.archlinux.org/index.php/XDG_Base_Directory#Support) and do as they said:
   ```sh
