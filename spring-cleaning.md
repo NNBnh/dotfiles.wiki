@@ -21,24 +21,24 @@ This is the file structure that we desire:
 │  └─ bin/    # $PATH
 │
 ├─ c/         # Dotfiles ("c" stand for "config")
-├─ t/         # Test, clone git repo, download files...
 ├─ d/         # Documents
 ├─ i/         # Images (and videos)
-└─ m/         # Musics
+├─ m/         # Musics
+└─ t/         # Test, clone git repo, download files...
 ```
 
 ### 🏷️ Naming
 Naming common access directories shooter with no capital letter make it easier to type, you don't have to hold <kbd>Shift</kbd> at the start of press <kbd>Tab</kbd> to quickly extend it with your pinky:
 
-| Old               | Keypress | New | Keypress |
-| ----------------- | -------- | --- | -------- |
-| `Dotfiles`        | 9        | `c` | 1        |
-| `Desktop`         | 8        | `t` | 1        |
-| `Documents`       | 10       | `d` | 1        |
-| `Images`/`Videos` | 7        | `i` | 1        |
-| `Musics`          | 7        | `m` | 1        |
+| Old                        | Keypress | New | Keypress |
+| -------------------------- | -------- | --- | -------- |
+| `Dotfiles`                 | 9        | `c` | 1        |
+| `Documents`                | 10       | `d` | 1        |
+| `Images`, `Videos`         | 7        | `i` | 1        |
+| `Musics`                   | 7        | `m` | 1        |
+| `Desktop`, `Downloads`/... | 8        | `t` | 1        |
 
-> *Yes, holding <kbd>Shift</kbd>  is count as a keypress.*
+> *Yes, holding <kbd>Shift</kbd> is count as a keypress.*
 
 ### 🗂️ XDG base directory
 From [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html):
@@ -54,19 +54,17 @@ This method involves around export environment variables with a separate file [`
 - First set the [user directories](https://wiki.archlinux.org/index.php/XDG_Base_Directory#User_directories):
   ```sh
   export XDG_CONFIG_HOME="$HOME/.config"
-  export XDG_CACHE_HOME="$HOME/.cache"
   export XDG_DATA_HOME="$HOME/.local/share"
-  ```
-- Then group all these directories into `test`. The reason is that if somehow my system has malware, it usually checks these directories, to counter this I move all these folders to another partition (move data to another partition is very convenient if you often reinstall your OS) then turn `test` into a placeholder:
-  ```sh
-  export XDG_DESKTOP_DIR="$HOME/test"
-  export XDG_DOCUMENTS_DIR="$XDG_DESKTOP_DIR"
+  export XDG_CACHE_HOME="$HOME/.cache"
+
+  export XDG_DESKTOP_DIR="$HOME/t"
   export XDG_DOWNLOAD_DIR="$XDG_DESKTOP_DIR"
-  export XDG_MUSIC_DIR="$XDG_DESKTOP_DIR"
-  export XDG_PICTURES_DIR="$XDG_DESKTOP_DIR"
   export XDG_PUBLICSHARE_DIR="$XDG_DESKTOP_DIR"
   export XDG_TEMPLATES_DIR="$XDG_DESKTOP_DIR"
-  export XDG_VIDEOS_DIR="$XDG_DESKTOP_DIR"
+  export XDG_DOCUMENTS_DIR="$HOME/d"
+  export XDG_PICTURES_DIR="$HOME/i"
+  export XDG_VIDEOS_DIR="$HOME/i"
+  export XDG_MUSIC_DIR="$HOME/m"
   ```
 - Remember to change XDG directories:
   ```sh
@@ -113,17 +111,17 @@ rm $HOME/.xsession
 rm $HOME/.xsession-errors
 ```
 
-Move everything in `Desktop`, `Documents`, `Downloads`, ... to`test`:
+Move everything in `Desktop`, `Documents`, `Downloads`, ... to `t/`:
 
 ```sh
-mv --interactive $HOME/Desktop   $HOME/test
-mv --interactive $HOME/Documents $HOME/test
-mv --interactive $HOME/Downloads $HOME/test
-mv --interactive $HOME/Music     $HOME/test
-mv --interactive $HOME/Pictures  $HOME/test
-mv --interactive $HOME/Public    $HOME/test
-mv --interactive $HOME/Templates $HOME/test
-mv --interactive $HOME/Videos    $HOME/test
+mv --interactive $HOME/Desktop   $HOME/t
+mv --interactive $HOME/Documents $HOME/t
+mv --interactive $HOME/Downloads $HOME/t
+mv --interactive $HOME/Music     $HOME/t
+mv --interactive $HOME/Pictures  $HOME/t
+mv --interactive $HOME/Public    $HOME/t
+mv --interactive $HOME/Templates $HOME/t
+mv --interactive $HOME/Videos    $HOME/t
 ```
 
 > *See my [Setup script](https://github.com/NNBnh/dots/blob/master/setup) for more information and explanations.*
@@ -132,7 +130,7 @@ mv --interactive $HOME/Videos    $HOME/test
 This is what my `$HOME` directory structure look like:
 
 ```console
-~/ # 10 items (4 items, 3 XDG, 3 junk)
+~/ # 10 items (5 used, 3 XDG, 1 junk)
 ├─ c/
 ├─ d/
 ├─ i/
@@ -143,9 +141,7 @@ This is what my `$HOME` directory structure look like:
 ├─ .config/
 ├─ .local/
 │
-├─ .dbus/         # Hardcoded :(
-├─ .mozilla/      # Hardcoded :((
-└─ .gnupg/        # TODO/FIXME
+└─ .mozilla/  # Hardcoded :(
 ```
 
 ## 💌 Credits
