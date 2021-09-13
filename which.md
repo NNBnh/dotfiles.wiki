@@ -1,6 +1,6 @@
 <h1 align="center"><u>Wh</u>y <u>I</u> <u>Ch</u>oose</h1>
 <p align="center"><i>Why ~ ?</i></p>
-<p align="center"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/281/thinking-face_1f914.png"></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=F5GjEwI8wEA"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/281/thinking-face_1f914.png"></a></p>
 
 ## 💡 About
 People may ask:
