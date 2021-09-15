@@ -124,6 +124,12 @@ The lists have been sorted by most recommended to the least.
 > |-|-|-|-|
 > |[![Files](https://img.shields.io/badge/files%20-%23FFFFFF.svg?style=for-the-badge&logo=windows&logoColor=333333)](https://github.com/files-community/Files)|`GUI`|Meh|"An enthusiast take on what a modern file explorer should be", it's only run on Windows but it's a good alternative to *file explorer*|
 
+### 🎞️ Media player
+|Name|Weight|Description|
+|-|-|-|
+|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Light|It's play music and video, that is all i need|
+|[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)|Bloat|Customizable and have a lot of features but the default clutter|
+
 ### 🖼️ Image viewer
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
@@ -139,12 +145,6 @@ The lists have been sorted by most recommended to the least.
 > |-|-|-|-|
 > |[![Image Glass](https://img.shields.io/badge/image_glass%20-%233C58AD.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://imageglass.org)|Meh|Advance|It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat|
 
-### 🎞️ Media player
-|Name|Weight|Description|
-|-|-|-|
-|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Light|It's play music and video, that is all i need|
-|[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)|Bloat|Customizable and have a lot of features but the default clutter|
-
 ### 🌏 Web browser
 ***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com))
 
@@ -154,9 +154,9 @@ The lists have been sorted by most recommended to the least.
 
 |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 |-|-|-|-|-|-|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacytools.io/browsers)|Meh|It's the only not chromium based browser on this list, took a bit to configure, after that Firefox become perfection|
+|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|Good|Good|It's have the best default security, setup and syncing is blatantly fast|
+|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacytools.io/browsers)|Meh|It's the only not chromium based browser on this list, took some time to configure. But it's also create `~/.mozilla/` junk|
 |[![UnGoogle Chromium](https://img.shields.io/badge/ungoogle_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Meh|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"|
-|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|Meh|Meh|Meh|Good|It's have the best default security, great for non tech-savvy user|
 |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing|
 |[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome|
 
@@ -172,7 +172,7 @@ The lists have been sorted by most recommended to the least.
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
 |[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI`|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best `TUI` text editor if it's more popular|
-|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a lot of epic `GUI`](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|Neovim > Vim: "Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
+|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a lot of epic `GUI`](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
 |[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a shitty `GUI`](https://vimhelp.org/gui.txt.html)|Light|Easy|[*Neovim > Vim*](https://neovim.io/doc/user/nvim.html#nvim-from-vim)|
 |[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI` and a shitty `TUI`|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
 |[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|`GUI`|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
