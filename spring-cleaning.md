@@ -57,14 +57,14 @@ This method involves around export environment variables with a separate file [`
   export XDG_CONFIG_HOME="$HOME/.config"
   export XDG_DATA_HOME="$HOME/.local/share"
 
+  export XDG_DOCUMENTS_DIR="$HOME/d"
+  export XDG_PICTURES_DIR="$HOME/i"
+  export XDG_VIDEOS_DIR=XDG_PICTURES_DIR
+  export XDG_MUSIC_DIR="$HOME/m"
   export XDG_DESKTOP_DIR="$HOME/t"
   export XDG_DOWNLOAD_DIR="$XDG_DESKTOP_DIR"
   export XDG_PUBLICSHARE_DIR="$XDG_DESKTOP_DIR"
   export XDG_TEMPLATES_DIR="$XDG_DESKTOP_DIR"
-  export XDG_DOCUMENTS_DIR="$HOME/d"
-  export XDG_PICTURES_DIR="$HOME/i"
-  export XDG_VIDEOS_DIR="$HOME/i"
-  export XDG_MUSIC_DIR="$HOME/m"
   ```
 - Remember to change XDG directories:
   ```sh
