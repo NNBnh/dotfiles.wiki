@@ -2,7 +2,6 @@
 - [🖼️ **Gallery**](https://github.com/NNBnh/dots/discussions/7)
 - [🤔 **WH.I.CH**](which)
 - [🙏 **FAQ**](https://github.com/NNBnh/dots/discussions/2)
-- [📝 **TODO**](todo)
 
 ## 📰 Blogs
 - [Spring cleaning your `$HOME`](spring-cleaning)
