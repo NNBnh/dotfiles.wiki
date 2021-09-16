@@ -16,11 +16,9 @@
   - [Windows's title](title)
 
 ## 🗃️ Files
-- [Packages List](https://github.com/NNBnh/dots/blob/main/packageslist)
+- [Packages List](https://github.com/NNBnh/dots/blob/main/backpack.yaml)
 - [Setup script](https://github.com/NNBnh/dots/blob/main/setup)
-- [Environment variables](https://github.com/NNBnh/dots/blob/main/home/.config/env/rc)
 - [Text editor config](https://github.com/NNBnh/dots/blob/main/home/.config/kak/kakrc)
-- [Scripts bin](https://github.com/NNBnh/dots/tree/main/extra/scripts)
 
 ## 📦 Resources
 - [Custom terminal](https://github.com/NNBnh/superb-st)
