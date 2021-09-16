@@ -36,7 +36,7 @@ Naming common access directories shooter with no capital letter make it easier t
 | `Documents`                | 10       | `d` | 1        |
 | `Images`, `Videos`         | 7        | `i` | 1        |
 | `Musics`                   | 7        | `m` | 1        |
-| `Desktop`, `Downloads`/... | 8        | `t` | 1        |
+| `Desktop`, `Downloads` ... | 8        | `t` | 1        |
 
 > *Yes, holding <kbd>Shift</kbd> is count as a keypress.*
 
@@ -68,14 +68,14 @@ This method involves around export environment variables with a separate file [`
   ```
 - Remember to change XDG directories:
   ```sh
-  xdg-user-dirs-update --set DESKTOP     "$XDG_DESKTOP_DIR"
-  xdg-user-dirs-update --set DOWNLOAD    "$XDG_DOWNLOAD_DIR"
-  xdg-user-dirs-update --set PUBLICSHARE "$XDG_PUBLICSHARE_DIR"
-  xdg-user-dirs-update --set TEMPLATES   "$XDG_TEMPLATES_DIR"
   xdg-user-dirs-update --set DOCUMENTS   "$XDG_DOCUMENTS_DIR"
   xdg-user-dirs-update --set PICTURES    "$XDG_PICTURES_DIR"
   xdg-user-dirs-update --set VIDEOS      "$XDG_VIDEOS_DIR"
   xdg-user-dirs-update --set MUSIC       "$XDG_MUSIC_DIR"
+  xdg-user-dirs-update --set DESKTOP     "$XDG_DESKTOP_DIR"
+  xdg-user-dirs-update --set DOWNLOAD    "$XDG_DOWNLOAD_DIR"
+  xdg-user-dirs-update --set PUBLICSHARE "$XDG_PUBLICSHARE_DIR"
+  xdg-user-dirs-update --set TEMPLATES   "$XDG_TEMPLATES_DIR"
   ```
 - For applications and other just take a look at [this list](https://wiki.archlinux.org/index.php/XDG_Base_Directory#Support) and do as they said:
   ```sh
@@ -93,8 +93,6 @@ This method involves around export environment variables with a separate file [`
   ```sh
   mkdir $HOME/.config/git && echo '' >> $HOME/.config/git/config
   ```
-
-> *See my [Environment variables](https://github.com/NNBnh/dots/blob/main/home/.config/env/rc) for more information and explanations.*
 
 ### 🚮 Remove junks
 Final remove those junks that got left behind:
@@ -114,23 +112,21 @@ rm $HOME/.xsession-errors
 Move everything in `Desktop`, `Documents`, `Downloads`, ... to `t/`:
 
 ```sh
+mv --interactive $HOME/Documents $HOME/d
+mv --interactive $HOME/Pictures  $HOME/i
+mv --interactive $HOME/Videos    $HOME/i
+mv --interactive $HOME/Music     $HOME/m
 mv --interactive $HOME/Desktop   $HOME/t
-mv --interactive $HOME/Documents $HOME/t
 mv --interactive $HOME/Downloads $HOME/t
-mv --interactive $HOME/Music     $HOME/t
-mv --interactive $HOME/Pictures  $HOME/t
 mv --interactive $HOME/Public    $HOME/t
 mv --interactive $HOME/Templates $HOME/t
-mv --interactive $HOME/Videos    $HOME/t
 ```
-
-> *See my [Setup script](https://github.com/NNBnh/dots/blob/master/setup) for more information and explanations.*
 
 ## 🎉 Result
 This is what my `$HOME` directory structure look like:
 
 ```console
-~/ # 10 items (5 used, 3 XDG, 1 junk)
+~/ # 9 directories (5 used, 3 XDG, 0 junk)
 ├─ c/
 ├─ d/
 ├─ i/
@@ -139,9 +135,7 @@ This is what my `$HOME` directory structure look like:
 │
 ├─ .cache/
 ├─ .config/
-├─ .local/
-│
-└─ .mozilla/  # Hardcoded :(
+└─ .local/
 ```
 
 ## 💌 Credits
