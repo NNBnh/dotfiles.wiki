@@ -1,7 +1,3 @@
-<h1 align="center"><code>Đotfiles</code></h1>
-<p align="center">Đotfiles that <i>SuperB</i></p>
-<p align="center"><img width="50%" src="https://github.com/NNBnh/dots/blob/main/extra/logo.png"></p>
-
 # [🏠 Home](https://github.com/NNBnh/dots/wiki)
 - [🖼️ **Gallery**](https://github.com/NNBnh/dots/discussions/7)
 - [🤔 **WH.I.CH**](which)
