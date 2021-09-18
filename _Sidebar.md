@@ -10,7 +10,8 @@
 - [README with Me](readme)
 
 ## 📐 Design principles
-- [Windows manager's jobs](wm)
+- [Windows manager utopia](wm)
+  - [Windows manager's jobs](wmjob)
   - [Windows manager's structure](structure)
   - [Windows's title](title)
 
@@ -22,5 +23,6 @@
 ## 📦 Resources
 - [Custom terminal](https://github.com/NNBnh/superb-st)
 - [Custom font](https://github.com/NNBnh/bmono)
+- [Custom color scheme](https://github.com/NNBnh/da-one)
 - [Wallpaper collections](https://github.com/NNBnh/wallpapers)
 - [ANSI art collections](https://github.com/NNBnh/ansi)
