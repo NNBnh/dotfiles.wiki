@@ -1,8 +1,9 @@
 `#TODO`
 
 ```
-[root_]─ Screens       (fullscreen container with list layout)
-└─[list_]─ Workspaces  (container with split layout)
-  └─[split]─ Windows   (container with tabs layout)
-    └─[tabs_]─ Tabs    (application)
+[ max ]─ Windows manager  (fullscreen root container for each monitor)
+└─[split]─ Virtual screen (container use to optionally split monitor into multiple screens)
+  └─[ max ]─ Workspaces   (container)
+    └─[split]─ Windows    (container)
+      └─[ max ]─ Tabs     (application)
 ```
