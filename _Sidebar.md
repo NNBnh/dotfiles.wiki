@@ -10,7 +10,8 @@
 - [README with Me](readme)
 
 ## 📐 Design principles
-- [Windows manager utopia](wm)
+- [Command-line shell](cli)
+- [Windows manager Utopia](wm)
   - [Windows manager's jobs](wmjob)
   - [Windows manager's structure](structure)
   - [Windows's title](title)
