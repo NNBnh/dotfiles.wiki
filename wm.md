@@ -9,7 +9,7 @@
 A cross-platform Windows manager using web technology:
 - Support Linux, MacOS, Windows, Android, IOS, ...
 - Theming via HTML, JavaScript and other web frameworks/tools.
-- Maybe using Webkit like [Web Greeter for LightDM](https://github.com/antergos/web-greeter).
+- Maybe using [Webkit](https://webkit.org) like [Web Greeter for LightDM](https://github.com/antergos/web-greeter).
 
 ## 🗃️ Container
 Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_the_container_layout) like [Tabbed](https://tools.suckless.org/tabbed) that can be config via web technology:
@@ -25,9 +25,12 @@ Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_t
   - System informations or interactable buttons (e.g: close tab/window button) using script.
   - Maybe even blur...
 
-## Other
-- Emulate dash board/widget system like [EWW](https://github.com/elkowar/eww) with [Startpages](https://stpg.tk).
-- Background with image, video
+## ✅ Benefits
+- People can share there config on the web as demo just like [Web Greeter for LightDM](https://github.com/antergos/web-greeter) (e.g: [Aether](https://github.com/NoiSek/Aether) and [it's demo](https://noisek.github.io/Aether)).
+- We can emulate dash board/bar/widget system like [EWW](https://github.com/elkowar/eww) similar to how we create a [Startpages](https://stpg.tk).
+- Have wallpaper without the need of a [wallpaper setters](https://wiki.archlinux.org/title/List_of_applications/Other#Wallpaper_setters) or go out of the way to support it:
+  - Like a website, a container can set it background.
+  - Wallpaper can be an image, video or anythings which eliminate the need of [Xwinwrap](https://github.com/ujjwal96/xwinwrap).
 
 ## 💌 Credits
 Special thanks to:
