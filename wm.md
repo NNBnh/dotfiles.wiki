@@ -8,25 +8,26 @@
 ## 💡 About
 A cross-platform Windows manager using web technology:
 - Support Linux, MacOS, Windows, Android, IOS, ...
-- Theming via HTML, JavaScript and other web frameworks/tools.
+- Theming via HTML, CSS, JavaScript and other web frameworks/tools.
 - Maybe using [Webkit](https://webkit.org) like [Web Greeter for LightDM](https://github.com/antergos/web-greeter).
 
-## 🗃️ Container
-Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_the_container_layout) like [Tabbed](https://tools.suckless.org/tabbed) that can be config via web technology:
+## 🚧 Implement
+To implement this we gonna use containers, it's like [Tabbed](https://tools.suckless.org/tabbed) or [a stand alone I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_the_container_layout) that can be config via web technology:
 - A container can contain nothings, one or more application windows:
   - A container is an application window, therefore containers can be inside another container:
   - We can emulate workspace and virtual screen with this system.
-- Container can be any layout via [CSS layout](https://www.w3schools.com/css/css_website_layout.asp) e.g:
+- Container can be display in any layout via [CSS layout](https://www.w3schools.com/css/css_website_layout.asp) e.g:
   - [Tabbed, splith/splitv, stacking](https://i3wm.org/docs/userguide.html#_changing_the_container_layout).
   - Float layout. `#TODO`
   - [Other layout from Awesome WM](https://awesomewm.org/doc/api/libraries/awful.layout.html).
 - Container config with web technology so it can do:
   - Window decoration with title, icon, borders, rounded corners, gaps.
   - System informations or interactable buttons (e.g: close tab/window button) using script.
-  - Maybe even blur...
+  - Maybe even blur with [CSS blur](https://www.w3schools.com/howto/howto_css_blurred_background.asp)...
 
-## ✅ Benefits
-- People can share there config on the web as demo just like [Web Greeter for LightDM](https://github.com/antergos/web-greeter) (e.g: [Aether](https://github.com/NoiSek/Aether) and [it's demo](https://noisek.github.io/Aether)).
+## 👍 Benefits
+- People can use web technology
+- User can share there config on the web as demo just like [Web Greeter for LightDM](https://github.com/antergos/web-greeter) (e.g: [Aether](https://github.com/NoiSek/Aether) and [it's demo](https://noisek.github.io/Aether)).
 - We can emulate dash board/bar/widget system like [EWW](https://github.com/elkowar/eww) similar to how we create a [Startpages](https://stpg.tk).
 - Have wallpaper without the need of a [wallpaper setters](https://wiki.archlinux.org/title/List_of_applications/Other#Wallpaper_setters) or go out of the way to support it:
   - Like a website, a container can set it background.
@@ -35,4 +36,5 @@ Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_t
 ## 💌 Credits
 Special thanks to:
 - [**I3**](https://i3wm.org) by [Michael Stapelberg](https://github.com/stapelberg)
-- [Tabbed](https://tools.suckless.org/tabbed) by [`suckless.org`](https://suckless.org)
+- [**Tabbed**](https://tools.suckless.org/tabbed) by [`suckless.org`](https://suckless.org)
+- [**Web Greeter for LightDM**](https://github.com/antergos/web-greeter) by [it's contributors](https://github.com/Antergos/web-greeter/graphs/contributors)
