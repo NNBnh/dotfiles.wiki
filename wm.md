@@ -9,8 +9,8 @@
 
 widget system like [EWW](https://github.com/elkowar/eww)
 
-## . Container
-Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_the_container_layout) like [tabbed](https://tools.suckless.org/tabbed) that can be config via web technology:
+## 🗃️ Container
+Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_the_container_layout) like [Tabbed](https://tools.suckless.org/tabbed) that can be config via web technology:
 - A container can contain nothings, one or more application windows:
   - A container is an application window, therefore containers can be inside another container:
   - We can emulate workspace and virtual screen with this system.
@@ -26,3 +26,5 @@ Stand alone [I3/Sway container](https://i3wm.org/docs/userguide.html#_changing_t
 
 ## 💌 Credits
 Special thanks to:
+- [**I3**](https://i3wm.org) by [Michael Stapelberg](https://github.com/stapelberg)
+- [Tabbed](https://tools.suckless.org/tabbed) by [`suckless.org`](https://suckless.org)
