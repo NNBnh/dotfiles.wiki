@@ -2,8 +2,7 @@
 
 <h1 align="center">Windows manager Utopia</h1>
 <p align="center">My idea of the best windows manager</p>
-<p align="center"><a href=""><img src=""></a></p>
-<p align="center">Artwork by <a href=""></a></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/43980777/134321264-262748fc-e79d-4909-ba34-fa475e1c45ab.png"></p>
 
 ## 💡 About
 A cross-platform Windows manager using web technology:
