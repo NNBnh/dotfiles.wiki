@@ -148,7 +148,7 @@ The lists have been sorted by most recommended to the least.
 ### 🌏 Web browser
 ***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com))
 
-> *Remember to install [recommended privacy/security add-ons by Privacytools.io](https://www.privacytools.io/browsers/#addons)*
+> *Remember to install [recommended privacy/security add-ons by Privacy Guides](https://www.privacyguides.org/browsers/#addons)*
 >
 > *Also take a look at* [`/wg/ - /stpg/`](https://stpg.tk) *to create your own startpages*
 
