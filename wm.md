@@ -1,5 +1,3 @@
-`WIP`
-
 <h1 align="center">Windows manager Utopia</h1>
 <p align="center">My idea of the best windows manager</p>
 <p align="center"><img src="https://user-images.githubusercontent.com/43980777/134518773-1862d6a4-3dea-4af7-a3aa-71cc79b91c71.png"></p>
@@ -7,7 +5,7 @@
 ## 💡 About
 A cross-platform Windows manager using web technology:
 - Support Linux, MacOS, Windows, Android, IOS, ...
-- Theming via HTML, CSS, JavaScript and other web frameworks/tools.
+- Theming via HTML, CSS, JS and other web frameworks/tools.
 - Maybe using [Webkit](https://webkit.org) like [Web Greeter for LightDM](https://github.com/antergos/web-greeter).
 
 ## 🚧 Implement
@@ -25,7 +23,9 @@ To implement this we gonna use containers, it's like [Tabbed](https://tools.suck
   - Maybe even blur with [CSS blur](https://www.w3schools.com/howto/howto_css_blurred_background.asp)...
 
 ## 👍 Benefits
-- People can use web technology
+- People can use the pre-existing powerfull web technology meaning:
+  - Web developers can quickly make a rice without have to learn new things.
+  - Ricer will learn practical technology.
 - User can share there config on the web as demo just like [Web Greeter for LightDM](https://github.com/antergos/web-greeter) (e.g: [Aether](https://github.com/NoiSek/Aether) and [it's demo](https://noisek.github.io/Aether)).
 - We can emulate dash board/bar/widget system like [EWW](https://github.com/elkowar/eww) similar to how we create a [Startpages](https://stpg.tk).
 - Have wallpaper without the need of a [wallpaper setters](https://wiki.archlinux.org/title/List_of_applications/Other#Wallpaper_setters) or go out of the way to support it:
