@@ -13,6 +13,7 @@
 
 ## 🧰 Tools & Services
 - [**Shields.io**](https://shields.io) [=](https://github.com/badges "Shields.io's Github page") A service for concise, consistent, and legible badges in SVG and raster format.
+- [**AddToAny**](https://www.addtoany.com) [=](https://www.addtoany.com/contact "Webside's contact page") Create share buttons to share to any service, or add a custom service to share to.
 - [**Repology**](https://repology.org) [=](mailto:amdmi3@amdmi3.ru "Dmitry Marakasov's email") Repology monitors a huge number of package repositories and other sources comparing packages versions across them and gathering other information.
 - [**Moe counter**](https://count.getloli.com) [=](https://github.com/journey-ad "Jad's Github page") Count visitors with anime girls.
 - [**GitHub Readme Stats**](https://github.com/anuraghazra/github-readme-stats) [=](https://github.com/anuraghazra "Anurag Hazra's Github page") Dynamically generated stats for your github readmes.
