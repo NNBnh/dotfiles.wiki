@@ -5,6 +5,7 @@
 
 ## 📰 Blogs
 - [Spring cleaning your `$HOME`](spring-cleaning)
+- [Minimal media management](media)
 - [Build your own font](font)
 - [Become a Hackerman](hackerman)
 - [README with Me](readme)
