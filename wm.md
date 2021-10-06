@@ -37,3 +37,5 @@ Special thanks to:
 - [**I3**](https://i3wm.org) by [Michael Stapelberg](https://github.com/stapelberg)
 - [**Tabbed**](https://tools.suckless.org/tabbed) by [`suckless.org`](https://suckless.org)
 - [**Web Greeter for LightDM**](https://github.com/antergos/web-greeter) by [it's contributors](https://github.com/Antergos/web-greeter/graphs/contributors)
+
+<p align="right"><a href="https://www.youtube.com/watch?v=idpOunnpKTo" title="Easter egg">🥚</a></p>
