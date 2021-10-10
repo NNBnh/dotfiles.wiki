@@ -48,3 +48,5 @@ sudo chown -R $USER path/to/font/dist
 Special thanks to:
 - [**Iosevka**](https://github.com/be5invis/Iosevka) by [Belleve](https://github.com/be5invis)
 - [**Iosevka docker**](https://github.com/avivace/iosevka-docker) by [Antonio Vivace](https://github.com/avivace)
+
+<p align="right"><a href="https://www.youtube.com/watch?v=VYjrhEnmf9s" title="Easter egg">🥚</a></p>
