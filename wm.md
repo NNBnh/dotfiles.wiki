@@ -38,4 +38,7 @@ Special thanks to:
 - [**Tabbed**](https://tools.suckless.org/tabbed) by [`suckless.org`](https://suckless.org)
 - [**Web Greeter for LightDM**](https://github.com/antergos/web-greeter) by [it's contributors](https://github.com/Antergos/web-greeter/graphs/contributors)
 
+## 📢 Highlights
+- [**WinBox.js**](https://nextapps-de.github.io/winbox) by [Nextapps GmbH](https://github.com/nextapps-de)
+
 <p align="right"><a href="https://www.youtube.com/watch?v=idpOunnpKTo" title="Easter egg">🥚</a></p>
