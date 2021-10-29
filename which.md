@@ -85,6 +85,7 @@ The lists have been sorted by most recommended to the least.
 
 |Name|Temperature|Description|
 |-|-|-|
+|[![Da One](https://img.shields.io/badge/da_one%20-%235890F8.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://github.com/NNBnh/da-one) 1|Both|The color scheme that i design, it's have [all the features that you and me are looking for](https://github.com/NNBnh/da-one#-features)|
 |[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes) 1|Both|The Base16 Default Schemes made by [Chris Kempson](https://github.com/chriskempson) (the author that previously made [Tomorrow color scheme](https://github.com/chriskempson/tomorrow-theme)), a surprisingly good color scheme, a great blend between Gruvbox (harmony) and One (vibrant)|
 |[![One](https://img.shields.io/badge/one%20-%2361AFF0.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://github.com/atom/atom/tree/master/packages/one-dark-syntax)|Cool|Originally came from [Atom](https://atom.io), the color vibrant like neon lights|
 |[![Nord](https://img.shields.io/badge/nord%20-%235E81AC.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://www.nordtheme.com)|Cool|Made by [Arctic Ice Studio](https://github.com/arcticicestudio): "An arctic, north-bluish color palette. Created for the clean and uncluttered design pattern to achieve a optimal focus and readability for code syntax highlighting and UI components." It's like Gruvbox if it's a cool color schemes|
@@ -233,12 +234,6 @@ The lists have been sorted by most recommended to the least.
 ### 📖 Programing language
 > *This list dosen't include specs comparison. For that, take a look at [Comparison of programming languages](https://en.wikipedia.org/wiki/Comparison_of_programming_languages).*
 
-|Name|Description|
-|-|-|
-|[![Rust](https://img.shields.io/badge/rust%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://www.rust-lang.org) 1|"A language empowering everyone to build reliable and efficient software", it's might be difficult to learn but the products it make is blazingly fast, guarantee memory/thread-safety...|
-|[![Go](https://img.shields.io/badge/go%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://golang.org)|For me, [*Rust > Go*](https://www.youtube.com/watch?v=ZJ6dVVobjaI)|
-|[![Nim](https://img.shields.io/badge/nim%20-%23FFE953.svg?style=for-the-badge&logo=nim&logoColor=333333)](https://nim-lang.org)|Nim is easy/fun, fast and neat (Top 1 in [The best (productivity-enhancing, well-designed, and concise, rather than just popular or time-tested) programming languages](https://www.slant.co/topics/5984/~productivity-enhancing-well-designed-and-concise-rather-than-just-popular-or-time-tested-programming-lang)) But i already have Python as a easy/fun language, and for making big software i just use Rust|
-
 ### 📜 Scripting language
 
 |Name|Description|
@@ -247,37 +242,6 @@ The lists have been sorted by most recommended to the least.
 |[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small `CLI` utilities but if the product has more than 80 lines of code it will be really frustrating to maintain, for that reason i now switch to Python (but but if you still want to write shell script i highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck))|
 |[![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)|Although it's better than BASH, Perl is less portable than BASH and have many [Criticism](https://en.wikipedia.org/wiki/Perl#Criticism)|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Doesn't better much than DASH/MKSH and doesn't even that portable|
-
-<!--
-### Web development language
-
-|Name|Description|
-|-|-|
-|[![TypeScript](https://img.shields.io/badge/typescript%20-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=FFFFFF)](https://www.typescriptlang.org) 1|"It is a strict syntactical superset of JavaScript and adds optional static typing to the language. TypeScript is designed for the development of large applications and transcompiles to JavaScript."|
-|[![JavaScript](https://img.shields.io/badge/javascript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=333333)](https://www.javascript.com)|[*TypeScript > JavaScript*](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)|
-
-### Web framework
-`#TODO`
-
-|Name|Description|
-|-|-|
-|[![Svelte](https://img.shields.io/badge/svelte%20-%23FF3E00.svg?style=for-the-badge&logo=svelte&logoColor=FFFFFF)](https://svelte.dev)||
-|[![Vue](https://img.shields.io/badge/vue%20-%234FC08D.svg?style=for-the-badge&logo=vue-dot-js&logoColor=FFFFFF)](https://vuejs.org)||
-|[![React](https://img.shields.io/badge/react%20-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=000000)](https://reactjs.org)||
-|[![Angular](https://img.shields.io/badge/angular%20-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=FFFFFF)](https://angular.io)||
-|[![HTML](https://img.shields.io/badge/html%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=FFFFFF)](https://html.spec.whatwg.org)||
-
-### Web styling
-`#TODO`
-
-|Name|Description|
-|-|-|
-|[![SASS](https://img.shields.io/badge/sass%20-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=FFFFFF)](https://sass-lang.com)||
-|[![Less](https://img.shields.io/badge/less%20-%231D365D.svg?style=for-the-badge&logo=less&logoColor=FFFFFF)](https://lesscss.org)||
-|[![Tailwindcss](https://img.shields.io/badge/tailwindcss%20-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=FFFFFF)](https://tailwindcss.com)||
-|[![Bootstrap](https://img.shields.io/badge/bootstrap%20-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=FFFFFF)](https://getbootstrap.com)||
-|[![CSS](https://img.shields.io/badge/css%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=FFFFFF)](https://www.w3.org/TR/CSS/#css)||
--->
 
 ## 🧰 Utilities
 ### ❇️ Terminal multiplexers
