@@ -231,9 +231,6 @@ The lists have been sorted by most recommended to the least.
 
 > *For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells).*
 
-### 📖 Programing language
-> *This list dosen't include specs comparison. For that, take a look at [Comparison of programming languages](https://en.wikipedia.org/wiki/Comparison_of_programming_languages).*
-
 ### 📜 Scripting language
 
 |Name|Description|
