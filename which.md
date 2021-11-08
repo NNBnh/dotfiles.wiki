@@ -267,6 +267,8 @@ Because now i move from writing shell script to [Python](https://www.python.org)
 >
 > A: Just look at this [Download tool's comparison table](https://curl.se/docs/comparison-table.html).
 
+> *Also take a look at [Awesome console services](https://github.com/chubin/awesome-console-services) for a curated list of awesome console services.*
+
 ### 🧲 Selector
 I no longer found a selector useful so i don't use any, but here is my ranking anyway:
 
