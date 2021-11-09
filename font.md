@@ -28,7 +28,8 @@ sudo dockerd
 > API listen on /var/run/docker.sock
 > ```
 >
-> Press <kbd>Ctrl + z</kbd> (this will send the `^z` input) then run `bg` command to run it in the background
+> Press <kbd>Ctrl + z</kbd> (this will send the `^z` input) then run `bg` command to run it in the background,
+> or just open a new terminal.
 
 2. Launch the docker command from the directory where your `private-build-plans.toml` is placed:
 
