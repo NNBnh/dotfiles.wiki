@@ -290,6 +290,20 @@ I no longer found a selector useful so i don't use any, but here is my ranking a
 
 > *For more, take a look at [Top's alternatives](https://github.com/xxxserxxx/gotop#alternatives).*
 
+### 🎨 Color schemes manager
+I don't need a color schemes manager anymore. I realize that:
+1. Most of my software are:
+  - `GUI` applications that aren't easy/impossible to theme.
+  - `TUI` applications configured to utilize the terminal default colors therefore adapt automatically when the terminal change colors.
+2. The only two things that I want to manage their appearance are the terminal and the windows manager. Which I want a lot of control not just over their color but also font, opacity... That writing my own script to manage would be a way better approach.
+
+|Name|Description|
+|-|-|
+|[![Flavours](https://img.shields.io/badge/flavours%20-%233681AB.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/misterio77/flavours)|A manager/builder for [Base16](http://www.chriskempson.com/projects/base16): the biggest color scheme ecosystem, but can only set 8 terminal's colors|
+|[![Wpgtk](https://img.shields.io/badge/wpgtk%20-%23EF5350.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/deviantfero/wpgtk)|Pywal with some more feature and can set 16 terminal's colors|
+|[![Pywal](https://img.shields.io/badge/pywal%20-%23F1F1F1.svg?style=for-the-badge&logo=python&logoColor=333333)](https://github.com/dylanaraps/pywal)|A pretty good schemes manager has supported [a decent amount of software](https://github.com/dylanaraps/pywal/wiki/Customization#table-of-contents), but can only set 8 terminal's colors|
+|[![BUI](https://img.shields.io/badge/bui%20-%23F7CA88.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://github.com/superb-ui/bui)|It's was created for my personal uses, at that point i thought that config with environment variables would be a good idea... It's not, please don't use this, it's very janky|
+
 ### 🏳️ Text banner generator
 |Name|Description|
 |-|-|
