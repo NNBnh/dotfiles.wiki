@@ -55,7 +55,7 @@ The lists have been sorted by most recommended to the least.
 ### 🪟 Windows manager
 > *The less addition (bar, menu, window decoration) the windows manager have, the lighter and better it is*
 >
-> *(this has been explained in [Windows manager's jobs](https://github.com/NNBnh/dots/wiki/wm)).*
+> *(this has been explained in [Windows manager's jobs](https://github.com/NNBnh/dots/wiki/wmjob)).*
 
 |Name|[Structure](https://github.com/NNBnh/dots/wiki/structure)|[Bar](https://en.wikipedia.org/wiki/Taskbar)|[Menu](https://en.wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
