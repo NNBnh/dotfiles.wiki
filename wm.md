@@ -3,7 +3,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/43980777/134518773-1862d6a4-3dea-4af7-a3aa-71cc79b91c71.png"></p>
 
 ## 💡 About
-A cross-platform Windows manager using web technology:
+A cross-platform windows manager using web technology:
 - Support Linux, MacOS, Windows, Android, IOS, ...
 - Theming via HTML, CSS, JS and other web frameworks/tools.
 - Maybe using [Webkit](https://webkit.org) like [Web Greeter for LightDM](https://github.com/antergos/web-greeter).
@@ -31,6 +31,7 @@ To implement this we gonna use containers, it's like [Tabbed](https://tools.suck
 - Have wallpaper without the need of a [wallpaper setters](https://wiki.archlinux.org/title/List_of_applications/Other#Wallpaper_setters) or go out of the way to support it:
   - Like a website, a container can set it background.
   - Wallpaper can be an image, video or anythings which eliminate the need of [Xwinwrap](https://github.com/ujjwal96/xwinwrap).
+- Bloat? Because this windows manager using web technology, maybe we can use it as a web browser too. If so it's not as bloat or even less bloat that using other wm with an always open browser.
 
 ## 💌 Credits
 Special thanks to:
