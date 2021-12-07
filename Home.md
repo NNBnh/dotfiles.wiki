@@ -32,7 +32,7 @@ There are various approaches to managing your dotfiles, one of them are [*SuperB
 ## 🔖 Resources
 - [**Arch Wiki**](https://wiki.archlinux.org) [=](https://archlinux.org "Arch Linux") The best Linux wiki even if you don't use Arch.
 - [**Guides**](https://github.com/mayfrost/guides) [=](https://github.com/mayfrost "Mayfrost's Github page") Documentation by [Mayfrost](https://github.com/mayfrost) for all purposes.
-- [**SERIES Hướng dẫn Rice hệ điều hành Linux**](https://linuxteamvietnam.us/series-huong-dan-rice-he-dieu-hanh-linux-phan-1-gioi-thieu-ve-ricing) [=](https://linuxteamvietnam.us/author/admin "Nguyễn Anh Kiệt") Linux rice guide for Vietnamese.
+- [**SERIES Hướng dẫn Rice hệ điều hành Linux**](https://linuxteamvietnam.us/series-huong-dan-rice-he-dieu-hanh-linux-phan-1-gioi-thieu-ve-ricing) [=](https://github.com/Banbeucmas "Banbeucmas's Github page") Linux rice guide for Vietnamese.
 - [**DistroTube's Youtube channel**](https://www.youtube.com/c/DistroTube) [=](https://www.distrotube.com "DistroTube's website") Topics include Linux distro reviews, news, opinion, tutorials, the command line, tiling window managers, vim and emacs, free software and open source software...
 - [**Brodie Robertson's Youtube channel**](https://www.youtube.com/c/BrodieRobertson) [=](https://github.com/BrodieRobertson "Brodie Robertson's Github page") He is *'the cooler DistroTube'*.
 - [**Wolfgang's Youtube channel**](https://www.youtube.com/c/WolfgangsChannel) [=](https://github.com/notthebee "Wolfgang's Github page") He doesn't make videos very often but each of his work is extremely quality and covers many interesting topics in deep analysis.
