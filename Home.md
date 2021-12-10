@@ -1,6 +1,5 @@
 <h1 align="center"><code>Đotfiles</code> <code>Wiki</code></h1>
 <p align="center">The most ambitious OS rice guide</p>
-<p align="center"><img width="25%" src="https://github.com/NNBnh/dots/blob/main/extra/logo.png"></p>
 
 ## 🐧 Linux
 > **Linux** is a family of **open-source** **Unix**-like operating systems based on the Linux kernel,
