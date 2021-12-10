@@ -17,11 +17,6 @@
   - [Windows manager's structure](structure)
   - [Windows's title](title)
 
-## 🗃️ Files
-- [Packages List](https://github.com/NNBnh/dots/blob/main/backpack.yaml)
-- [Setup script](https://github.com/NNBnh/dots/blob/main/setup)
-- [Text editor config](https://github.com/NNBnh/dots/blob/main/home/.config/kak/kakrc)
-
 ## 📦 Resources
 - [Custom terminal](https://github.com/NNBnh/superb-st)
 - [Custom font](https://github.com/NNBnh/bmono)
