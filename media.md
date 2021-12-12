@@ -11,13 +11,14 @@ This a guide on the most optimal and minimal medias management method for consum
 
 As a former wjbu on Facebook.com, I have a lot of painful memories about:
 - Try to find back a drawing that I saw a few days earlier but unable to search it.
-- Upset about saving every image/video/meme that i like hoping that i don't lost anything ever again. But stupid me at the time saved stuff on Facebook with Facebook bookmarks. If any images got deleted, the Facebook bookmark doesn't even show the title to search it back.
-- Realize it's a bad practice, I decide to save everything locally:
-  - Because most of the drawing on Facebook are repost, I have to research it's source with [Google Images](https://images.google.com/) (this part is very tedious).
-  - I noticed some artist's accounts got deleted so I [bulk download](https://github.com/xuejianxianzun/PixivBatchDownloader/blob/master/README-EN.md) everything from the artist profile just to be sure.
-  - This take a ton of space on my local storage device.
-  - I spend more time source finding, download and categorize medias rather than enjoying it.
-- Although I try my best to categorize them thought folders, rename each file with correct title, ... I still sometime get lost in this giant mess and couldn't search for what I'm looking for!
+- Upset about saving every images/videos that i like hoping that i don't lost anything ever again. But stupid me at the time saved stuff on Facebook with Facebook bookmarks. If any images got deleted, the Facebook bookmark doesn't even show the title to search it back.
+- Realize it's a bad practice, I decide to:
+  - I go through over 500 images/videos that I save on Facebook, find its artist profile then rebookmark it to the web browser (this part is very tedious).
+  - Most of the drawing on Facebook are repost with no source, I have to research it's source with [Google Images](https://images.google.com).
+  - I noticed some artist's accounts got deleted so I [bulk download](https://github.com/xuejianxianzun/PixivBatchDownloader/blob/master/README-EN.md) everything from the artist profile just to be sure. This take a ton of space on my local storage device.
+  - I also start to bookmark every animes/mangas/games that I watch, read and play.
+  - I spend more time source finding, downloading and categorize medias rather than enjoying it.
+- Although I try my best to categorize them thought folders, rename each files/bookmarks with correct title, ... I still sometime get lost in this giant mess and couldn't search for what I'm looking for!
 
 After a lot of pain and suffering, I finally discover [Gelbooru](https://gelbooru.com) an wjbu archive that already categorize and store 99% of the mess that I store locally and done it way better than me.
 
@@ -34,8 +35,7 @@ There are archived service and database for anything:
 Benefit of archive and database over Local saves or bookmarks:
 1. **Safe:**
   - One something is archive, it's will never become [lost media](https://www.lostmediawiki.com).
-  - Because it's a optimize database, you can easily find back something back, for example:
-    > I remember saw a drawing with `#white_background` of `professor_shinonome` holding a `stuffed_shark`, I can search it using that 3 tags on Gelbooru and [find it](https://gelbooru.com/index.php?page=post&s=list&tags=white_background+professor_shinonome+stuffed_shark)!
+  - Because it's a optimize database with each entry be categorized by artist, genre and tags..., you can easily lookup something.
 2. **Leisured:**
   - It's doesn't take space of your storage device.
   - If there is something popular, high chance it's already be archived and add to a database for you to search it back. If it not on the archive yet then:
@@ -54,14 +54,21 @@ You should only save to local storage device if it's a paid medias like from [Pa
 
 > Although I try my best to categorize them thought folders, rename each file with correct title, ... I still sometime get lost in this giant mess and couldn't search for what I'm looking for!
 
-Lets me explain the situation in more detail:
-- _#TODO_
+Lets me explain the situation in more detail: sometime I want to find a waifu drawing but don't remember the artist and don't know the character's name, I just remember the it's hair/eyes color, thier's clothes, what they're doing... while I categorize images by copyright and artist.
 
 The same thing could happen if we just rely on a bookmarks.
 
+> I also start to bookmark every animes/mangas/games that I watch, read and play.
+
+Turn out animes/mangas/games are pretty quick and easy to search back just by a web search.
+
 ### 🔎 Searching skill
 
-_#TODO_
+Examples:
+
+> I remember saw a drawing with `#white_background` of `professor_shinonome` holding a `stuffed_shark`.
+
+- I can search it using that 3 tags on Gelbooru and [find it](https://gelbooru.com/index.php?page=post&s=list&tags=white_background+professor_shinonome+stuffed_shark)!
 
 ## 🔖 BONUS: Local bookmarks > Service's bookmarks
 
