@@ -15,7 +15,7 @@ To implement this we gonna use containers, it's like [Tabbed](https://tools.suck
   - We can emulate workspace and virtual screen with this system.
 - Container can be display in any layout via [CSS layout](https://www.w3schools.com/css/css_website_layout.asp) e.g:
   - [Tabbed, splith/splitv, stacking](https://i3wm.org/docs/userguide.html#_changing_the_container_layout).
-  - Float layout. `#TODO`
+  - Float layout.
   - [Other layout from Awesome WM](https://awesomewm.org/doc/api/libraries/awful.layout.html).
 - Container config with web technology so it can do:
   - Window decoration with title, icon, borders, rounded corners, gaps.
@@ -32,6 +32,7 @@ To implement this we gonna use containers, it's like [Tabbed](https://tools.suck
   - Like a website, a container can set it background.
   - Wallpaper can be an image, video or anythings which eliminate the need of [Xwinwrap](https://github.com/ujjwal96/xwinwrap).
 - Bloat? Because this windows manager using web technology, maybe we can use it as a web browser too. If so it's not as bloat or even less bloat that using other wm with an always open browser.
+  - Bonus: Most web browser can already support open local image, video, document or event directory. We can improve for these features by support plugins for them... make most media player and file manager obsolete.
 
 ## 💌 Credits
 Special thanks to:
