@@ -40,23 +40,36 @@ Benefit of archive and database over Local saves or bookmarks:
   - It's doesn't take space of your storage device.
   - If there is something popular, high chance it's already be archived and add to a database for you to search it back. If it not on the archive yet then:
 3. **Community spirit:**
-  - Upload media to an archive database benefit everyone. Make sure to take some time fill in as much relevant meta information to the media as possible so that people and even yourself can search it back.
+  - Upload media to an archive database benefit everyone. Make sure to take some time fill in as much relevant meta information (source, artist, copyright, ...) to the media as possible so that people and even yourself can search it back.
+
+> _TIP: If it's a anime/manga relative image, use [IQDB](https://iqdb.org) or [SauceNAO](https://saucenao.com) to reverse search it._
 
 You should only save to local storage device if it's a paid medias like from [Patreon](https://www.patreon.com), [Bandcamp](https://bandcamp.com), ... Or something that can't/shouldn't be upload to an archive service.
 
 > _TIP: You should properly save something you like locally if you want to enjoy it in situation where there is no internet._
 
-## 🔖 Local bookmarks > Service's bookmarks
+## 🗄️ Searching skill > Local saves/bookmarks
+
+### 💩 Your saved become a giant mess
+
+> Although I try my best to categorize them thought folders, rename each file with correct title, ... I still sometime get lost in this giant mess and couldn't search for what I'm looking for!
+
+Lets me explain the situation in more detail:
+- _#TODO_
+
+The same thing could happen if we just rely on a bookmarks.
+
+### 🔎 Searching skill
+
+_#TODO_
+
+## 🔖 BONUS: Local bookmarks > Service's bookmarks
 
 Your web browser's bookmarks is way more reliable than saving something to a Youtube playlist, Soundcloud playlist, Facebook bookmarks, ...
 
 Because if you bookmark a link with your web browser, even if the link is dead you still can look at the URL and title to figure out what it is.
 
 Thing isn't be the same for service's bookmarks, they have the power to control your bookmarks so if the content got removed, the bookmark just contain a dead URL. Worst they can remove the bookmark without indicate anything to the user, I'm looking at you Soundcloud.
-
-## 🗄️ Searching skill >= Giant bookmarks
-
-_#TODO_
 
 ## 💌 Credits
 
