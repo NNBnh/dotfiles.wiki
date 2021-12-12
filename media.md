@@ -20,7 +20,11 @@ As a former wjbu on Facebook.com, I have a lot of painful memories about:
   - I spend more time source finding, downloading and categorize medias rather than enjoying it.
 - Although I try my best to categorize them thought folders, rename each files/bookmarks with correct title, ... I still sometime get lost in this giant mess and couldn't search for what I'm looking for!
 
-After a lot of pain and suffering, I finally discover [Gelbooru](https://gelbooru.com) an wjbu archive that already categorize and store 99% of the mess that I store locally and done it way better than me.
+After a lot of pain and suffering, I finally discover [Gelbooru](https://gelbooru.com) an wjbu archive that already categorize and store 99% of the mess that I store locally and done it way better than me:
+- For the artist profiles that I bookmarked, I write a [script to convert them to a list of artist entries on the database](https://gist.github.com/NNBnh/4a8e30c39232706d915bfa208e2ad09e) (to be honest, I never need to touch this list).
+- For the images that i bulk download, i just deleted it.
+- For the remain image, I check if it's have been archived yet. If it's not I upload it to the database (≈ 50 images).
+- For the animes/mangas/games that I bookmarked, I also deleted theme (turn out animes/mangas/games are pretty quick and easy to search back just by a web search).
 
 ## 🏛️ Archive/database > Local saves/bookmarks
 
@@ -58,17 +62,19 @@ Lets me explain the situation in more detail: sometime I want to find a waifu dr
 
 The same thing could happen if we just rely on a bookmarks.
 
-> I also start to bookmark every animes/mangas/games that I watch, read and play.
-
-Turn out animes/mangas/games are pretty quick and easy to search back just by a web search.
 
 ### 🔎 Searching skill
 
+When searching if a few web search with Google or DuckDuckGo is not enough, try to find it through a wiki or a database of it's kind.
+
 Examples:
 
-> I remember saw a drawing with `#white_background` of `professor_shinonome` holding a `stuffed_shark`.
-
-- I can search it using that 3 tags on Gelbooru and [find it](https://gelbooru.com/index.php?page=post&s=list&tags=white_background+professor_shinonome+stuffed_shark)!
+1. I remember saw a drawing with `#white_background` of `#professor_shinonome` holding a `#stuffed_shark`:
+  - Search it using that 3 tags on Gelbooru and [find it](https://gelbooru.com/index.php?page=post&s=list&tags=white_background+professor_shinonome+stuffed_shark).
+2. I remember listen to a [SiIvaGunner](https://www.youtube.com/c/SiIvaGunner) rip that is a mix of the Lucky Star OP with some thing IDK:
+  - Search it [Youtube](https://www.youtube.com/results?search_query=Motteke+Sailor+Fuku+SiIvaGunner) doesn't show up.
+  - But it can be found on the SiIvaGunner Wiki at [List of rips referencing media](https://siivagunner.fandom.com/wiki/List_of_rips_referencing_media#Lucky_Star).
+  > _It's ["DRAGONLADY (JP Version) - maimai GreeN PLUS"](https://www.youtube.com/watch?v=cE0ygHXv9Ik)._
 
 ## 🔖 BONUS: Local bookmarks > Service's bookmarks
 
