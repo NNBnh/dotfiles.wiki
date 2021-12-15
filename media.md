@@ -28,7 +28,7 @@ After a lot of pain and suffering, I finally discover [Gelbooru](https://gelboor
 
 ## 🏛️ Archive/database > Local saves/bookmarks
 
-Do you afraid that something that you can never search back something that you like or one day it will be deleted to the realm of [lost media](https://www.lostmediawiki.com)? Before go through my dark path, consider using a database and archive.
+Do you afraid that you can never search back something that you like or one day it will be deleted to the realm of [lost media](https://www.lostmediawiki.com)? Before go through my dark path, consider using a database and archive.
 
 There are archived service and database for anything:
 - [MyAnimeList](https://myanimelist.net) for manga and anime.
@@ -46,7 +46,7 @@ Benefit of archive and database over Local saves or bookmarks:
 3. **Community spirit:**
   - Upload media to an archive database benefit everyone. Make sure to take some time fill in as much relevant meta information (source, artist, copyright, ...) to the media as possible so that people and even yourself can search it back.
 
-> _TIP: If it's a anime/manga relative image, use [IQDB](https://iqdb.org) or [SauceNAO](https://saucenao.com) to reverse search it._
+> _TIP: If it's a anime/manga relative image, use [IQDB](https://iqdb.org) or [SauceNAO](https://saucenao.com) to reverse search it's source._
 
 You should only save to local storage device if it's a paid medias like from [Patreon](https://www.patreon.com), [Bandcamp](https://bandcamp.com), ... Or something that can't/shouldn't be upload to an archive service.
 
