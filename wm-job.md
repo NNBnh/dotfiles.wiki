@@ -19,3 +19,7 @@ Almost nothing should have it own config language:
 ## ⌨️ Hotkeys
 
 The same go for keyboard shortcuts, hotkey daemons exist! ([SXHKD](https://github.com/baskerville/sxhkd), [KMonad](https://github.com/kmonad/kmonad)). The only exception are to config mouse buttons (with mod keys) to focus, move and resize windows...
+
+## 🖼️ Wallpaper
+
+WM should not _**go out of it's way**_ to handle wallpaper, leave it to the [wallpaper setters](https://wiki.archlinux.org/title/List_of_applications/Other#Wallpaper_setters).
