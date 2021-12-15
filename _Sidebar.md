@@ -12,8 +12,10 @@
 
 ## 📐 Design principles
 - [Command-line shell](cli)
+  - [CLI utilitie's jobs](util-job)
+  - [You don't need a files manager](files-manager)
 - [Windows manager Utopia](wm)
-  - [Windows manager's jobs](wmjob)
+  - [Windows manager's jobs](wm-job)
   - [Windows manager's structure](structure)
   - [Windows's title](title)
 
