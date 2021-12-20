@@ -127,15 +127,19 @@ The lists have been sorted by most recommended to the least.
 > |[![Files](https://img.shields.io/badge/files%20-%23FFFFFF.svg?style=for-the-badge&logo=windows&logoColor=333333)](https://github.com/files-community/Files)|`GUI`|Meh|"An enthusiast take on what a modern file explorer should be", it's only run on Windows but it's a good alternative to *file explorer*|
 
 ### 🎞️ Media player
+I realized that the browser can play media pretty well, it's fit for my need, I no longer need a dedicated media player.
+
 |Name|Weight|Description|
 |-|-|-|
-|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Light|It's play music and video, that is all i need|
+|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io)|Light|It's play music and video, that is all i need|
 |[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)|Bloat|Customizable and have a lot of features but the default clutter|
 
 ### 🖼️ Image viewer
+Similar to media player, the browser can view local images acceptable.
+
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
-|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io) 1|Less meh|Most advance|MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer|
+|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io)|Less meh|Most advance|MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer|
 |[![IMV](https://img.shields.io/badge/imv%20-%23000000.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/eXeC64/imv) |Light|Easy|Very customizable and minimalistic, it also supports Wayland natively|
 |[![Qview](https://img.shields.io/badge/qview%20-%23E75D5B.svg?style=for-the-badge&logo=qt&logoColor=FFFFFF)](https://interversehq.com/qview)|Light|Meh|Minimum and clean like IMV but have little to no customizability, it's can also run on Windows|
 |[![SXIV](https://img.shields.io/badge/sxiv%20-%23222222.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/muennich/sxiv)|Light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more|
@@ -148,7 +152,7 @@ The lists have been sorted by most recommended to the least.
 > |[![Image Glass](https://img.shields.io/badge/image_glass%20-%233C58AD.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://imageglass.org)|Meh|Advance|It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat|
 
 ### 🌏 Web browser
-***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com))
+***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com)) + ***Image viewer*** + ***Media player***
 
 > *Remember to install [recommended privacy/security add-ons by Privacy Guides](https://www.privacyguides.org/browsers/#addons)*
 >
@@ -173,7 +177,8 @@ The lists have been sorted by most recommended to the least.
 ### 📝 Text editor
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
-|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI`|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best `TUI` text editor if it's more popular|
+|||||||
+|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI`|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best `TUI` text editor if it's more popular|
 |[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a lot of epic `GUI`](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
 |[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a shitty `GUI`](https://vimhelp.org/gui.txt.html)|Light|Easy|[*Neovim > Vim*](https://neovim.io/doc/user/nvim.html#nvim-from-vim)|
 |[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI` and a shitty `TUI`|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
@@ -217,7 +222,7 @@ The lists have been sorted by most recommended to the least.
 
 |Name|Description|
 |-|-|
-|[![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh)|Basically  [Python](https://www.python.org) (yes, the real interactive [Python](https://www.python.org)) with better shell integration, what make this (IMHO) better than Powershell is because [Python](https://www.python.org) is already a popular alternative to BASH in shell scripting and Xonsh come with [many interactive features](https://xon.sh/contents.html#comparison) which Powershell lacking|
+|[![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh) 1|Basically  [Python](https://www.python.org) (yes, the real interactive [Python](https://www.python.org)) with better shell integration, what make this (IMHO) better than Powershell is because [Python](https://www.python.org) is already a popular alternative to BASH in shell scripting and Xonsh come with [many interactive features](https://xon.sh/contents.html#comparison) which Powershell lacking|
 |[![Elvish](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|This shell is like if Powershell's modern language features are combined with FISH's interactive features, it's built-in menu system is extremely powerful, it can become a tab completion selector, command/directory history searcher and even a files manager|
 |[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)|It's the most popular non-`POSIX` shell, it's lived up to its name as a "friendly interactive shell" because it have many interactive features without requiring extensive configuration|
 |[![Powershell](https://img.shields.io/badge/powershell%20-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=FFFFFF)](https://github.com/powershell/powershell)|Is it a shell with modern language features? Nah! More like a [C#](https://docs.microsoft.com/en-us/dotnet/csharp) variant with shell syntax, although [it's consistent and well design](http://xahlee.info/comp/why_i_love_powershell.html), it bundle with [`.NET`](https://dotnet.microsoft.com) integration bloatedness (which doesn't mean anything on Linux) and doesn't offer many interactive features compare to other shell|
