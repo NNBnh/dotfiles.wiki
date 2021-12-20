@@ -7,10 +7,10 @@
 ```
 
 Workspaces:
-1. Chats, email, music player.
-1. Terminals 1.
-1. Terminals 2.
-1. Web browser.
+1. Chats, email.
+1. Terminals.
+1. Text editor.
+1. Document.
 1. Gaming.
 1. Game engine.
 1. Image editor.
