@@ -9,8 +9,8 @@
 Workspaces:
 1. Chats, email.
 1. Terminals.
-1. Text editor.
-1. Document.
+1. Text editors.
+1. Documents.
 1. Gaming.
 1. Game engine.
 1. Image editor.
