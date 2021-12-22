@@ -34,7 +34,7 @@ hackerman HACK [EFFECTS]
 |Name|Hack|Package|Alternative packages|Description|
 |-|-|-|-|-|
 |Matrix|`M\|matrix`|[`unimatrix`](https://github.com/will8211/unimatrix)|[`cmatrix`](https://github.com/abishekvashok/cmatrix)|Mimic the famous scene from "The Matrix"|
-|System monitor|`I\|info\|system`|[`htop`](https://htop.dev),...|[`glances`](https://nicolargo.github.io/glances), [`gotop`](https://github.com/xxxserxxx/gotop)|Info, table, number ...|
+|System monitor|`I\|info\|system`|[`htop`](https://htop.dev)|[`glances`](https://nicolargo.github.io/glances), [`gotop`](https://github.com/xxxserxxx/gotop),...|Info, table, number ...|
 |[Rick roll](https://github.com/keroserene/rickrollrc)|`R\|run\|rick`|[`curl`](https://curl.haxx.se),[`bash`](https://www.gnu.org/software/bash)|[`wget`](https://www.gnu.org/software/wget)|[Rick roll](https://github.com/keroserene/rickrollrc) play in terminal >:)|
 |Sneakers|`S\|sneakers`|[`nms`](https://github.com/bartobri/no-more-secrets)||Mimic the famous scene from "Sneakers"|
 |Map|`A\|map`|[`telnet`](https://en.wikipedia.org/wiki/Telnet)||View world map with [MapSCII](https://github.com/rastapasta/mapscii)|
