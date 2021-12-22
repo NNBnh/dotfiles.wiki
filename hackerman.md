@@ -28,7 +28,7 @@ hackerman HACK [EFFECTS]
 |Currency rate|`r\|rate`|`rate.sx/btc`|Cryptocurrency exchange rate (Bitcoin)|
 |Weather|`w\|weather`|`wttr.in`|[Weather forecast](https://github.com/chubin/wttr.in)|
 |Weather|`2\|weather2`|`V2.wttr.in`|[Weather forecast 2](https://github.com/chubin/wttr.in#data-rich-output-format-v2)|
-|Attack|`a\|attack`|`http://bit.ly/10hA8iC` or `https://raw.githubusercontent.com/keroserene/rickrollrc/master/roll.sh`|Print the [Rick roll](https://github.com/keroserene/rickrollrc) command to copy|
+|Attack|`a\|attack`|`http://bit.ly/10hA8iC`|Print the [Rick roll](https://github.com/keroserene/rickrollrc) command to copy|
 
 ### 🖥️ Advance
 |Name|Hack|Package|Alternative packages|Description|
