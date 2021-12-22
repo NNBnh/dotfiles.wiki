@@ -1,5 +1,5 @@
 # [🏠 Home](https://github.com/NNBnh/dots/wiki)
-- [🖼️ **Gallery**](https://github.com/NNBnh/dots/discussions/7)
+- [🖼️ **Gallery**](https://github.com/NNBnh/dots/releases)
 - [🤔 **WH.I.CH**](which)
 - [🙏 **FAQ**](https://github.com/NNBnh/dots/discussions/2)
 
