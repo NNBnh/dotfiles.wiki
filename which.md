@@ -264,6 +264,12 @@ Similar to media player, the browser can view local images acceptable.
 |[![FFmpeg](https://img.shields.io/badge/ffmpeg%20-%23007808.svg?style=for-the-badge&logo=ffmpeg&logoColor=FFFFFF)](https://ffmpeg.org)|Can manipulate image/video/audio and convert between them. Although for image it isn't as advance as ImageMagick, it can do anything that i need|
 |[![ImageMagick](https://img.shields.io/badge/imagemagick%20-%23253994.svg?style=for-the-badge&logo=reverbnation&logoColor=FFFFFF)](https://imagemagick.org)|Can only manipulate image :(|
 
+> 📢 **Honorable Mention**:
+>
+> |Name|Description|
+> |-|-|
+> |[![Autotyler](https://img.shields.io/badge/autotyler%20-%23FFFFFF.svg?style=for-the-badge)](https://wareya.github.io/webtyler)|An autotile conversion tool for turning small/incomplete autotile tilesets into complete, fleshed-out ones|
+
 ### 📥 Download tool
 Because now i move from writing shell script to [Python](https://www.python.org), i use [requests](https://pypi.org/project/requests) and don't often need a download tool. But when i do, i would use:
 
