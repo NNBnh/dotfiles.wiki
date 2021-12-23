@@ -107,9 +107,10 @@ The lists have been sorted by most recommended to the least.
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Yes|Yes|Light|Meh|ST beat URXVT in almost every category|
 
 ### 📁 Files manager
+_#TODO_ [](https://github.com/NNBnh/dots/wiki/files-manager)
+
 |Name|UI|Weight|Description|
 |-|-|-|-|
-|[![CLI](https://img.shields.io/badge/cli%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://xahlee.info/linux/linux_common_commands.html) 1|`CLI`|Minimalism|Just using the `CLI` (command-line interfaces), `cd`/`ls` around might be clumsy at first but if you can get over it, `CLI` is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times|
 |[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|`TUI`|Light|Very customizable and follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
 |[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|`GUI` (Cinnamon)|Less meh|It has everything a backup files manager should have|
 |[![XPLR](https://img.shields.io/badge/xplr%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/sayanarijit/xplr)|`TUI`|Light|Although it's UI kind of overwhelming, it's extremely hackable and integrate well with other `cli` tools|
