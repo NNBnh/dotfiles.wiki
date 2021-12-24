@@ -107,7 +107,9 @@ The lists have been sorted by most recommended to the least.
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Yes|Yes|Light|Meh|ST beat URXVT in almost every category|
 
 ### 📁 Files manager
-_#TODO_ [](https://github.com/NNBnh/dots/wiki/files-manager)
+I no longer use a dedicated files manager,
+I instead have a more minimal approach for files management through my shell (learn more on [this article](https://github.com/NNBnh/dots/wiki/files-manager)).
+But here is my ranking anyway:
 
 |Name|UI|Weight|Description|
 |-|-|-|-|
@@ -178,7 +180,7 @@ Similar to media player, the browser can view local images acceptable.
 ### 📝 Text editor
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
-|||||||
+|[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI`|Minimalism|Very easy|Have the best default, its ideology is very similar to Kakoune but it have a way better design. Also Helix have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features)|
 |[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI`|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best `TUI` text editor if it's more popular|
 |[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a lot of epic `GUI`](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
 |[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`TUI` and [a shitty `GUI`](https://vimhelp.org/gui.txt.html)|Light|Easy|[*Neovim > Vim*](https://neovim.io/doc/user/nvim.html#nvim-from-vim)|
@@ -325,9 +327,3 @@ I don't need a color schemes manager anymore. I realize that:
 |-|-|
 |[![FIGlet](https://img.shields.io/badge/figlet%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](http://www.figlet.org) 1|Minimalistic and available everywhere|
 |[![TOilet](https://img.shields.io/badge/toilet%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/cacalabs/toilet)|Have a lot of bloat features, like color filter that can easily be replaced with [Lolcat](https://github.com/busyloop/lolcat) to follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)|
-
-### 🈯 Matrix
-|Name|Description|
-|-|-|
-|[![Unimatrix](https://img.shields.io/badge/unimatrix%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/will8211/unimatrix)|Very cool and customizable, the only drawback is that it's not widely available|
-|[![Cmatrix](https://img.shields.io/badge/cmatrix%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/abishekvashok/cmatrix)|It's available everywhere, that all...|
