@@ -43,15 +43,23 @@ The lists have been sorted by most recommended to the least.
 |[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|`*NIX`, stable, expensive|Limit|Have the best default *out of the box* experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker or you are an Apple fan|
 
 ### 🏞️ Desktop environment
+Desktop environment are bloat and I now only use windows manager.
+Using just windows manager is hard and take time to config and get used to,
+other than that a windows manager can give you endless customizability freedom to build your lightning fast workflow.
+
+<details>
+<summary>My old ranking</summary>
+
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
-|[![WM Only](https://img.shields.io/badge/wm_only%20-%23000000.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/Window_manager) 1|Minimalism|Most advance|Using just windows manager is hard and take time to config and get used to, other than that a windows manager can give you endless customizability freedom to build your lightning fast workflow|
 |[![KDE Plasma](https://img.shields.io/badge/kde%20-%231D99F3.svg?style=for-the-badge&logo=kde&logoColor=FFFFFF)](https://www.kde.org/plasma-desktop)|Normal|Semi advance|A [KDE](https://develop.kde.org/products/frameworks) base desktop environment, this is the most advanced and easy to customize desktop environment, it's perfect for new Linux user that looking to customizability because it can be rice to how ever you desire|
 |[![Gnome](https://img.shields.io/badge/gnome%20-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](www.gnome.org)|Normal|Normal|A [GTK](https://www.gtk.org) base desktop environment, it's very polished and consistent in design but it's very restrictive in terms of customization and you have to commit to it's workflow|
 |[![Pantheon](https://img.shields.io/badge/pantheon%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io)|Normal|Meh|An [Mac OS](https://www.apple.com/macos) looking desktop environment, it's very well designed|
 |[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect|
 |[![LXDE](https://img.shields.io/badge/lxde%20-%23ED4933.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://www.lxde.org)|Very light|Advance|LXDE embodies the traditional [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability, recommend to use as a backup desktop environment along side your window manager|
 |[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org)|Light|Advance|Like LXDE, XFCE embodies the traditional [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), it is actually slower than KDE so it's not recommend to use it over KDE but could also be used as a backup desktop environment along side your window manager|
+
+</details>
 
 ### 🪟 Windows manager
 > *The less widgets (bar, menu) the windows manager have, the lighter and better it is*
@@ -109,7 +117,9 @@ The lists have been sorted by most recommended to the least.
 ### 📁 Files manager
 I no longer use a dedicated files manager,
 I instead have a more minimal approach for files management through my shell (learn more on [this article](https://github.com/NNBnh/dots/wiki/files-manager)).
-But here is my ranking anyway:
+
+<details>
+<summary>My old ranking</summary>
 
 |Name|UI|Weight|Description|
 |-|-|-|-|
@@ -129,16 +139,26 @@ But here is my ranking anyway:
 > |-|-|-|-|
 > |[![Files](https://img.shields.io/badge/files%20-%23FFFFFF.svg?style=for-the-badge&logo=windows&logoColor=333333)](https://github.com/files-community/Files)|`GUI`|Meh|"An enthusiast take on what a modern file explorer should be", it's only run on Windows but it's a good alternative to *file explorer*|
 
+</details>
+
 ### 🎞️ Media player
 I realized that the browser can play media pretty well, it's fit for my need, I no longer need a dedicated media player.
+
+<details>
+<summary>My old ranking</summary>
 
 |Name|Weight|Description|
 |-|-|-|
 |[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io)|Light|It's play music and video, that is all i need|
 |[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)|Bloat|Customizable and have a lot of features but the default clutter|
 
+</details>
+
 ### 🖼️ Image viewer
 Similar to media player, the browser can view local images acceptable.
+
+<details>
+<summary>My old ranking</summary>
 
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
@@ -153,6 +173,8 @@ Similar to media player, the browser can view local images acceptable.
 > |Name|Weight|Customizable|Description|
 > |-|-|-|-|
 > |[![Image Glass](https://img.shields.io/badge/image_glass%20-%233C58AD.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://imageglass.org)|Meh|Advance|It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat|
+
+</details>
 
 ### 🌏 Web browser
 ***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com)) + ***Image viewer*** + ***Media player***
@@ -188,7 +210,7 @@ Similar to media player, the browser can view local images acceptable.
 |[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|`GUI`|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
 |[![VScode](https://img.shields.io/badge/vscode%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://code.visualstudio.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|`GUI`|Bloat|Advance|[*VScodium > VScode*](https://vscodium.com/#why)|
 |[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|`GUI`|Meh|Semi advance|Booting up a bit slow, more customizable (but harder) than VScode and VScodium|
-|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|`GUI`|Meh|Meh|Booting up very fast, (often pop up asking you to buy license but yuo can use it forever, just like Winrar)|
+|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|`GUI`|Meh|Meh|Booting up very fast, (often pop up asking you to buy license but you can use it forever, just like Winrar)|
 |[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|`GUI`|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
 
 ### 🖌️ Image editor
@@ -241,7 +263,6 @@ Similar to media player, the browser can view local images acceptable.
 > *For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells).*
 
 ### 📜 Scripting language
-
 |Name|Description|
 |-|-|
 |[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org) 1|Popular, easy and fun to write but a bit slow. Although it isn't as portable as shell script, it's still pre install on many big OS or come with many popular software. It's a great alternative to shell script|
@@ -253,7 +274,9 @@ Similar to media player, the browser can view local images acceptable.
 ### ❇️ Terminal multiplexers / session management
 I no longer found a terminal multiplexers or session management useful so i don't use any,
 I just use a [job control](http://xahlee.info/linux/linux_job_control.html) provided by the command shell.
-But here is my ranking anyway:
+
+<details>
+<summary>My old ranking</summary>
 
 |Name|Weight|Description|
 |-|-|-|
@@ -263,6 +286,8 @@ But here is my ranking anyway:
 |[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
 |[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
 |[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For n00b|
+
+</details>
 
 ### ✂️ Media manipulation
 |Name|Description|
@@ -288,13 +313,18 @@ Because now i move from writing shell script to [Python](https://www.python.org)
 > *Also take a look at [Awesome console services](https://github.com/chubin/awesome-console-services) for a curated list of awesome console services.*
 
 ### 🧲 Selector
-I no longer found a selector useful so i don't use any, but here is my ranking anyway:
+I no longer found a selector useful so i don't use any.
+
+<details>
+<summary>My old ranking</summary>
 
 |Name|Description|
 |-|-|
 |[![FZF](https://img.shields.io/badge/fzf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/junegunn/fzf)|Extremely customizable|
 |[![Skim](https://img.shields.io/badge/skim%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/lotabout/skim)|Not as customizable as FZF, [it's exclusive feature](https://github.com/lotabout/skim#differences-to-fzf) isn't useful enough to use it over FZF|
 |[![FZY](https://img.shields.io/badge/fzy%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/jhawthorn/fzy)|Super fast and minimalistic, other than that it have nothing|
+
+</details>
 
 ### 📊 System monitor
 |Name|Description|
@@ -315,12 +345,17 @@ I don't need a color schemes manager anymore. I realize that:
   - `TUI` applications configured to utilize the terminal default colors therefore adapt automatically when the terminal change colors.
 2. The only two things that I want to manage their appearance are the terminal and the windows manager. Which I want a lot of control not just over their color but also font, opacity... That writing my own script to manage would be a way better approach.
 
+<details>
+<summary>My old ranking</summary>
+
 |Name|Description|
 |-|-|
 |[![Flavours](https://img.shields.io/badge/flavours%20-%233681AB.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/misterio77/flavours)|A manager/builder for [Base16](http://www.chriskempson.com/projects/base16): the biggest color scheme ecosystem, but can only set 8 terminal's colors|
 |[![Wpgtk](https://img.shields.io/badge/wpgtk%20-%23EF5350.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/deviantfero/wpgtk)|Pywal with some more feature and can set 16 terminal's colors|
 |[![Pywal](https://img.shields.io/badge/pywal%20-%23F1F1F1.svg?style=for-the-badge&logo=python&logoColor=333333)](https://github.com/dylanaraps/pywal)|A pretty good schemes manager has supported [a decent amount of software](https://github.com/dylanaraps/pywal/wiki/Customization#table-of-contents), but can only set 8 terminal's colors|
 |[![BUI](https://img.shields.io/badge/bui%20-%23F7CA88.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://github.com/superb-ui/bui)|It's was created for my personal uses, at that point i thought that config with environment variables would be a good idea... It's not, please don't use this, it's very janky|
+
+</details>
 
 ### 🏳️ Text banner generator
 |Name|Description|
