@@ -179,7 +179,7 @@ Similar to media player, the browser can view local images acceptable.
 ### 🌏 Web browser
 ***Web browser*** + ***Document viewer*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com)) + ***Image viewer*** + ***Media player***
 
-> *Remember to install [recommended privacy/security add-ons by Privacy Guides](https://www.privacyguides.org/browsers/#addons)*
+> *Remember to install [recommended privacy/security add-ons by Privacy Guides](https://www.privacyguides.org/browsers/#additional-resources)*
 >
 > *Also take a look at* [`/wg/ - /stpg/`](https://stpg.tk) *to create your own startpages*
 
@@ -187,7 +187,7 @@ Similar to media player, the browser can view local images acceptable.
 |-|-|-|-|-|-|
 |[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium) 1|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"|
 |[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Meh](https://www.privacyguides.org/browsers)|Good|*UnGoogle Chromium > Brave*|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacytools.io/browsers)|Meh|It's the only not chromium based browser on this list, took some time to configure. After that, Firefox is nearly perfect (the user experience it's a bit janky and it create `~/.mozilla/` junk)|
+|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, took some time to configure. After that, Firefox is nearly perfect (the user experience it's a bit janky and it create `~/.mozilla/` junk)|
 |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing|
 |[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome|
 
