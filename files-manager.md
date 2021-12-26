@@ -4,7 +4,8 @@ Just using the `CLI` (command-line interfaces), `cd`/`ls` around might be clumsy
 
 items = files or directories.
 
-- Enter a directory location and see it's content.
-- Create new items.
-- Copy/cut/link/delete items.
-- Extract and archive items.
+1. Enter a directory location and see it's content.
+2. Searching for items.
+3. Create new items.
+4. Copy/cut/link/delete items.
+5. Extract and archive items.
