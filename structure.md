@@ -1,8 +1,8 @@
 `#TODO`
 
 Workspaces:
-1. Information (web browser, documents).
-1. Terminals.
-1. Graphic editor.
-1. Game engine.
-1. Other (mostly games).
+1. Terminal
+1. Browser
+1. Graphic editor
+1. Game engine
+1. Other
