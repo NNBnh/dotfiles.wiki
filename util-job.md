@@ -1,6 +1,6 @@
 <h1 align="center">CLI utilitie's jobs</h1>
 <p align="center"><q>Do One Thing and Do It Well</q></p>
-<p align="center"><img src=""></p>
+<p align="center"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/282/toolbox_1f9f0.png"></p>
 
 ## 💡 About
 
