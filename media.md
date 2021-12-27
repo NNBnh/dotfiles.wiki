@@ -72,7 +72,7 @@ Examples:
 1. I remember saw a drawing with `#white_background` of `#professor_shinonome` holding a `#stuffed_shark`:
   - Search it using that 3 tags on Gelbooru and [find it](https://gelbooru.com/index.php?page=post&s=list&tags=white_background+professor_shinonome+stuffed_shark).
 2. I remember listen to a [SiIvaGunner](https://www.youtube.com/c/SiIvaGunner) rip that is a mix of the Lucky Star OP with some thing IDK:
-  - Search it [Youtube](https://www.youtube.com/results?search_query=Motteke+Sailor+Fuku+SiIvaGunner) doesn't show up.
+  - [Search it on Youtube](https://www.youtube.com/results?search_query=Motteke+Sailor+Fuku+SiIvaGunner) doesn't show up.
   - But it can be found on the SiIvaGunner Wiki at [List of rips referencing media](https://siivagunner.fandom.com/wiki/List_of_rips_referencing_media#Lucky_Star).
   > _It's ["DRAGONLADY (JP Version) - maimai GreeN PLUS"](https://www.youtube.com/watch?v=cE0ygHXv9Ik)._
 
