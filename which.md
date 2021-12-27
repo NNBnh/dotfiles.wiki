@@ -44,6 +44,14 @@ The lists have been sorted by most recommended to the least.
 |[![Windows](https://img.shields.io/badge/windows_9%20-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://www.microsoft.com/en-gb/software-download/windows10) 2|Evil|Very bloat|Legacy, games|Limit|Windows 10 with [windows 10 Debloater](https://github.com/sycnex/windows10debloater). As an OS ricer and a dev, Windows has a lot of limitations, hard to customize, most `CLI` tool isn't as good and easy to use as it is with `*NIX` even with [`wsl`](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux). Still handy to have in some cases|
 |[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|`*NIX`, stable, expensive|Limit|Have the best default _out of the box_ experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker or you are an Apple fan|
 
+> _If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434):_
+>
+> ```sh
+> sudo ntfsfix /dev/sda?
+> ```
+>
+> _Where_ "`?`" _is the NTFS volume's number._
+
 ### 🏞️ Desktop environment
 
 Desktop environment are bloat and I now only use windows manager.
