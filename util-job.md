@@ -6,12 +6,6 @@
 
 This is an aggressive CLI utilitie ruleset following the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) strictly.
 
-## ⚙️ configuration
-
-Almost nothing should have it own config language:
-- If it's just hold simple values, use [TOML](https://toml.io) or [YAML](https://yaml.org) so user can generate/utilize it with their custom script.
-- If it's need scripting, create an API, library or a CLI tool so user can utilize it with their favorite programing language.
-
 ## 🧲 Redirection
 
 Your tool shouldn't have the options to read/output string from/to files.
@@ -33,6 +27,12 @@ This should be up for the user to decide what [clipboard tools](https://wiki.arc
 cb | tool
 tool | cb
 ```
+
+## ⚙️ configuration
+
+Almost nothing should have it own config language:
+- If it's just hold simple values, use [TOML](https://toml.io) or [YAML](https://yaml.org) so user can generate/utilize it with their custom script.
+- If it's need scripting, create an API, library or a CLI tool so user can utilize it with their favorite programing language.
 
 ## 📢 Highlights
 
