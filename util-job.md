@@ -23,18 +23,21 @@ tool < input.txt >> output.txt
 tool < input1.txt $(cat input2.txt) >> output.txt
 ```
 
-_#TODO_
-
-[Stegcloak](https://github.com/KuroLabs/stegcloak)
-
 ## 📋 Clipboard
 
-The same go for clipboard handling, _#TODO_
+The same go for clipboard, your tool shouldn't add more dependencies for clipboard handling.
+This should be up for the user to decide what [clipboard tools](https://wiki.archlinux.org/title/Clipboard#Tools) do they use
+(user could alias it to `cb` to make it shorter):
 
-[clipboard tools](https://wiki.archlinux.org/title/Clipboard#Tools).
+```sh
+cb | tool
+tool | cb
+```
 
 ## 📢 Highlights
 
 Consider checking out:
 
-- [Command Line Interface Guidelines](https://clig.dev)
+- [**Command Line Interface Guidelines**](https://clig.dev) by [Aanand Prasad, Ben Firshman, Carl Tashian, Eva Parish and other](https://clig.dev/#authors)
+
+<p align="right"><a href="https://stegcloak.surge.sh" title="Easter egg">🥚</a></p>
