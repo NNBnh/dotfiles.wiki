@@ -12,6 +12,29 @@ Almost nothing should have it own config language:
 - If it's just hold simple values, use [TOML](https://toml.io) or [YAML](https://yaml.org) so user can generate/utilize it with their custom script.
 - If it's need scripting, create an API, library or a CLI tool so user can utilize it with their favorite programing language.
 
-## TODO
+## 🧲 Redirection
+
+Your tool shouldn't have the options to read/output string from/to files.
+If each utilities have its own way to read/output file, the CLI will become very inconsistent.
+Leave those jobs for the shell and its consistent syntax to handle:
+
+```sh
+tool < input.txt >> output.txt
+tool < input1.txt $(cat input2.txt) >> output.txt
+```
+
+_#TODO_
 
 [Stegcloak](https://github.com/KuroLabs/stegcloak)
+
+## 📋 Clipboard
+
+The same go for clipboard handling, _#TODO_
+
+[clipboard tools](https://wiki.archlinux.org/title/Clipboard#Tools).
+
+## 📢 Highlights
+
+Consider checking out:
+
+- [Command Line Interface Guidelines](https://clig.dev)
