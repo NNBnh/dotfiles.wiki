@@ -227,7 +227,9 @@ Similar to media player, the browser can view local images acceptable.
 
 ### 🖌️ Image editor
 
-_#TODO_
+I no longer use a dedicated image editor,
+I now draw illustrator and pixel art on Blender to fit my 3D modeling workflow.
+I rarely need to manipulate image, but if I do, I will use [Photopea](https://www.photopea.com).
 
 <details>
 <summary>My old ranking</summary>
