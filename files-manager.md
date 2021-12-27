@@ -1,3 +1,9 @@
+<h1 align="center">You don't need a files manager</h1>
+<p align="center">Yeah, maybe you don't...</p>
+<p align="center"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/282/card-index-dividers_1f5c2-fe0f.png"></p>
+
+## 💡 About
+
 _#TODO_
 
 Just using the `CLI` (command-line interfaces), `cd`/`ls` around might be clumsy at first but if you can get over it, `CLI` is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times
