@@ -22,5 +22,4 @@
 - [Custom terminal](https://github.com/NNBnh/superb-st)
 - [Custom font](https://github.com/NNBnh/bmono)
 - [Custom color scheme](https://github.com/NNBnh/da-one)
-- [Wallpaper collections](https://github.com/NNBnh/wallpapers)
 - [ANSI art collections](https://github.com/NNBnh/ansi)
