@@ -17,9 +17,3 @@
 - [Windows manager Utopia](wm)
   - [Windows manager's jobs](wm-job)
   - [Windows's title](title)
-
-## 📦 Resources
-- [Custom terminal](https://github.com/NNBnh/superb-st)
-- [Custom font](https://github.com/NNBnh/bmono)
-- [Custom color scheme](https://github.com/NNBnh/da-one)
-- [ANSI art collections](https://github.com/NNBnh/ansi)
