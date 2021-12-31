@@ -14,14 +14,13 @@ Here is all of files managers uses that I could think of:
 
 1. Enter a directory location.
 2. See a directory's content.
-3. Open files with the right application.
-4. Drag and drop items to different applications.
-5. Searching for items.
-6. Create new items.
-7. Copy, cut, link, delete and rename items.
-8. Extract and archive items.
-9. Check free and used spaces.
-10. Open terminal in current directory.
+3. Drag and drop items to different applications.
+4. Searching for items.
+5. Create new items.
+6. Copy, cut, link, delete and rename items.
+7. Extract and archive items.
+8. Check free and used spaces.
+9. Open terminal in current directory.
 
 Those are all things that the terminal can do easily:
 
@@ -29,7 +28,9 @@ Those are all things that the terminal can do easily:
 
 ## 📂 Enter a directory location
 
-_#TODO_
+To enter a directory, type `cd path/to/dir`. But if your shell support [implicit directory change](https://en.wikipedia.org/wiki/Comparison_of_command_shells#Implicit_directory_change), enable it if it isn't already so you can enter a path just by typing it out.
+
+You could also utilize it with a [fuzzy picker](https://wiki.archlinux.org/title/Fzf) ([example](https://github.com/NNBnh/dots/blob/9f8139add78b159552b0ef3bab9b3e8aceaf62d6/home/.local/bin/bfm)).
 
 <br>
 
@@ -44,12 +45,6 @@ You could alias `cd` and `ls` to the same command to quickly view a directory's 
 def auto_ls(olddir, newdir, **kw):
 	ls
 ```
-
-<br>
-
-## 📄 Open files with the right application
-
-_#TODO_
 
 <br>
 
