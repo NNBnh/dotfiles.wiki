@@ -4,22 +4,26 @@
 
 ## 💡 About
 
-> ### _"A machine without a files manager is too minimal!"_
+> A machine without a files manager is too minimal!
 
-Of course everyone have their own different need and workflow. But if you have an satifice shell config and want to utilize it as much as possible. Then maybe you don't need a files manage and instead, use should your shell for files managing.
+Of course everyone have their own different need and workflow. But if you have an satifice shell config and want to utilize it as much as possible. Then maybe you don't need a files manage and instead, you should use your terminal for files managing.
 
-## 🗂️ The current state of files manager
+## 🗂️ Files manager's jobs
 
-_#TODO_
+Here is all files manager's jobs that I can think of:
 
-items = files or directories.
+> _For the sake of convenience, I will call files and directories as items._
 
 1. Enter a directory location and see it's content.
-2. Searching for items.
-3. Create new items.
-4. Copy/cut/link/delete items.
-5. Extract and archive items.
+2. Open files with the right application.
+3. Drag and drop items to different applications.
+4. Searching for items.
+5. Create new items.
+6. Copy/cut/link/delete/rename items.
+7. Extract and archive items.
+8. Check free and used spaces.
+9. Open terminal in current directory.
 
-## 📟 Terminal for all
+## 📟 Terminal for files managing
 
 Just using the command-line interfaces, `cd`/`ls` around might be clumsy at first but if you can get over it, CLI is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times
