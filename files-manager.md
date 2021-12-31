@@ -4,7 +4,9 @@
 
 ## 💡 About
 
-_#TODO_
+> ### _"A machine without a files manager is too minimal!"_
+
+Of course everyone have their own different need and workflow. But if you have an satifice shell config and want to utilize it as much as possible. Then maybe you don't need a files manage and instead, use should your shell for files managing.
 
 ## 🗂️ The current state of files manager
 
