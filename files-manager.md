@@ -8,8 +8,6 @@
 
 Of course everyone have their own different need and workflow. But if you have an satifice shell config and want to utilize it as much as possible. Then maybe you don't need a files manage and instead, you should use your terminal for files managing.
 
-## 📟 Terminal for files managing
-
 Here is all of files managers uses that I could think of:
 
 > _For the sake of convenience, I will call files and directories as items._
@@ -26,38 +24,46 @@ Here is all of files managers uses that I could think of:
 
 Those are all things that the terminal can do easily:
 
-### Enter a directory location and see it's content
+## 📂 Enter a directory location and see it's content
 
 
 
-### Open files with the right application
+## 📄 Open files with the right application
 
 
 
-### Drag and drop items to different applications
+## ✋ Drag and drop items to different applications
+
+Most programs and web apps already have a button to open a file picker, but if you really want it, check out [Dragon](https://github.com/mwh/dragon).
+
+## 🔎 Searching for items
 
 
 
-### Searching for items
+## 🆕 Create new items
+
+To create a new folder, type `mkdir -p folder_name`.
+
+> _[Alias](https://en.wikipedia.org/wiki/Alias_(command)) it in your shell as `mk`, `mkd` or `md` for easy access._
+
+To create a new file, type `touch file_name` or just open it with a text editor, it will automatically be created when you save the file.
+
+## 📠 Copy/cut/link/delete/rename items
 
 
 
-### Create new items
+## 📚 Extract and archive items
 
+Use [Patool](http://wummel.github.io/patool) or other [archiving and compression tools](https://wiki.archlinux.org/title/Archiving_and_compression).
 
+> _[Alias](https://en.wikipedia.org/wiki/Alias_(command)) it in your shell for easy access._
 
-### Copy/cut/link/delete/rename items
+## 💽 Check free and used spaces
 
+Use [`du`](https://www.man7.org/linux/man-pages/man1/du.1.html) or other [disk usage display tools](https://wiki.archlinux.org/title/List_of_applications#Disk_usage_display).
 
+> _If you want this to always visible, add it to your prompt._
 
-### Extract and archive items
-
-
-
-### Check free and used spaces
-
-Check out [`du`](https://www.man7.org/linux/man-pages/man1/du.1.html) and other [Disk usage display application](https://wiki.archlinux.org/title/List_of_applications#Disk_usage_display). If you want this to always visible, add it to your prompt.
-
-### Open terminal in current directory
+## 📟 Open terminal in current directory
 
 You already in a terminal...
