@@ -8,9 +8,9 @@
 
 Of course everyone have their own different need and workflow. But if you have an satifice shell config and want to utilize it as much as possible. Then maybe you don't need a files manage and instead, you should use your terminal for files managing.
 
-## 🗂️ Files manager's jobs
+## 📟 Terminal for files managing
 
-Here is all files manager's jobs that I can think of:
+Here is all of files managers uses that I could think of:
 
 > _For the sake of convenience, I will call files and directories as items._
 
@@ -24,6 +24,40 @@ Here is all files manager's jobs that I can think of:
 8. Check free and used spaces.
 9. Open terminal in current directory.
 
-## 📟 Terminal for files managing
+Those are all things that the terminal can do easily:
 
-Just using the command-line interfaces, `cd`/`ls` around might be clumsy at first but if you can get over it, CLI is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times
+### Enter a directory location and see it's content
+
+
+
+### Open files with the right application
+
+
+
+### Drag and drop items to different applications
+
+
+
+### Searching for items
+
+
+
+### Create new items
+
+
+
+### Copy/cut/link/delete/rename items
+
+
+
+### Extract and archive items
+
+
+
+### Check free and used spaces
+
+Check out [`du`](https://www.man7.org/linux/man-pages/man1/du.1.html) and other [Disk usage display application](https://wiki.archlinux.org/title/List_of_applications#Disk_usage_display). If you want this to always visible, add it to your prompt.
+
+### Open terminal in current directory
+
+You already in a terminal...
