@@ -85,7 +85,7 @@ s() {
     SELECTION=()
 
     for path in "$@"; do
-        SELECTION+=("$(realpath "$path")")
+        SELECTION+=("$(readlink -f "$path")")
     done
 }
 
