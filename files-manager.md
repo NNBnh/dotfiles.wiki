@@ -75,6 +75,29 @@ To create a new file, type `touch file_name` or just open it with a text editor,
 - To link items, use [`ln -s`](https://www.man7.org/linux/man-pages/man1/ln.1.html).
 - To delete items, use [`rm`](https://www.man7.org/linux/man-pages/man1/rm.1.html) or [trash-cli](https://github.com/andreafrancia/trash-cli).
 
+_#TODO_
+
+<details>
+<summary>For Xonsh</summary>
+
+```xonsh
+$SELECTION = None
+
+def set_file_select(paths):
+	$SELECTION = [os.path.abspath(path) for path in paths]
+
+aliases["s"]   = lambda args: set_file_select(args)
+
+aliases["mv"]  = lambda args: execx("mv @($SELECTION) ."   ) if not args else execx("mv "    + " ".join(args))
+aliases["cp"]  = lambda args: execx("cp -r @($SELECTION) .") if not args else execx("cp -r " + " ".join(args))
+aliases["ln"]  = lambda args: execx("ln -s @($SELECTION) .") if not args else execx("ln -s " + " ".join(args))
+aliases["hln"] = lambda args: execx("ln    @($SELECTION) .") if not args else execx("ln -s " + " ".join(args))
+```
+
+</details>
+
+If you want to bulk rename, delete and copy items check out [`edir`](https://github.com/bulletmark/edir).
+
 <br>
 
 ## 📚 Extract and archive items
