@@ -6,7 +6,9 @@
 
 _#TODO_
 
-Just using the `CLI` (command-line interfaces), `cd`/`ls` around might be clumsy at first but if you can get over it, `CLI` is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times
+## 🗂️ The current state of files manager
+
+_#TODO_
 
 items = files or directories.
 
@@ -15,3 +17,7 @@ items = files or directories.
 3. Create new items.
 4. Copy/cut/link/delete items.
 5. Extract and archive items.
+
+## 📟 Terminal for all
+
+Just using the command-line interfaces, `cd`/`ls` around might be clumsy at first but if you can get over it, CLI is the most powerful interface for file management because it can work with a large variety of command utilities and save you a ton of times
