@@ -78,7 +78,7 @@ To create a new file, type `touch file_name` or just open it with a text editor,
 If you want to select some items, `cd` to a new path, then copy/cut/link items to current directory. Add this to your shell config:
 
 <details>
-<summary>For Bash/Zsh</summary>
+<summary>For Bash</summary>
 
 ```bash
 s() {
@@ -86,6 +86,26 @@ s() {
 
     for path in "$@"; do
         SELECTION+=("$(readlink -f "$path")")
+    done
+}
+
+mv()  { if [ "$#" -eq '0' ]; then command mv    "${SELECTION[@]}" .; else command mv    "$@"; fi }
+cp()  { if [ "$#" -eq '0' ]; then command cp -r "${SELECTION[@]}" .; else command cp -r "$@"; fi }
+ln()  { if [ "$#" -eq '0' ]; then command ln -s "${SELECTION[@]}" .; else command ln -s "$@"; fi }
+hln() { if [ "$#" -eq '0' ]; then command ln    "${SELECTION[@]}" .; else command ln    "$@"; fi }
+```
+
+</details>
+
+<details>
+<summary>For Zsh</summary>
+
+```zsh
+s() {
+    SELECTION=()
+
+    for ((i = 1; i <= $#; ++i)); do
+        SELECTION+=("$(readlink -f "$argv[i]")")
     done
 }
 
@@ -137,3 +157,10 @@ Use [`du`](https://www.man7.org/linux/man-pages/man1/du.1.html) or [other disk u
 ## 📟 Open terminal in current directory
 
 You already in a terminal...
+
+<br>
+
+## 💌 Credits
+
+Special thanks to:
+- [**Kazoku**](https://github.com/K4zoku) for help me with [the selection config for Bash/Zsh](https://github.com/NNBnh/dots/wiki/files-manager#-copy-cut-link-delete-and-rename-items).
