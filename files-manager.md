@@ -103,8 +103,8 @@ hln() { if [ "$#" -eq '0' ]; then command ln    "${SELECTION[@]}" .; else comman
 ```xonsh
 $SELECTION = None
 
-def set_file_select(paths):
-	$SELECTION = [os.path.abspath(path) for path in paths]
+def set_file_select(items):
+	$SELECTION = [os.path.abspath(item) for item in items]
 
 aliases["s"]   = lambda args: set_file_select(args)
 
@@ -138,7 +138,7 @@ Use [`du`](https://www.man7.org/linux/man-pages/man1/du.1.html) or [other disk u
 
 You already in a terminal...
 
-<br>
+<br><br><br>
 
 ## 💌 Credits
 
