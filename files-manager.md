@@ -73,9 +73,18 @@ To create a new file, type `touch file_name` or just open it with a text editor,
 - To copy items, use [`cp -r`](https://www.man7.org/linux/man-pages/man1/cp.1.html).
 - To cut and rename, use [`mv`](https://www.man7.org/linux/man-pages/man1/mv.1.html) (rename file by `mv file_with_old_name file_with_new_name`).
 - To link items, use [`ln -s`](https://www.man7.org/linux/man-pages/man1/ln.1.html).
-- To delete items, use [`rm`](https://www.man7.org/linux/man-pages/man1/rm.1.html) or [trash-cli](https://github.com/andreafrancia/trash-cli).
+- To delete items, use [`rm -rf`](https://www.man7.org/linux/man-pages/man1/rm.1.html) or [trash-cli](https://github.com/andreafrancia/trash-cli).
 
-_#TODO_
+If you want to select some items, `cd` to a new path, then copy/cut/link items to current directory. Add this to your shell config:
+
+<details>
+<summary>For Bash/Zsh</summary>
+
+```bash
+#TODO
+```
+
+</details>
 
 <details>
 <summary>For Xonsh</summary>
@@ -96,7 +105,9 @@ aliases["hln"] = lambda args: execx("ln    @($SELECTION) .") if not args else ex
 
 </details>
 
-If you want to bulk rename, delete and copy items check out [`edir`](https://github.com/bulletmark/edir).
+Now you can mark items as _selected_ by `s item1 item2 ...`, `cd` to a new path then simply type `cp`, `mv` or `ln` with no arguments, it will do the jobs. Of course you can still use those commands normally.
+
+Also check out [`edir`](https://github.com/bulletmark/edir) if you want to bulk rename, delete and copy items.
 
 <br>
 
