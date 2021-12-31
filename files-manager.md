@@ -81,7 +81,18 @@ If you want to select some items, `cd` to a new path, then copy/cut/link items t
 <summary>For Bash/Zsh</summary>
 
 ```bash
-#TODO
+s() {
+    SELECTION=()
+
+    for path in "$@"; do
+        SELECTION+=("$(realpath "$path")")
+    done
+}
+
+mv()  { if [ "$#" -eq '0' ]; then command mv    "${SELECTION[@]}" .; else command mv    "$@"; fi }
+cp()  { if [ "$#" -eq '0' ]; then command cp -r "${SELECTION[@]}" .; else command cp -r "$@"; fi }
+ln()  { if [ "$#" -eq '0' ]; then command ln -s "${SELECTION[@]}" .; else command ln -s "$@"; fi }
+hln() { if [ "$#" -eq '0' ]; then command ln    "${SELECTION[@]}" .; else command ln    "$@"; fi }
 ```
 
 </details>
