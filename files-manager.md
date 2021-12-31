@@ -22,7 +22,7 @@ Here is all of files managers uses that I could think of:
 8. Check free and used spaces.
 9. Open terminal in current directory.
 
-Those are all things that the terminal can do easily:
+Those are all things that the terminal can easily do:
 
 <br>
 
@@ -70,7 +70,10 @@ To create a new file, type `touch file_name` or just open it with a text editor,
 
 ## 📠 Copy, cut, link, delete and rename items
 
-_#TODO_
+- To copy items, use [`cp -r`](https://www.man7.org/linux/man-pages/man1/cp.1.html).
+- To cut and rename, use [`mv`](https://www.man7.org/linux/man-pages/man1/mv.1.html) (rename file by `mv file_with_old_name file_with_new_name`).
+- To link items, use [`ln -s`](https://www.man7.org/linux/man-pages/man1/ln.1.html).
+- To delete items, use [`rm`](https://www.man7.org/linux/man-pages/man1/rm.1.html) or [trash-cli](https://github.com/andreafrancia/trash-cli).
 
 <br>
 
