@@ -12,29 +12,44 @@ Here is all of files managers uses that I could think of:
 
 > _For the sake of convenience, I will call files and directories as items._
 
-1. Enter a directory location and see it's content.
-2. Open files with the right application.
-3. Drag and drop items to different applications.
-4. Searching for items.
-5. Create new items.
-6. Copy, cut, link, delete and rename items.
-7. Extract and archive items.
-8. Check free and used spaces.
-9. Open terminal in current directory.
+1. Enter a directory location.
+2. See a directory's content.
+3. Open files with the right application.
+4. Drag and drop items to different applications.
+5. Searching for items.
+6. Create new items.
+7. Copy, cut, link, delete and rename items.
+8. Extract and archive items.
+9. Check free and used spaces.
+10. Open terminal in current directory.
 
 Those are all things that the terminal can do easily:
 
 <br>
 
-## 📂 Enter a directory location and see it's content
+## 📂 Enter a directory location
 
-.
+_#TODO_
+
+<br>
+
+## 👀 See a directory's content
+
+Use [`ls`](https://www.man7.org/linux/man-pages/man1/ls.1.html) or [other alternatives](https://wiki.archlinux.org/title/Core_utilities#ls_alternatives). Alias it in your shell as `.` for easy access.
+
+You could alias `cd` and `ls` to the same command to quickly view a directory's contents. But if your shell have a hook/event system, it's best to set it automatically `ls` every time you change your directory. Here is an example for [Xonsh](https://xon.sh):
+
+```xonsh
+@events.on_chdir
+def auto_ls(olddir, newdir, **kw):
+	ls
+```
 
 <br>
 
 ## 📄 Open files with the right application
 
-.
+_#TODO_
 
 <br>
 
@@ -46,13 +61,13 @@ Most programs and web apps already have a button to open a file picker, but if y
 
 ## 🔎 Searching for items
 
-Use [`find`](https://www.man7.org/linux/man-pages/man1/find.1.html) or [other alternatives](https://wiki.archlinux.org/title/Core_utilities#find_alternatives). Then you could also utilize it with a [fuzzy picker](https://wiki.archlinux.org/title/Fzf). [Alias](https://en.wikipedia.org/wiki/Alias_(command)) it in your shell as `f` for easy access.
+Use [`find`](https://www.man7.org/linux/man-pages/man1/find.1.html) or [other alternatives](https://wiki.archlinux.org/title/Core_utilities#find_alternatives). Then you could also utilize it with a [fuzzy picker](https://wiki.archlinux.org/title/Fzf). Alias it in your shell as `f` for easy access.
 
 <br>
 
 ## 🆕 Create new items
 
-To create a new folder, type `mkdir -p folder_name`. [Alias](https://en.wikipedia.org/wiki/Alias_(command)) it in your shell as `mk`, `mkd` or `md` for easy access.
+To create a new directory, type `mkdir -p dir_name`. Alias it in your shell as `mk`, `mkd` or `md` for easy access.
 
 To create a new file, type `touch file_name` or just open it with a text editor, it will automatically be created when you save the file.
 
@@ -60,13 +75,13 @@ To create a new file, type `touch file_name` or just open it with a text editor,
 
 ## 📠 Copy, cut, link, delete and rename items
 
-.
+_#TODO_
 
 <br>
 
 ## 📚 Extract and archive items
 
-Use [Patool](http://wummel.github.io/patool) or [other archiving and compression tools](https://wiki.archlinux.org/title/Archiving_and_compression). [Alias](https://en.wikipedia.org/wiki/Alias_(command)) it in your shell for easy access.
+Use [Patool](http://wummel.github.io/patool) or [other archiving and compression tools](https://wiki.archlinux.org/title/Archiving_and_compression). Alias it in your shell for easy access.
 
 <br>
 
