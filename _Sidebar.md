@@ -11,9 +11,8 @@
 - [README with Me](readme)
 
 ## 📐 Design principles
-- [Command-line shell](cli)
-  - [CLI utilitie's jobs](util-job)
-  - [You don't need a files manager](files-manager)
+- [You don't need a files manager](files-manager)
+- [CLI utilitie's jobs](util-job)
+- [Windows manager's jobs](wm-job)
 - [Windows manager Utopia](wm)
-  - [Windows manager's jobs](wm-job)
-  - [Windows's title](title)
+- [Windows's title](title)
