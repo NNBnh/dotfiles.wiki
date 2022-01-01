@@ -101,6 +101,8 @@ hln() { if [ "$#" -eq '0' ]; then command ln    "${SELECTION[@]}" .; else comman
 <summary>For Xonsh</summary>
 
 ```xonsh
+import os
+
 $SELECTION = None
 
 def set_file_select(items):
