@@ -12,7 +12,7 @@
 - [Network](https://wiki.archlinux.org/title/Network_configuration)
 - [Bluetooth](https://wiki.archlinux.org/title/Bluetooth)
 
-### Devices
+## Devices
 
 - [Sound](https://alsa.opensrc.org/Amixer)
 - [Keyboard](https://wiki.archlinux.org/title/Category:Keyboard_configuration)
@@ -20,6 +20,4 @@
 - [Touchpad](https://wiki.archlinux.org/title/Touchpad_Synaptics)
 - [Tablet](https://wiki.archlinux.org/title/Wacom_tablet)
 - [Touchscreen](https://wiki.archlinux.org/title/Touchscreen)
-- Display:
-  - [For X11](https://wiki.archlinux.org/title/Xrandr)
-  - [For Wayland](https://github.com/natpen/awesome-wayland#display-configuration)
+- [Display](https://wiki.archlinux.org/title/Xrandr) ([for Wayland](https://github.com/natpen/awesome-wayland#display-configuration))
