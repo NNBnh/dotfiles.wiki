@@ -314,16 +314,18 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 ### ➡️ Shell prompt
 
-_#TODO_
+I realized that I don't need a bloat prompt, most of the information it's show are unnecessary or something I comfortable writing a quick command to check if I want.
+- All I want out of a prompt is to display the current working directory, which I can easily achieve in my shell config.
+- My shell have an event hook that print out the exit code of the program if it's not 0.
 
 <details>
 <summary>My old ranking</summary>
 
 |Name|Shell|Description|
 |-|-|-|
-|[![Starship](https://img.shields.io/badge/starship%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/romkatv/powerlevel10k)|Cross shell|Written in Rust so it's lightning fast, Also [pretty customizable](https://github.com/starship/starship/discussions/1107)|
+|[![Starship](https://img.shields.io/badge/starship%20-%23DD0B78.svg?style=for-the-badge&logo=starship&logoColor=FFFFFF)](https://github.com/romkatv/powerlevel10k)|Cross shell|Written in Rust so it's lightning fast, also [pretty customizable](https://github.com/starship/starship/discussions/1107)|
 |[![Spaceship](https://img.shields.io/badge/spaceship%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://spaceship-prompt.sh)|Zsh|Not as great as Starship|
-|[![Powerlevel10k](https://img.shields.io/badge/powerlevel10k%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://starship.rs)|Zsh|Bloat, take some time to config|
+|[![Powerlevel10k](https://img.shields.io/badge/powerlevel10k%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://starship.rs)|Zsh|Bloat, take some time to config|
 
 </details>
 
