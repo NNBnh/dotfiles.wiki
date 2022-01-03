@@ -85,6 +85,17 @@ other than that a windows manager can give you endless customizability freedom t
 |[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [`GUI`](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|User friendly, it's window decoration isn't as good as other|
 |[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic list|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile DWM yourself to config which it's suck more, just use Awesome WM which it's _secretly_ a fork of DWM|
 
+### ➖ Bar
+
+_#TODO_
+
+<details>
+<summary>My old ranking</summary>
+
+
+
+</details>
+
 ### 🔤 Font
 
 |Name|Aesthetic|Ligatures|Description|
@@ -301,10 +312,34 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 ## 🧰 Utilities
 
+### ➡️ Shell prompt
+
+_#TODO_
+
+<details>
+<summary>My old ranking</summary>
+
+</details>
+
+### ℹ️ Sysfetch
+
+I have realized that I didn't actually need a dedicated tool to get my system information. I only need it to show flex my rice on Reddit, so I just write a new fetch script and `cat` it when taking screenshot for my rice.
+
+<details>
+<summary>My old ranking</summary>
+
+|Name|Description|
+|-|-|
+|[![Bfetch](https://img.shields.io/badge/bfetch%20-%23FFC387.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://github.com/NNBnh/bfetch)|This is just a framework to display your own sysfetch script, a bit slow|
+|[![Neofetch](https://img.shields.io/badge/neofetch%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/neofetch)|Bloat but have everything that you need to fetch out of your system|
+|[![Pfetch](https://img.shields.io/badge/pfetch%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/pfetch)|Lighter and Faster than Neofetch but with less feature|
+
+</details>
+
 ### ❇️ Terminal multiplexers / session management
 
 I no longer found a terminal multiplexers or session management useful so i don't use any,
-I just use a [job control](http://xahlee.info/linux/linux_job_control.html) provided by the command shell.
+I just use a [job control](http://xahlee.info/linux/linux_job_control.html) provided by the command shell or just open another terminal if I'm on a WM.
 
 <details>
 <summary>My old ranking</summary>
