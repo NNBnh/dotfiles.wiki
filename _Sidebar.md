@@ -4,7 +4,8 @@
 - [🙏 **FAQ**](https://github.com/NNBnh/dots/discussions/2)
 
 ## 📰 Blogs
-- [Spring cleaning your `$HOME`](spring-cleaning)
+- [Setting from CLI](setting)
+- [Spring cleaning your `~`](spring-cleaning)
 - [Minimal media management](media)
 - [Build your own font](font)
 - [Become a Hackerman](hackerman)
