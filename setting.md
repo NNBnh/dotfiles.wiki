@@ -1,4 +1,12 @@
-## System
+<h1 align="center">Setting from CLI</h1>
+<p align="center"><q>Finally I can ditch the DE</q></p>
+<p align="center"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/282/gear_2699-fe0f.png"></p>
+
+## 💡 About
+
+
+
+## 🖥️ System
 
 - [Users](https://wiki.archlinux.org/title/Users_and_groups)
 - [Time](https://wiki.archlinux.org/title/System_time)
@@ -6,13 +14,13 @@
 - [Power](https://wiki.archlinux.org/title/Power_management)
 - [Partition](https://wiki.archlinux.org/title/Partitioning)
 
-## Connect
+## 📶 Connect
 
 - [Wifi](https://wiki.archlinux.org/title/Network_configuration/Wireless)
 - [Network](https://wiki.archlinux.org/title/Network_configuration)
 - [Bluetooth](https://wiki.archlinux.org/title/Bluetooth)
 
-## Devices
+## 🖱️ Devices
 
 - [Sound](https://alsa.opensrc.org/Amixer)
 - [Keyboard](https://wiki.archlinux.org/title/Category:Keyboard_configuration)
