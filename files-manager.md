@@ -110,10 +110,10 @@ def set_file_select(items):
 
 aliases["s"]   = lambda args: set_file_select(args)
 
-aliases["mv"]  = lambda args: execx("mv @($SELECTION) ."   ) if not args else execx("mv "    + " ".join(args))
-aliases["cp"]  = lambda args: execx("cp -r @($SELECTION) .") if not args else execx("cp -r " + " ".join(args))
-aliases["ln"]  = lambda args: execx("ln -s @($SELECTION) .") if not args else execx("ln -s " + " ".join(args))
-aliases["hln"] = lambda args: execx("ln    @($SELECTION) .") if not args else execx("ln -s " + " ".join(args))
+aliases["mv"]  = lambda args: execx("mv    @($SELECTION) .") if not args else execx(" ".join(["mv"]    + args))
+aliases["cp"]  = lambda args: execx("cp -r @($SELECTION) .") if not args else execx(" ".join(["cp -r"] + args))
+aliases["ln"]  = lambda args: execx("ln -s @($SELECTION) .") if not args else execx(" ".join(["ln -s"] + args))
+aliases["hln"] = lambda args: execx("ln    @($SELECTION) .") if not args else execx(" ".join(["ln"]    + args))
 ```
 
 </details>
