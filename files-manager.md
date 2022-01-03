@@ -6,7 +6,7 @@
 
 > A machine without a files manager is too minimal!
 
-Of course everyone have their own different need and workflow. But if you have an satifice shell config and want to utilize it as much as possible. Then maybe you don't need a files manage and instead, you should use your terminal for files managing.
+Of course everyone have their own different need and workflow. But if you have an satifice shell config and want to utilize it as much as possible. Then maybe you don't need a files manage and instead, you should use your terminal for files managing. This guide will not only teach you how to managing files but also do it optimally.
 
 Here is all of files managers uses that I could think of:
 
