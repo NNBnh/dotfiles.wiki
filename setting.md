@@ -4,7 +4,7 @@
 
 ## 💡 About
 
-
+This is just a small list of guides on system configuration from the command line instead of the bloated config app that come with the desktop environment.
 
 ## 🖥️ System
 
