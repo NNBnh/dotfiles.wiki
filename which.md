@@ -319,7 +319,15 @@ _#TODO_
 <details>
 <summary>My old ranking</summary>
 
+|Name|Shell|Description|
+|-|-|-|
+|[![Starship](https://img.shields.io/badge/starship%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/romkatv/powerlevel10k)|Cross shell|Written in Rust so it's lightning fast, Also [pretty customizable](https://github.com/starship/starship/discussions/1107)|
+|[![Spaceship](https://img.shields.io/badge/spaceship%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://spaceship-prompt.sh)|Zsh|Not as great as Starship|
+|[![Powerlevel10k](https://img.shields.io/badge/powerlevel10k%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://starship.rs)|Zsh|Bloat, take some time to config|
+
 </details>
+
+> _If you looking for a way to write your own prompt with language other than the shell you are using, check out [DIYship](https://github.com/info-mono/diyship)._
 
 ### ℹ️ Sysfetch
 
@@ -335,6 +343,8 @@ I have realized that I didn't actually need a dedicated tool to get my system in
 |[![Pfetch](https://img.shields.io/badge/pfetch%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/pfetch)|Lighter and Faster than Neofetch but with less feature|
 
 </details>
+
+> _Check out [r/sysfetch](https://www.reddit.com/r/sysfetch) for more awesome system information tool._
 
 ### ❇️ Terminal multiplexers / session management
 
