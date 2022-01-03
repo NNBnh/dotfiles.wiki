@@ -120,6 +120,11 @@ aliases["hln"] = lambda args: execx("ln    @($SELECTION) .") if not args else ex
 
 Now you can mark items as _selected_ by `s item1 item2 ...`, `cd` to a new path then simply type `cp`, `mv` or `ln` with no arguments, it will do the jobs. Of course you can still use those commands normally.
 
+> Some more ideas:
+> - **Clipboard:** Set string of items to clipboard when selected to use in other terminal or GUI apps.
+> - **Register:** you can operate in any specific register (also cross shell).
+> - **Smart cut:** after cutting the file to a new path, the file's new path will be automatically copied for future operation.
+
 Also check out [`edir`](https://github.com/bulletmark/edir) if you want to bulk rename, delete and copy items.
 
 <br>
