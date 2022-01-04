@@ -28,4 +28,4 @@ This is just a small list of guides on system configuration from the command lin
 - [Touchpad](https://wiki.archlinux.org/title/Touchpad_Synaptics)
 - [Tablet](https://wiki.archlinux.org/title/Wacom_tablet)
 - [Touchscreen](https://wiki.archlinux.org/title/Touchscreen)
-- [Display](https://wiki.archlinux.org/title/Xrandr) ([for Wayland](https://github.com/natpen/awesome-wayland#display-configuration))
+- [Display](https://wiki.archlinux.org/title/Xrandr) ([for Wayland](https://sr.ht/~emersion/wlr-randr))
