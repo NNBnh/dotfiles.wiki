@@ -87,7 +87,10 @@ other than that a windows manager can give you endless customizability freedom t
 
 ### ➖ Bar
 
-_#TODO_
+All I used to need a bar to show me time, list all workspace with windows and mark the current workspace. But now I can ditch it because don't need any of this any more:
+- I have a clock at my desk and I wear a watch if I go outside.
+- I have designed my workflow so that I only need very few workspace, each bind to a own set of application so I know exactly what workspace I'm in just by looking at the screen.
+- Almost all workspaces are alway have windows so there is not much need to list activated workspace.
 
 <details>
 <summary>My old ranking</summary>
