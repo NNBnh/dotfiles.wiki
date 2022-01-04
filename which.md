@@ -92,7 +92,13 @@ _#TODO_
 <details>
 <summary>My old ranking</summary>
 
-
+|Name|Description|
+|-|-|
+|[![Terminal](https://img.shields.io/badge/terminal%20-%23000000.svg?style=for-the-badge&logo=windows-terminal&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty/kittens/panel/?highlight=panel#command-line-interface)|In theory, you could do some WM magic to create a 1 line height terminal as a bar then create a script that loop continuously to fetch information, or use [Kitty terminal](https://sw.kovidgoyal.net/kitty/kittens/panel/?highlight=panel#command-line-interface)|
+|[![Lemonbar](https://img.shields.io/badge/lemonbar%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/LemonBoy/bar)|Most lightweight bar, no function built-in, you write and theme your bar with just a script|
+|[![Waybar](https://img.shields.io/badge/waybar%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://github.com/Alexays/Waybar)|It's use css to style so the customizability are endless|
+|[![Polybar](https://img.shields.io/badge/polybar%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://polybar.github.io)|Very customizable but not as good as Waybar|
+|[![Tint2](https://img.shields.io/badge/tint2%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://wiki.archlinux.org/title/Tint2)|Although it's a bit limit, it's very easy to config, maybe that it's all you need|
 
 </details>
 
