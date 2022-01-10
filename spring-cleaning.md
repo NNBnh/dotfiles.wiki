@@ -4,12 +4,19 @@
 <p align="center">Artwork by <a href="https://www.pixiv.net/en/users/3605217">いのふとん</a></p>
 
 ## 💡 About
+
 > This is the ultimate test of **minimalism**.
 
 After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA)'s video [Spring Cleaning your Home! (~/, That is...)](https://youtu.be/yy8RoDSdhIQ), i decided to clean up my ugly messy `$HOME` that have over 50 items.
 
+> *Update:*
+> - *My dotfiles have go through a lot of change and so as my home directory. My shell config nowaday doesn't even do anything to clean the home dir anymore because most of the program I use are either respect the home dir by default or just dump stuff on the home dir with no way to change it.*
+> - *At the end of this post I show that my home dir have 0 junks, that is on mid 2021 where I use Void Linux. And to be honest, I cheated a little bit by having a script that auto delete junk from the home dir. But nowadays I still can keep my home dir under 15 items.*
+
 ## 🚀 Setup
+
 ### 📁 File structure
+
 This is the file structure that we desire:
 
 ```console
@@ -22,25 +29,24 @@ This is the file structure that we desire:
 │
 ├─ c/         # Dotfiles ("c" stand for "config")
 ├─ d/         # Documents
-├─ i/         # Images (and videos)
-├─ m/         # Musics
+├─ m/         # Medias (Images, videos and Musics)
 └─ t/         # Test, clone git repo, download files...
 ```
 
 ### 🏷️ Naming
 Naming common access directories shooter with no capital letter make it easier to type, you don't have to hold <kbd>Shift</kbd> at the start of press <kbd>Tab</kbd> to quickly extend it with your pinky:
 
-| Old                        | Keypress | New | Keypress |
-| -------------------------- | -------- | --- | -------- |
-| `Dotfiles`                 | 9        | `c` | 1        |
-| `Documents`                | 10       | `d` | 1        |
-| `Images`, `Videos`         | 7        | `i` | 1        |
-| `Musics`                   | 7        | `m` | 1        |
-| `Desktop`, `Downloads` ... | 8        | `t` | 1        |
+| Old                          | Keypress | New | Keypress |
+| ---------------------------- | -------- | --- | -------- |
+| `Dotfiles`                   | 9        | `c` | 1        |
+| `Documents`                  | 10       | `d` | 1        |
+| `Images`, `Videos`, `Musics` | 7        | `m` | 1        |
+| `Desktop`, `Downloads` ...   | 8~       | `t` | 1        |
 
 > *Yes, holding <kbd>Shift</kbd> is count as a keypress.*
 
 ### 🗂️ XDG base directory
+
 From [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html):
 
 > Various specifications specify files and file formats. This specification defines where these files should be looked for by defining one or more base directories relative to which files should be located.
@@ -95,6 +101,7 @@ This method involves around export environment variables with a separate file [`
   ```
 
 ### 🚮 Remove junks
+
 Final remove those junks that got left behind:
 
 ```sh
@@ -123,13 +130,13 @@ mv --interactive $HOME/Templates $HOME/t
 ```
 
 ## 🎉 Result
+
 This is what my `$HOME` directory structure look like:
 
 ```console
-~/ # 9 directories (5 used, 3 XDG, 0 junk)
+~/ # 7 directories (4 used, 3 XDG, 0 junk)
 ├─ c/
 ├─ d/
-├─ i/
 ├─ m/
 ├─ t/
 │
@@ -139,6 +146,7 @@ This is what my `$HOME` directory structure look like:
 ```
 
 ## 💌 Credits
+
 Special thanks to:
 - [XDG Base Directory](https://wiki.archlinux.org/index.php/XDG_Base_Directory) and [XDG user directories](https://wiki.archlinux.org/index.php/XDG_user_directories) from [Arch Linux wiki](https://wiki.archlinux.org)
 - [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html) by Waldo Bastian, Ryan Lortie and Lennart Poettering
