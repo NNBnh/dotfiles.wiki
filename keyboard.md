@@ -15,25 +15,26 @@ I also like to have my keyboard split with thumb cluster for maximal ergonomics,
 <p align="center"><img src="https://user-images.githubusercontent.com/43980777/148711090-5c3b2941-39ad-4430-8cd5-ffcfca5e1d5e.png"></p>
 <p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/9753776b4fbc6e9f7c534c40b880d062">Keyboard layout editor file</a>
 
-_#TODO_
+### 🔡 Default layer
 
-Default layer:
-- All characters _#TODO_
-- Thumb cluster:
+All character and symbol keys are available on the default layer, this is important for programer who use those key frequently. The minus and equal keys group are [used very frequently](http://xahlee.info/comp/computer_language_char_distribution.html) therefore they deserve to be on the thumb cluster, and speaking of thumb cluster:
   - All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury").
   - Two Space keys on both side to improve accessibility for drawing with tablet, gaming or for left-hand users.
   - Backspace and Delete keys are placed symmetrically on both side, make it easy to delete back and fore.
   - Escape and Enter are also here, But the Tab key is not so user could Alt-Tab without moving their hand out of the home row.
-- Other _#TODO_
 
-Function layer:
-- F1-12 _#TODO_.
-- Number _#TODO_.
-- Arrow keys, PGUP and PGDN _#TODO_.
-- Other function keys_#TODO_.
-- _#TODO_.
+_#TODO_
 
-Layer _#TODO_.
+### 🔣 Function layer
+
+The function layer design are extremely simple and easy to remember:
+- F1-12 all lined up on the bottom row.
+- All number keys are on the left hand spread in two row instead of the 3 row numpad design so the fingers don't have to often reach to the bottom row unnaturally.
+- Arrow keys are inverted T shape + PGUP/DN on the right hand similar to [Thinkpad's Arrow and PGUP/DN keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
+
+### *️⃣ Super keys
+
+_#TODO_
 
 ## 💻 Workflow
 
