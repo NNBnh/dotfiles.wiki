@@ -17,24 +17,33 @@ I also like to have my keyboard split with thumb cluster for maximal ergonomics,
 
 ### 🔡 Default layer
 
-All character and symbol keys are available on the default layer, this is important for programer who use those key frequently. The minus and equal keys group are [used very frequently](http://xahlee.info/comp/computer_language_char_distribution.html) therefore they deserve to be on the thumb cluster, and speaking of thumb cluster:
-  - All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury").
-  - Two Space keys on both side to improve accessibility for drawing with tablet, gaming or for left-hand users.
-  - Backspace and Delete keys are placed symmetrically on both side, make it easy to delete back and fore.
-  - Escape and Enter are also here, But the Tab key is not so user could Alt-Tab without moving their hand out of the home row.
+All character and symbol keys are available on the default layer, this is important for programer who use those key frequently.<br>
+The <kbd>-</kbd>, <kbd>=</kbd> keys group are [used very frequently](http://xahlee.info/comp/computer_language_char_distribution.html) therefore they deserve to be on the thumb cluster.
 
-_#TODO_
+Speaking of thumb cluster:
+  - All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury").
+  - Two <kbd>Space</kbd> keys on both side to improve accessibility for drawing with tablet, gaming or for left-hand users.
+  - <kbd>Backspace</kbd> and </kbd>Delete</kbd> keys are placed symmetrically on both side, make it easy to delete back and fore.
+  - </kbd>Escape</kbd> and <kbd>Enter</kbd> are also here, But the <kbd>Tab</kbd> key is not so user could <kbd>Alt</kbd>+<kbd>Tab</kbd> without moving their hand out of the home row.
+
+The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
+- By default they are `volume_mute`, `volume_up` and `volume_down`.
+- When holding <kbd>Ctrl</kbd>, they are `microphone_mute`, `microphone_up` and `microphone_down`.
+- When holding <kbd>Shift</kbd>, they are `lock_screen`, `brightness_up` and `brightness_down`.
 
 ### 🔣 Function layer
 
 The function layer design are extremely simple and easy to remember:
-- F1-12 all lined up on the bottom row.
+- <kbd>F1</kbd>-<kbd>F12</kbd> all lined up on the bottom row.
 - All number keys are on the left hand spread in two row instead of the 3 row numpad design so the fingers don't have to often reach to the bottom row unnaturally.
-- Arrow keys are inverted T shape + PGUP/DN on the right hand similar to [Thinkpad's Arrow and PGUP/DN keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
+- Arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and PGUP/DN keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
 
 ### *️⃣ Super keys
 
-_#TODO_
+The <kbd>Super</kbd> key (<kbd>Win</kbd> on Windows or <kbd>⌘ Cmd</kbd> on MacOS) on the left corner behave normally (like a backup key) but the main <kbd>Super</kbd> on thumb cluster behave following these rules:
+- _#TODO_.
+- _#TODO_.
+- _#TODO_.
 
 ## 💻 Workflow
 
