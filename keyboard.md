@@ -12,7 +12,7 @@ I like to have a tiny/30%~ keyboard because I prefer my finger to stay comfy on 
 
 I also like to have my keyboard split with thumb cluster for maximal ergonomics, there is nothing more fitting that the [6x3+6 Dactyl-ManuForm keyboard](https://dactyl.siskam.link/manuform):
 
-<p align="center"><img src="https://user-images.githubusercontent.com/43980777/148711090-5c3b2941-39ad-4430-8cd5-ffcfca5e1d5e.png"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/43980777/148745690-cc53e93c-8375-441f-9416-62c71012b894.png"></p>
 <p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/9753776b4fbc6e9f7c534c40b880d062">Keyboard layout editor file</a>
 
 ### 🔡 Default layer
@@ -24,7 +24,7 @@ Speaking of thumb cluster:
   - All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury").
   - Two <kbd>Space</kbd> keys on both side to improve accessibility for drawing with tablet, gaming or for left-hand users.
   - <kbd>Backspace</kbd> and </kbd>Delete</kbd> keys are placed symmetrically on both side, make it easy to delete back and fore.
-  - </kbd>Escape</kbd> and <kbd>Enter</kbd> are also here, But the <kbd>Tab</kbd> key is not so user could <kbd>Alt</kbd>+<kbd>Tab</kbd> without moving their hand out of the home row.
+  - </kbd>Escape</kbd> and <kbd>Enter</kbd> are also here, But the <kbd>Tab</kbd> key is not so user could <kbd>Alt</kbd> + <kbd>Tab</kbd> without moving their hand out of the home row.
 
 The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 - By default they are `volume_mute`, `volume_up` and `volume_down`.
@@ -33,21 +33,20 @@ The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 
 ### 🔣 Function layer
 
+The <kbd>FN</kbd> key behave following these rules:
+- If the user hold down it, they can access the function layer and combine it with any Mod keys they want.
+- If the user tap it, it will send a <kbd>Menu</kbd> key (I will explain it later _#TODO_).
+
+> *If you just using some normal desktop environment, alternatively _#TODO_.*
+
 The function layer design are extremely simple and easy to remember:
-- <kbd>F1</kbd>-<kbd>F12</kbd> all lined up on the bottom row.
+- <kbd>F1</kbd> - <kbd>F12</kbd> all lined up on the bottom row.
 - All number keys are on the left hand spread in two row instead of the 3 row numpad design so the fingers don't have to often reach to the bottom row unnaturally.
 - Arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and PGUP/DN keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
 
-### *️⃣ Super keys
-
-The <kbd>Super</kbd> key (<kbd>Win</kbd> on Windows or <kbd>⌘ Cmd</kbd> on MacOS) on the left corner behave normally (like a backup key) but the main <kbd>Super</kbd> on thumb cluster behave following these rules:
-- _#TODO_.
-- _#TODO_.
-- _#TODO_.
-
 ## 💻 Workflow
 
-_#TODO_
+_#TODO_.
 
 ## 💌 Credits
 
