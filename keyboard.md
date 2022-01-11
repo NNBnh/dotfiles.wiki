@@ -42,11 +42,15 @@ The <kbd>FN</kbd> key behave following these rules:
 The function layer design are extremely simple and easy to remember:
 - <kbd>F1</kbd> - <kbd>F12</kbd> all lined up on the bottom row.
 - All number keys are on the left hand spread in two row instead of the 3 row numpad design so the fingers don't have to often reach to the bottom row unnaturally.
-- Arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and PGUP/DN keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
+- Arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and <kbd>PGUP</kbd>, <kbd>PGDN</kbd> keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
 
 ## 💻 Workflow
 
-_#TODO_.
+_#TODO_
+
+### 🖱️ Pointer device
+
+_#TODO_
 
 ## 💌 Credits
 
