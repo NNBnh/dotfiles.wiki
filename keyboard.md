@@ -10,7 +10,7 @@ This is a quick tour on my keyboard design, pointer method and WM workflow.
 
 I like to have a tiny/30%~ keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2 layers on this design, the default layer and one simple function layer.
 
-I also like to have my keyboard split with thumb cluster for maximal ergonomics, there is nothing more fitting that the [4x5 Dactyl-ManuForm keyboard](https://config.qmk.fm/#/handwired/dactyl_manuform/4x6/LAYOUT):
+I also like to have my keyboard split with thumb cluster for maximal ergonomics, there is nothing more fitting that the [4x6 Dactyl-ManuForm keyboard](https://config.qmk.fm/#/handwired/dactyl_manuform/4x6/LAYOUT):
 
 <p align="center"><img src="https://user-images.githubusercontent.com/43980777/148745690-cc53e93c-8375-441f-9416-62c71012b894.png"></p>
 <p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/9753776b4fbc6e9f7c534c40b880d062">Keyboard layout editor file</a>
@@ -50,7 +50,12 @@ _#TODO_
 
 ### 🖱️ Pointer device
 
-_#TODO_
+I have switch from using mouse to tablet and now I'm mainly using touchpad because it's very ergonomic. Having a touchpad right under my keyboard is super convenient, no need for [link hints](https://lydell.github.io/LinkHints). I can move my two thumbs on the touchpad to quickly navigate while still maintain my hands on the typing position. And it's not slow at all, I can easily navigate the web at 9/10 the speed of using mouse without moving my hand far to the right.
+
+Current uses:
+- Touchpad for regular uses.
+- Tablet for drawing or when in heavy uses.
+- Mouse only plugged in for gaming.
 
 ## 💌 Credits
 
