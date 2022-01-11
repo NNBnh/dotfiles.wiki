@@ -67,6 +67,11 @@ other than that a windows manager can give you endless customizability freedom t
 
 ### 🪟 Windows manager
 
+> _#TODO (This section is currently under construction)._
+
+<details>
+<summary>My old ranking</summary>
+
 > _The less widgets (bar, menu) the windows manager have, the lighter and better it is._
 >
 > _(this has been explained in [Windows manager's jobs](https://github.com/NNBnh/dots/wiki/wm-job))._
@@ -84,6 +89,8 @@ other than that a windows manager can give you endless customizability freedom t
 |[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://en.wikipedia.org/wiki/Init)|Openbox but a bit more advance|
 |[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|User friendly, it's window decoration isn't as good as other|
 |[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic list|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile DWM yourself to config which it's suck more, just use Awesome WM which it's _secretly_ a fork of DWM|
+
+</details>
 
 ### ➖ Bar
 
@@ -122,8 +129,9 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 |Name|Temperature|Description|
 |-|-|-|
 |[![Da One](https://img.shields.io/badge/da_one%20-%235890F8.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://github.com/NNBnh/da-one) !|Both|The color scheme that i design, it's have [all the features that you and me are looking for](https://github.com/NNBnh/da-one#-features)|
-|[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Both|The Base16 Default Schemes made by [Chris Kempson](https://github.com/chriskempson) (the author that previously made [Tomorrow color scheme](https://github.com/chriskempson/tomorrow-theme)), a surprisingly good color scheme, a great blend between Gruvbox (harmony) and One (vibrant)|
 |[![One](https://img.shields.io/badge/one%20-%2361AFF0.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://github.com/atom/atom/tree/master/packages/one-dark-syntax)|Cool|Originally came from [Atom](https://atom.io), the color vibrant like neon lights|
+|[![Ayu](https://img.shields.io/badge/ayu%20-%2339BAE6.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://github.com/ayu-theme/ayu-colors)|Cool|A great blend between Gruvbox (harmony) and One (vibrant)|
+|[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Both|The Base16 Default Schemes made by [Chris Kempson](https://github.com/chriskempson) (the author that previously made [Tomorrow color scheme](https://github.com/chriskempson/tomorrow-theme)), a surprisingly good color scheme, also a great blend between harmony and vibrant|
 |[![Nord](https://img.shields.io/badge/nord%20-%235E81AC.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://www.nordtheme.com)|Cool|Made by [Arctic Ice Studio](https://github.com/arcticicestudio): "An arctic, north-bluish color palette. Created for the clean and uncluttered design pattern to achieve a optimal focus and readability for code syntax highlighting and UI components." It's like Gruvbox if it's a cool color schemes|
 |[![Gruvbox](https://img.shields.io/badge/gruvbox%20-%233C3836.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://github.com/morhetz/gruvbox)|Warm|Made by [Pavel Pertsev](https://github.com/morhetz): "Designed as a bright theme with pastel 'retro groove' colors and light/dark mode switching in the way of solarized. The main focus when developing Gruvbox is to keep colors easily distinguishable, contrast enough and still pleasant for the eyes."|
 |[![Material](https://img.shields.io/badge/material%20-%2389DDFF.svg?style=for-the-badge&logo=visual-studio-code&logoColor=333333)](https://material-theme.site)|Both|made by [Mattia Astorino](https://github.com/equinusocio), it was created using [Material Design](https://design.google), it's look very marketable, the hue are too bright for my own taste|
