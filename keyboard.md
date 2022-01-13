@@ -28,14 +28,13 @@ Speaking of thumb cluster:
 
 The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 - By default they are `volume_mute`, `volume_up` and `volume_down`.
-- When holding <kbd>Ctrl</kbd>, they are `microphone_mute`, `microphone_up` and `microphone_down`.
-- When holding <kbd>Shift</kbd>, they are `lock_screen`, `brightness_up` and `brightness_down`.
+- When holding <kbd>Shift</kbd>, they are `microphone_mute`, `brightness_up` and `brightness_down`.
 
 ### 🔣 Function layer
 
 The <kbd>FN</kbd> key behave following these rules:
 - If the user hold down it, they can access the function layer and combine it with any Mod keys they want.
-- If the user tap it, it will send a <kbd>Menu</kbd> key (I will explain it later _#TODO_).
+- If the user tap it, it will send a <kbd>Super</kbd> + <kbd>Enter</kbd> keys (I will explain it later _#TODO_).
 
 > *If you just using some normal desktop environment, alternatively you can set it so user can tap to enable <kbd>Super</kbd> for one keypress (combinable with other Mod keys).*
 
