@@ -34,7 +34,7 @@ The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 
 The <kbd>FN</kbd> key behave following these rules:
 - If the user hold down it, they can access the function layer and combine it with any Mod keys they want.
-- If the user tap it, it will send a <kbd>Super</kbd> + <kbd>Enter</kbd> keys (I will explain it later _#TODO_).
+- If the user tap it, it will send a <kbd>Super</kbd> + <kbd>Enter</kbd> keys (I will explain it later).
 
 > *If you just using some normal desktop environment, alternatively you can set it so user can tap to enable <kbd>Super</kbd> for one keypress (combinable with other Mod keys).*
 
@@ -49,7 +49,7 @@ _#TODO_
 
 ### 🖱️ Pointer device
 
-I have switch from using mouse to tablet and now I'm mainly using touchpad because it's very ergonomic. Having a touchpad right under my keyboard is super convenient, no need for [link hints](https://lydell.github.io/LinkHints). I can move my two thumbs on the touchpad to quickly navigate while still maintain my hands on the typing position. And it's not slow at all, I can easily navigate the web at 9/10 the speed of using mouse without moving my hand far to the right.
+I have switch from using mouse to tablet and now I'm mainly using touchpad because it's very ergonomic. Having a touchpad right under my keyboard is super convenient. No need for [link hints](https://lydell.github.io/LinkHints), I can move my two thumbs on the touchpad to quickly navigate while still maintain my hands on the typing position. And it's not slow at all, I can easily navigate the web at 9/10 the speed of using mouse without moving my hand far to the right.
 
 Current uses:
 - Touchpad for regular uses.
