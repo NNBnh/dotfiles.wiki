@@ -51,7 +51,7 @@ _#TODO_
 
 I have switch from using mouse to tablet and now I'm mainly using touchpad because it's very ergonomic. Having a touchpad right under my keyboard is super convenient. No need for [link hints](https://lydell.github.io/LinkHints), I can move my two thumbs on the touchpad to quickly navigate while still maintain my hands on the typing position. And it's not slow at all, I can easily navigate the web at 9/10 the speed of using mouse without moving my hand far to the right.
 
-Current uses:
+Current use cases:
 - Touchpad for regular uses.
 - Tablet for drawing or when in heavy uses.
 - Mouse only plugged in for gaming.
