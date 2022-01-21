@@ -67,7 +67,17 @@ other than that a windows manager can give you endless customizability freedom t
 
 ### 🪟 Windows manager
 
-> _#TODO (This section is currently under construction)._
+I used to use an advanced tiling wm but after I read [this post](http://xahlee.info/linux/why_tiling_window_manager_sucks.html), I switching to using a floating wm. When I first reading the post, I hate it, I think this is stupid, he just using the wrong way... But then I realize that my workflow rarely need tiling windows in a complex way to begin with:
+- When I'm using GUI app with my mouse, I alway full screen the apps. The most complex tiling that I ever done is tiling the text editor and the document side to side, and even then I rarely rarely do so.
+- When using the terminal or text editor, I just want to look at the focus window.
+- Tiling 3-4 windows on the screen make everything cramped, the only advantage of this is to easily interact things between windows with a mouse which contradict with my keyboard workflow.
+
+|Name|Description|
+|-|-|
+|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23333333.svg?style=for-the-badge&logo=freecodecamp&logoColor=FFFFFF)](https://wayfire.org) !|A simple Wayland compositor, it's have everything I need plus some extra fun plugins|
+|[![BerryWM](https://img.shields.io/badge/berrywm%20-%237253ED.svg?style=for-the-badge&logo=raspberry-pi&logoColor=FFFFFF)](https://berrywm.org)|It's very minimal in both size and design. But it's a bit janky and unstable currently|
+|[![NoWM](https://img.shields.io/badge/nowm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/K4zoku/nowm)|managing windows from TTY, it is too little!|
+|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Bloat... but pretty stable|
 
 <details>
 <summary>My old ranking</summary>
@@ -96,8 +106,7 @@ other than that a windows manager can give you endless customizability freedom t
 
 All I used to need a bar to show me time, list all workspace with windows and mark the current workspace. But now I can ditch it because don't need any of this any more:
 - I have a clock at my desk and I wear a watch if I go outside.
-- I have designed my workflow so that I only need very few workspace, each bind to a own set of application so I know exactly what workspace I'm in just by looking at the screen.
-- Almost all workspaces are alway have windows so there is not much need to list activated workspace.
+- I switch my workflow to only use a single workspace now.
 
 <details>
 <summary>My old ranking</summary>
