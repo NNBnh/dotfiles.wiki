@@ -8,7 +8,7 @@ I am a fan of the hacker religion, my *p01iTIc4l st4Ndp0INt* is very similar to 
 
 > It’s less about technology for me, and more about religion (on hacking).
 
-This is a tour through my [*Hackerman* script](https://github.com/NNBnh/dots/blob/a8c7061229ae264fdfc310ed34cadb9f09b8ef16/extra/scripts/hackerman)
+This is a tour through my [old *Hackerman* script](https://github.com/NNBnh/dots/blob/a8c7061229ae264fdfc310ed34cadb9f09b8ef16/extra/scripts/hackerman)
 
 ## ⌨️ Usage
 
@@ -98,7 +98,6 @@ hackerman HACK [EFFECTS]
 > [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 >
 > A curated list of awesome console services (reachable via HTTP, HTTPS and other network protocols).
-> Structured data of the list (kept in sync) is in [structured.yaml](structured.yaml).
 
 - [LOLcat](https://github.com/busyloop/lolcat):
 
