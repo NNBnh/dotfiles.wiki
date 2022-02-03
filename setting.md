@@ -16,9 +16,9 @@ This is just a small list of guides on system configuration from the command lin
 
 ## 📶 Connect
 
-- [Wifi](https://wiki.archlinux.org/title/Network_configuration/Wireless)
+- [Wifi](https://wiki.archlinux.org/title/Network_configuration/Wireless) <sup>(<code>nmcli</code>/<code>nmtui</code>)</sup>
 - [Network](https://wiki.archlinux.org/title/Network_configuration)
-- [Bluetooth](https://wiki.archlinux.org/title/Bluetooth)
+- [Bluetooth](https://wiki.archlinux.org/title/Bluetooth) [*](https://wiki.archlinux.org/title/Bluetooth#Pairing)
 
 ## 🖱️ Devices
 
