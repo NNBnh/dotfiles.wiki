@@ -11,7 +11,7 @@ After watching the video of  [Luke Smith](https://www.youtube.com/channel/UC2eYF
 
 > *Update:*
 > - *My dotfiles have go through a lot of change and so as my home directory. My shell config nowaday doesn't even do anything to clean the home dir anymore because most of the program I use are either respect the home dir by default or just dump stuff on the home dir with no way to change it.*
-> - *At the end of this post I show that my home dir have 0 junks, that is on mid 2021 where I use Void Linux. And to be honest, I cheated a little bit by having a script that auto delete junk from the home dir. But nowadays I still can keep my home dir under 15 items.*
+> - *At the end of this post I show that my home dir have 0 junks, that is on mid 2021 where I use Void Linux. And to be honest, I cheated a little bit by having a script that auto delete junk from the home dir. But nowadays I still can keep my home dir under 20 items.*
 
 ## 🚀 Setup
 
