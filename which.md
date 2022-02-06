@@ -74,8 +74,8 @@ I used to use an advanced tiling wm but after I read [this post](http://xahlee.i
 
 |Name|Description|
 |-|-|
-|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23333333.svg?style=for-the-badge&logo=freecodecamp&logoColor=FFFFFF)](https://wayfire.org) !|A simple Wayland compositor, it's have everything I need plus some extra fun plugins|
-|[![BerryWM](https://img.shields.io/badge/berrywm%20-%237253ED.svg?style=for-the-badge&logo=raspberry-pi&logoColor=FFFFFF)](https://berrywm.org)|It's very minimal in both size and design. But it's a bit janky and unstable currently|
+|[![Berry](https://img.shields.io/badge/berry%20-%237253ED.svg?style=for-the-badge&logo=raspberry-pi&logoColor=FFFFFF)](https://berrywm.org) !|The most minimal WM in both size and design|
+|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23333333.svg?style=for-the-badge&logo=freecodecamp&logoColor=FFFFFF)](https://wayfire.org)|A simple Wayland compositor but still bloat|
 |[![NoWM](https://img.shields.io/badge/nowm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/K4zoku/nowm)|managing windows from TTY, it is too little!|
 |[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Bloat... but pretty stable|
 
@@ -441,7 +441,7 @@ I no longer found a selector useful so i don't use any.
 |[![PS](https://img.shields.io/badge/ps%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://en.wikipedia.org/wiki/Ps_(Unix)) !|Builtin to almost all `*NIX` system, it follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy)|
 |[![Procs](https://img.shields.io/badge/procs%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/dalance/procs)|A replacement for `ps` written in [Rust](https://www.rust-lang.org), lighter than most other options but still pretty bloat compared to the real real `ps`|
 |[![Glances](https://img.shields.io/badge/glances%20-%2359D16C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://nicolargo.github.io/glances)|Have the most functionality|
-|[![Btop++](https://img.shields.io/badge/bpytop++%20-%23FF0000.svg?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF)](https://github.com/aristocratos/btop)|Style and _Hackerman_ looking but a bit clutter|
+|[![Btop++](https://img.shields.io/badge/btop++%20-%23FF0000.svg?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF)](https://github.com/aristocratos/btop)|Style and _Hackerman_ looking but a bit clutter|
 |[![Gotop](https://img.shields.io/badge/gotop%20-%23C1392B.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/xxxserxxx/gotop)|Clean and _gamer_ looking|
 |[![Htop](https://img.shields.io/badge/htop%20-%2330B0C0.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://htop.dev)|Meh, Glances is better|
 
