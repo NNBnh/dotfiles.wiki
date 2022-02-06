@@ -10,6 +10,9 @@ Window's title is the most underrated aspect of a desktop when in fact it's very
 
 ...
 
+> *Update:*
+> - *My dotfiles have go through a lot of change and so as my thought on window's title, other than accessibility for mouse usage I don't find window's title to be that useful anymore and no longer using it.*
+
 But what is the best way to display window's title, let's take a look at some method.
 
 ## ℹ️ Clarify
