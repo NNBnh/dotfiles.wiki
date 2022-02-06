@@ -36,7 +36,7 @@ You could also utilize it with a [fuzzy picker](https://wiki.archlinux.org/title
 
 ## 👀 See a directory's content
 
-Use [`ls`](https://www.man7.org/linux/man-pages/man1/ls.1.html) or [other alternatives](https://wiki.archlinux.org/title/Core_utilities#ls_alternatives). Alias it in your shell as `.` for easy access.
+Use [`ls`](https://www.man7.org/linux/man-pages/man1/ls.1.html) or [other alternatives](https://wiki.archlinux.org/title/Core_utilities#ls_alternatives). Alias it in your shell as `l` for easy access.
 
 You could alias `cd` and `ls` to the same command to quickly view a directory's contents. But if your shell have a hook/event system, it's best to set it automatically `ls` every time you change your directory. Here is an example for [Xonsh](https://xon.sh):
 
