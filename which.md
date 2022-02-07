@@ -119,6 +119,12 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 |[![Polybar](https://img.shields.io/badge/polybar%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://polybar.github.io)|Very customizable but not as good as Waybar|
 |[![Tint2](https://img.shields.io/badge/tint2%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://wiki.archlinux.org/title/Tint2)|Although it's a bit limit, it's very easy to config, maybe that it's all you need|
 
+> 📢 **Honorable Mention**:
+>
+> |Name|Description|
+> |-|-|
+> |[![Winbar](https://img.shields.io/badge/winbar%20-%23333333.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://github.com/jmanc3/winbar)|If you miss Windows taskbar, give this a try|
+
 </details>
 
 ### 🔤 Font
@@ -156,6 +162,7 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 |Name|[Ligatures](https://en.wikipedia.org/wiki/Ligature_(writing))|Graphics rendering|Weight|Customizable|Description|
 |-|-|-|-|-|-|
 |[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty) !|Yes|[Best](https://sw.kovidgoyal.net/kitty/graphics-protocol.html)|Bloat|Easy|It has everything i need but also has a lot of bloated features that conflict with a terminal multiplexer or other tool|
+|[![WezTerm](https://img.shields.io/badge/wezterm%20-%234D49ED.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://wezfurlong.org/wezterm)|Yes|Best [*](https://sw.kovidgoyal.net/kitty/graphics-protocol.html "Kitty graphics support")|Bloat|Semi easy|Somewhat more bloat compared to Kitty|
 |[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|[Meh](https://st.suckless.org/patches/w3m)|Very light|~~Hard~~ [Easy](https://github.com/NNBnh/superb-st#%EF%B8%8F-configuration)|It's follow [Suckless philosophy](https://suckless.org/philosophy), ~~you have to compile and add a bunch of patches to ST yourself to config which it's suck more~~, but with [ST-flexipatch](https://github.com/bakkeby/st-flexipatch) we are able to transform ST into a perfect terminal: [SuperB ST](https://github.com/NNBnh/superb-st)|
 |[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|[No](https://github.com/alacritty/alacritty/issues/50)|Meh|Semi light|Easy|"Alacritty is the fastest terminal emulator in existence", except some [bloated features](https://github.com/alacritty/alacritty/blob/master/docs/features.md) it's very minimalistic|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Meh|Light|Meh|ST beat URXVT in almost every category|
