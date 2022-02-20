@@ -68,13 +68,15 @@ other than that a windows manager can give you endless customizability freedom t
 ### 🪟 Windows manager
 
 I used to use an advanced tiling wm but after I read [this post](http://xahlee.info/linux/why_tiling_window_manager_sucks.html), I switching to using a floating wm. When I first reading the post, I hate it, I think this is stupid, he just using the wrong way... But then I realize that my workflow rarely need tiling windows in a complex way to begin with:
-- When I'm using GUI app with my mouse, I alway full screen the apps. The most complex tiling that I ever done is tiling the text editor and the document side to side, and even then I rarely rarely do so.
-- When using the terminal or text editor, I just want to look at the focus window.
-- Tiling 3-4 windows on the screen make everything cramped, the only advantage of this is to easily interact things between windows with a mouse which contradict with my keyboard workflow.
+- When I'm using GUI app with my [pointer device](https://github.com/NNBnh/dots/wiki/keyboard#%EF%B8%8F-pointer-device), I alway full screen the apps.
+- When using the terminal or text editor, I just want to look at the focus window and see no value of looking at 3-4 terminal at the same time.
+- Tiling 3-4 windows on the screen make everything cramped, the only advantage of this is to easily interact things between windows with a mouse which contradict with my keyboard focus workflow.
+- The most complex tiling that I ever done is tiling the text editor and the document side to side, and even then I rarely rarely do so.
 
 |Name|Description|
 |-|-|
 |[![Berry](https://img.shields.io/badge/berry%20-%237253ED.svg?style=for-the-badge&logo=raspberry-pi&logoColor=FFFFFF)](https://berrywm.org) !|The most minimal WM in both size and design|
+|[![Worm](https://img.shields.io/badge/berry%20-%23FFFFFF.svg?style=for-the-badge&logo=nim&logoColor=333333)](https://github.com/codic12/worm)|It's also have a light tiling mode, some design are more minimal than Berry but overall is bloater|
 |[![Wayfire](https://img.shields.io/badge/wayfire%20-%23333333.svg?style=for-the-badge&logo=freecodecamp&logoColor=FFFFFF)](https://wayfire.org)|A simple Wayland compositor but still bloat|
 |[![NoWM](https://img.shields.io/badge/nowm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/K4zoku/nowm)|managing windows from TTY, it is too little!|
 |[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Bloat... but pretty stable|
