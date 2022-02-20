@@ -10,7 +10,9 @@ This is a quick tour on my keyboard design, pointer method and WM workflow.
 
 I like to have a tiny/30%~ keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2 layers on this design, the default layer and one simple function layer.
 
-I also like to have my keyboard split and small (less finger stretch) with thumb cluster for maximal ergonomics, there for any split 3x5+3 is good enough: #TODO
+I also like to have my keyboard split and small (less finger stretch) with thumb cluster for maximal ergonomics, there for any split 3x5+3 is good enough:
+
+#TODO
 
 <blockquote>
 <details>
@@ -41,9 +43,9 @@ The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 
 The <kbd>FN</kbd> key behave following these rules:
 - If the user hold down it, they can access the function layer and combine it with any Mod keys they want.
-- If the user tap it, it will send a <kbd>Gui</kbd> tap for WM usage.
+- If the user tap it, it will send a <kbd>GUI</kbd> tap for WM usage.
 
-> *If you just using some normal desktop environment, alternatively you can set it so user can tap to enable <kbd>Gui</kbd> for one keypress (combinable with other Mod keys).*
+> *If you just using some normal desktop environment, alternatively you can set it so user can tap to enable <kbd>GUI</kbd> for one keypress (combinable with other Mod keys).*
 
 The function layer design are extremely simple and easy to remember:
 - <kbd>F1</kbd> - <kbd>F12</kbd> all lined up on the bottom row.
@@ -56,9 +58,25 @@ The function layer design are extremely simple and easy to remember:
 
 ## 💻 Workflow
 
-_#TODO_
+my workflow can be summed up like this:
+
+- No tiling.
+- No virtual desktop.
+- Maximize da [UX](https://en.wikipedia.org/wiki/User_experience).
+
+<sup>Basically "Less is more".<sup>
+
+I have explain why I prefer floating WM over tiling WM on [WHICH](https://github.com/NNBnh/dots/wiki/which#-windows-manager) so go check it out then come back. After reading that you must have notice that I alway full screen every apps, so how do I manipulate windows and navigate between them? The answer: I use `menu4all`, a script to launch a menu that:
+> _I bind to the <kbd>GUI</kbd> key tap, user can still hold down that key to perform other shotcut._
+- Display time and battery percent.
+- List all windows and WM actions with a prefix characters.
+- Similar to [link hints](https://lydell.github.io/LinkHints), if user type out that 1-2 prefix characters it will switch to that window or perform that action.
+
+#TODO
 
 ### 🖱️ Pointer device
+
+Although I use a keyboard focus workflow, I'm not upset with doing everything with a keyboard. Some task like move/resize window, web browsing, graphic design... is better suited for pointer device.
 
 I have switch from using mouse to tablet and now I'm mainly using touchpad because it's very ergonomic. Having a touchpad right under my keyboard is super convenient. No need for [link hints](https://lydell.github.io/LinkHints), I can move my two thumbs on the touchpad to quickly navigate while still maintain my hands on the typing position. And it's not slow at all, I can easily navigate the web at 9/10 the speed of using mouse without moving my hand far to the right.
 
