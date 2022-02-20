@@ -1,6 +1,6 @@
 <h1 align="center">Keyboard design</h1>
 <p align="center">All thought about keyboard and input device</p>
-<p align="center"><img src="https://user-images.githubusercontent.com/43980777/148722202-18220768-71b6-446e-a60c-7c346c7211ca.png"></p></p>
+<p align="center"><img width="50%" src="https://user-images.githubusercontent.com/43980777/154833505-be1617c0-6700-46df-b17d-06f274d077c1.png"></p></p>
 
 ## 💡 About
 
@@ -10,7 +10,14 @@ This is a quick tour on my keyboard design, pointer method and WM workflow.
 
 I like to have a tiny/30%~ keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2 layers on this design, the default layer and one simple function layer.
 
-I also like to have my keyboard split with thumb cluster for maximal ergonomics, there is nothing more fitting that the [4x6 Dactyl-ManuForm keyboard](https://config.qmk.fm/#/handwired/dactyl_manuform/4x6/LAYOUT):
+I also like to have my keyboard split and small (less finger stretch) with thumb cluster for maximal ergonomics, there for any split 3x5+3 is good enough: #TODO
+
+<blockquote>
+<details>
+<summary><i>My old prefer keyboard</i></summary>
+<br>
+
+I used to think that a [4x6 Dactyl-ManuForm keyboard](https://config.qmk.fm/#/handwired/dactyl_manuform/4x6/LAYOUT) have the lowest keys count that I can use without sacrificing convenient. This is how I design my old keyboard layout:
 
 <p align="center"><img src="https://user-images.githubusercontent.com/43980777/148745690-cc53e93c-8375-441f-9416-62c71012b894.png"></p>
 <p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/9753776b4fbc6e9f7c534c40b880d062">Keyboard layout editor file</a>
@@ -34,14 +41,18 @@ The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 
 The <kbd>FN</kbd> key behave following these rules:
 - If the user hold down it, they can access the function layer and combine it with any Mod keys they want.
-- If the user tap it, it will send a <kbd>Super</kbd> + <kbd>Enter</kbd> keys (I will explain it later).
+- If the user tap it, it will send a <kbd>Gui</kbd> tap for WM usage.
 
-> *If you just using some normal desktop environment, alternatively you can set it so user can tap to enable <kbd>Super</kbd> for one keypress (combinable with other Mod keys).*
+> *If you just using some normal desktop environment, alternatively you can set it so user can tap to enable <kbd>Gui</kbd> for one keypress (combinable with other Mod keys).*
 
 The function layer design are extremely simple and easy to remember:
 - <kbd>F1</kbd> - <kbd>F12</kbd> all lined up on the bottom row.
 - All number keys are on the left hand spread in two row instead of the 3 row numpad design so the fingers don't have to often reach to the bottom row unnaturally.
 - Arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and <kbd>PGUP</kbd>, <kbd>PGDN</kbd> keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
+
+<br>
+</details>
+</blockquote>
 
 ## 💻 Workflow
 
