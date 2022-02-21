@@ -1,6 +1,7 @@
 <h1 align="center">Keyboard design</h1>
 <p align="center">All thought about keyboard and input device</p>
-<p align="center"><img width="50%" src="https://user-images.githubusercontent.com/43980777/154833505-be1617c0-6700-46df-b17d-06f274d077c1.png"></p></p>
+<p align="center"><img width="50%" src="https://github.com/pashutk/chocofi/raw/main/images/IMG_7067.jpeg"></p></p>
+<p align="center">Image from <a href="https://github.com/pashutk/chocofi">Chocofi</a></p>
 
 ## 💡 About
 
@@ -8,17 +9,43 @@ This is a quick tour on my keyboard design, pointer method and WM workflow.
 
 ## 📐 Design
 
-I like to have a tiny/30%~ keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2 layers on this design, the default layer and one simple function layer.
+I like to have a tiny/<40% keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2.5 layers on this design, the default layer, one simple function layer and a "vertical combos layer".
 
-I also like to have my keyboard split and small (less finger stretch) with thumb cluster for maximal ergonomics, there for any split 3x5+3 <sup><a href="https://github.com/pashutk/chocofi">(e.g)</a></sup> is good enough:
+I also like to have my keyboard split with thumb cluster for maximal ergonomics, there for any split 3x5+3 is good enough. After year of keyboard layout brainstorming, this is what I come up with, I call it **Dead Sim layout** because this layout is dead simple:
 
-#TODO
+<p align="center"><img src="https://user-images.githubusercontent.com/43980777/154833505-be1617c0-6700-46df-b17d-06f274d077c1.png"></p>
+<p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/924bfb0600c3ea71dea6ba55828f9889">Keyboard layout editor file</a>
+
+On each keycap:
+- The label on top represent the keybind on the default layer.
+- The small label in the middle represent the keybind on the function layer.
+- The underlined label in the bottom represent the modifier/layer that will be activate only when the user hold that keydown, tap it will simply sent that current layer key's keybind.
+
+> _If the user hold down the key with underlined label for 2 second with out pressing other key in that period, it will instead hold down that current layer key's keybind (this also work if you holding down other keys before hold down the key with underlined label)._
 
 ### 🔡 Default layer
 
+All character, number and symbol keys are available on the default layer, this is important for programer who use those key frequently.
+
+All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury").
+
+#TODO
+
 ### 🚦 Vertical combos
 
+#TODO
+
 ### 🔣 Function layer
+
+The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
+- By default they are `volume_mute`, `volume_up` and `volume_down`.
+- When holding <kbd>Shift</kbd>, they are `microphone_mute`, `brightness_up` and `brightness_down`.
+
+On the right pad, arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and <kbd>PGUP</kbd>, <kbd>PGDN</kbd> keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
+
+<kbd>INS</kbd> and <kbd>BREAK</kbd> are include for sysadmin operation.
+
+<kbd>NEXT</kbd>, <kbd>PREV</kbd> and <kbd>PLAY</kbd> (play/pause) are include for basic media playback.
 
 <blockquote>
 <details>
