@@ -10,9 +10,15 @@ This is a quick tour on my keyboard design, pointer method and WM workflow.
 
 I like to have a tiny/30%~ keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2 layers on this design, the default layer and one simple function layer.
 
-I also like to have my keyboard split and small (less finger stretch) with thumb cluster for maximal ergonomics, there for any split 3x5+3 is good enough:
+I also like to have my keyboard split and small (less finger stretch) with thumb cluster for maximal ergonomics, there for any split 3x5+3 <sup><a href="https://github.com/pashutk/chocofi">(e.g)</a></sup> is good enough:
 
 #TODO
+
+### 🔡 Default layer
+
+### 🚦 Vertical combos
+
+### 🔣 Function layer
 
 <blockquote>
 <details>
@@ -24,7 +30,7 @@ I used to think that a [4x6 Dactyl-ManuForm keyboard](https://config.qmk.fm/#/ha
 <p align="center"><img src="https://user-images.githubusercontent.com/43980777/148745690-cc53e93c-8375-441f-9416-62c71012b894.png"></p>
 <p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/9753776b4fbc6e9f7c534c40b880d062">Keyboard layout editor file</a>
 
-### 🔡 Default layer
+**🔡 Default layer**
 
 All character and symbol keys are available on the default layer, this is important for programer who use those key frequently.<br>
 The <kbd>-</kbd>, <kbd>=</kbd> keys group are [used very frequently](http://xahlee.info/comp/computer_language_char_distribution.html) therefore they deserve to be on the thumb cluster.
@@ -39,7 +45,7 @@ The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 - By default they are `volume_mute`, `volume_up` and `volume_down`.
 - When holding <kbd>Shift</kbd>, they are `microphone_mute`, `brightness_up` and `brightness_down`.
 
-### 🔣 Function layer
+**🔣 Function layer**
 
 The <kbd>FN</kbd> key behave following these rules:
 - If the user hold down it, they can access the function layer and combine it with any Mod keys they want.
