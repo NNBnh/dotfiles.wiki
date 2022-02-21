@@ -87,9 +87,7 @@ On the right pad, arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</
 
 ### 🚫 Why no home row mods?
 
-[Home row mods](https://precondition.github.io/home-row-mods)
-
-#TODO
+Although [Home row mods](https://precondition.github.io/home-row-mods) is pretty convenient improvement over tradition mod key positions, I bring a lot of complexity to the user experience and even the layout it self <sup>(e.g<a href="https://precondition.github.io/home-row-mods#disabling-home-row-mods-when-gaming">1</a>, <a href="https://precondition.github.io/home-row-mods#putting-home-row-mods-on-almost-all-layers">2</a>, <a href="https://precondition.github.io/home-row-mods#use-caps-lock">3</a>)</sup>. And if you are a fast typer, you could accidentally invocation of key shortcuts.
 
 ## 💻 Workflow
 
@@ -129,3 +127,4 @@ Current use cases:
 
 Special thanks to:
 - [**Keyboard guide**](http://xahlee.info/kbd/keyboarding.html) by [Xah Lee](http://xahlee.info/index.html)
+- #TODO
