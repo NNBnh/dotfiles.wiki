@@ -9,44 +9,6 @@ This is a quick tour on my keyboard design, pointer method and WM workflow.
 
 ## 📐 Design
 
-I like to have a tiny/<40% keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2.5 layers on this design, the default layer, one simple function layer and a "vertical combos layer".
-
-I also like to have my keyboard split with thumb cluster for maximal ergonomics, there for any split 3x5+3 is good enough. After year of keyboard layout brainstorming, this is what I come up with, I call it **Dead Sim layout** because this layout is dead simple:
-
-<p align="center"><img src="https://user-images.githubusercontent.com/43980777/154833505-be1617c0-6700-46df-b17d-06f274d077c1.png"></p>
-<p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/924bfb0600c3ea71dea6ba55828f9889">Keyboard layout editor file</a>
-
-On each keycap:
-- The label on top represent the keybind on the default layer.
-- The small label in the middle represent the keybind on the function layer.
-- The underlined label in the bottom represent the modifier/layer that will be activate only when the user hold that keydown, tap it will simply sent that current layer key's keybind.
-
-> _If the user hold down the key with underlined label for 2 second with out pressing other key in that period, it will instead hold down that current layer key's keybind (this also work if you holding down other keys before hold down the key with underlined label)._
-
-### 🔡 Default layer
-
-All character, number and symbol keys are available on the default layer, this is important for programer who use those key frequently.
-
-All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury").
-
-#TODO
-
-### 🚦 Vertical combos
-
-#TODO
-
-### 🔣 Function layer
-
-The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
-- By default they are `volume_mute`, `volume_up` and `volume_down`.
-- When holding <kbd>Shift</kbd>, they are `microphone_mute`, `brightness_up` and `brightness_down`.
-
-On the right pad, arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and <kbd>PGUP</kbd>, <kbd>PGDN</kbd> keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
-
-<kbd>INS</kbd> and <kbd>BREAK</kbd> are include for sysadmin operation.
-
-<kbd>NEXT</kbd>, <kbd>PREV</kbd> and <kbd>PLAY</kbd> (play/pause) are include for basic media playback.
-
 <blockquote>
 <details>
 <summary><i>My old prefer keyboard</i></summary>
@@ -89,23 +51,68 @@ The function layer design are extremely simple and easy to remember:
 </details>
 </blockquote>
 
+I like to have a tiny/<40% keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2.5 layers on this design, the default layer, one simple function layer and a "vertical combos layer".
+
+I also like to have my keyboard split with thumb cluster for maximal ergonomics, there for any split 3x5+3 is good enough. After year of keyboard layout brainstorming, this is what I come up with, I call it **Dead Sim layout** because this layout is dead simple:
+
+<p align="center"><img src="https://user-images.githubusercontent.com/43980777/154833505-be1617c0-6700-46df-b17d-06f274d077c1.png"></p>
+<p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/924bfb0600c3ea71dea6ba55828f9889">Keyboard layout editor file</a>
+
+On each keycap:
+- The label on top represent the keybind on the default layer.
+- The small label in the middle represent the keybind on the function layer.
+- The underlined label in the bottom represent the modifier/layer that will be activate only when the user hold that keydown, tap it will simply sent that current layer key's keybind.
+
+The grey joint between two keys represent the keybind when pressing those two keys at the same time (combos).
+
+> _If the user hold down the key with underlined label for 2 second with out pressing other key in that period, it will instead hold down that current layer key's keybind (this also work if you holding down other keys before hold down the key with underlined label)._
+
+### 🔡 Default layer
+
+All character, number and symbol keys are available on the default layer, this is important for programer who use those key frequently.
+
+All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury").
+
+#TODO
+
+### 🚦 Vertical combos
+
+#TODO
+
+### 🔣 Function layer
+
+The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
+- By default they are `volume_mute`, `volume_up` and `volume_down`.
+- When holding <kbd>Shift</kbd>, they are `microphone_mute`, `brightness_up` and `brightness_down`.
+
+On the right pad, arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and <kbd>PGUP</kbd>, <kbd>PGDN</kbd> keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
+
+<kbd>INS</kbd> and <kbd>BREAK</kbd> are include for sysadmin operation.
+
+<kbd>NEXT</kbd>, <kbd>PREV</kbd> and <kbd>PLAY</kbd> (play/pause) are include for basic media playback.
+
 ## 💻 Workflow
 
 my workflow can be summed up like this:
 
 - No tiling.
-- No virtual desktop.
+- No workspace.
 - Maximize da [UX](https://en.wikipedia.org/wiki/User_experience).
 
 <sup>Basically "Less is more".<sup>
 
 I have explain why I prefer floating WM over tiling WM on [WHICH](https://github.com/NNBnh/dots/wiki/which#-windows-manager) so go check it out then come back. After reading that you must have notice that I alway full screen every apps, so how do I manipulate windows and navigate between them? The answer: I use `menu4all`, a script to launch a menu that:
-> _I bind to the <kbd>GUI</kbd> key tap, user can still hold down that key to perform other shotcut._
 - Display time and battery percent.
 - List all windows and WM actions with a prefix characters.
 - Similar to [link hints](https://lydell.github.io/LinkHints), if user type out that 1-2 prefix characters it will switch to that window or perform that action.
 
-#TODO
+> _I bind to the <kbd>GUI</kbd> key tap, user can still hold down that key to perform other shotcut._
+>
+> _If user press <kbd>GUI</kbd> when inside the menu, it will switch to the previous focused window, this make switching back and forth between 2 windows very fast and convenient._
+
+With this I can navigate through windows blazing fast, with just 2-3 keypress to jump to the exact window that I want. Way faster that the tradition tiling WM where you have to switch to the correct workspace, spam <kbd>ALT</kbd>+<kbd>TAB</kbd> or <kbd>SUPER</kbd> + [Arrow keys] to the exact window that I want which requires from 2 sometime up to 7 keypress.
+
+Because of this method plus I already full screen most of my windows, I don't find workspace ([virtual desktop](https://en.wikipedia.org/wiki/Virtual_desktop)) to be useful to my workflow anymore, therefore I ditch it.
 
 ### 🖱️ Pointer device
 
