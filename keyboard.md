@@ -11,7 +11,7 @@ This is a quick tour on my keyboard design, pointer method and WM workflow.
 
 <blockquote>
 <details>
-<summary><i>My old prefer keyboard</i></summary>
+<summary><i>My old prefer keyboard and layout</i></summary>
 <br>
 
 I used to think that a [4x6 Dactyl-ManuForm keyboard](https://config.qmk.fm/#/handwired/dactyl_manuform/4x6/LAYOUT) have the lowest keys count that I can use without sacrificing convenient. This is how I design my old keyboard layout:
@@ -61,19 +61,17 @@ I also like to have my keyboard split with thumb cluster for maximal ergonomics,
 On each keycap:
 - The label on top represent the keybind on the default layer.
 - The small label in the middle represent the keybind on the function layer.
-- The underlined label in the bottom represent the modifier/layer that will be activate only when the user hold that keydown, tap it will simply sent that current layer key's keybind.
+- The underlined label in the bottom represent the modifier/layer that will be activate only when the user hold that keydown, tap it will simply sent that current layer key's keybind ([mod-tap](https://docs.qmk.fm/#/mod_tap)).
 
-The grey joint between two keys represent the keybind when pressing those two keys at the same time (combos).
+The grey joint between two keys represent the keybind when pressing those two keys at the same time ([combos](http://combos.gboards.ca/docs/combos)).
 
 > _If the user hold down the key with underlined label for 2 second with out pressing other key in that period, it will instead hold down that current layer key's keybind (this also work if you holding down other keys before hold down the key with underlined label)._
 
 ### 🔡 Default layer
 
-All character, number and symbol keys are available on the default layer, this is important for programer who use those key frequently.
+All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury"). But I all so add <kbd>CTRL</kbd> mod-tap to <kbd>ENTER</kbd> so user can perform <kbd>CTRL</kbd>+<kbd>ALT</kbd>+... shotcut without leaving the home position.
 
-All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury").
-
-#TODO
+All character, number, symbol and important function keys (<kbd>SPACE</kbd>, <kbd>ENTER</kbd>, <kbd>TAB</kbd>, <kbd>ESC</kbd>) are all available on the default layer, all require only one keypress, this is important for programer who use those key frequently. But this layout only have 36 keys, how can we cramp all those keybind without adding some extra layer? That is when we use vertical combos:
 
 ### 🚦 Vertical combos
 
@@ -85,11 +83,13 @@ The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 - By default they are `volume_mute`, `volume_up` and `volume_down`.
 - When holding <kbd>Shift</kbd>, they are `microphone_mute`, `brightness_up` and `brightness_down`.
 
-On the right pad, arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and <kbd>PGUP</kbd>, <kbd>PGDN</kbd> keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true).
+On the right pad, arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and <kbd>PGUP</kbd>, <kbd>PGDN</kbd> keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true). <kbd>INS</kbd> and <kbd>BREAK</kbd> are include for sysadmin operation. <kbd>NEXT</kbd>, <kbd>PREV</kbd> and <kbd>PLAY</kbd> (play/pause) are include for basic media playback.
 
-<kbd>INS</kbd> and <kbd>BREAK</kbd> are include for sysadmin operation.
+### 🚫 Why no home row mods?
 
-<kbd>NEXT</kbd>, <kbd>PREV</kbd> and <kbd>PLAY</kbd> (play/pause) are include for basic media playback.
+[Home row mods](https://precondition.github.io/home-row-mods)
+
+#TODO
 
 ## 💻 Workflow
 
