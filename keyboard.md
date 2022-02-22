@@ -71,9 +71,36 @@ The grey joint between two keys represent the keybind when pressing those two ke
 
 All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury"). But I all so add <kbd>CTRL</kbd> mod-tap to <kbd>ENTER</kbd> so user can perform <kbd>CTRL</kbd>+<kbd>ALT</kbd>+... shotcut without leaving the home position.
 
-All character, number, symbol and important function keys (<kbd>SPACE</kbd>, <kbd>ENTER</kbd>, <kbd>TAB</kbd>, <kbd>ESC</kbd>) are all available on the default layer, all require only one keypress, this is important for programer who use those key frequently. But this layout only have 36 keys, how can we cramp all those keybind without adding some extra layer? That is when we use vertical combos:
+
+> #### 🚫 Why don't I use home row mods?
+>
+> _Although [Home row mods](https://precondition.github.io/home-row-mods) is pretty convenient improvement over tradition mod key positions, I bring a lot of complexity to the user experience and even the layout it self <sup>(e.g<a href="https://precondition.github.io/home-row-mods#disabling-home-row-mods-when-gaming">1</a>, <a href="https://precondition.github.io/home-row-mods#putting-home-row-mods-on-almost-all-layers">2</a>, <a href="https://precondition.github.io/home-row-mods#use-caps-lock">3</a>)</sup>. And if you are a fast typer, you could accidentally invocation of key shortcuts._
+
+All character, number, symbol and important function keys (<kbd>SPACE</kbd>, <kbd>ENTER</kbd>, <kbd>TAB</kbd>, <kbd>ESC</kbd>, <kbd>BS</kbd>) are all available on the default layer, all require only one keypress, this is important for programer who use those key frequently. But this layout only have 36 keys, how can we cramp all those keybind without adding some extra layer? That is when we use vertical combos:
 
 ### 🚦 Vertical combos
+
+Vertical combos is [combos](http://combos.gboards.ca/docs/combos) bind to two adjacent keys on the same column, user trigger vertical combos by pressing those two keys at the same time in between those key with one finger.
+
+#### 📔 Story
+
+#TODO
+
+#### ❓ Reason
+
+Add vertical combos doesn't come with any drawback surprisingly, think about it:
+- Because on the keyboard especially ortholinear one, it's designed so each column only got assigned to one finger, even two columns got assigned to the index fingers. So user will hardly ever accidentally trigger those combos with two finger when they just want to use non combos keybind.
+- What applications/games required user to press a combos of two keys **on the same column** to perform an action? Non, or at least it's extremely rare! Therefore it's doesn't affect the user experience with non combos keybind on applications/games.
+
+Compared to binding key to a separate layer which require 2-3 keypress to trigger a keybind, vertical combos only require 1 keypress. Of course vertical combos is a bit more difficult than pressing a regular key but it's still faster/easier than pressing key on other layer. And pressing vertical combos is not even that clumsy, [stenography](http://www.openstenoproject.org) user have use this daily for decade comfortable.
+
+Using vertical combos is like having 2 more rows on your keyboard that you can easily reach without stretching much. It's also nearly double the keybinds count.
+
+#### 🛠️ Execution
+
+#TODO
+
+#### 🚥 Horizontal combos?
 
 #TODO
 
@@ -84,10 +111,6 @@ The <kbd>SYS=</kbd>, <kbd>SYS-</kbd> and <kbd>SYS+</kbd> keys:
 - When holding <kbd>Shift</kbd>, they are `microphone_mute`, `brightness_up` and `brightness_down`.
 
 On the right pad, arrow keys are inverted T shape + <kbd>PGUP</kbd>, <kbd>PGDN</kbd> on the right hand similar to [Thinkpad's Arrow and <kbd>PGUP</kbd>, <kbd>PGDN</kbd> keys](https://github.com/NNBnh/bkey-old/blob/master/image/movements/thinkpad.png?raw=true). <kbd>INS</kbd> and <kbd>BREAK</kbd> are include for sysadmin operation. <kbd>NEXT</kbd>, <kbd>PREV</kbd> and <kbd>PLAY</kbd> (play/pause) are include for basic media playback.
-
-### 🚫 Why no home row mods?
-
-Although [Home row mods](https://precondition.github.io/home-row-mods) is pretty convenient improvement over tradition mod key positions, I bring a lot of complexity to the user experience and even the layout it self <sup>(e.g<a href="https://precondition.github.io/home-row-mods#disabling-home-row-mods-when-gaming">1</a>, <a href="https://precondition.github.io/home-row-mods#putting-home-row-mods-on-almost-all-layers">2</a>, <a href="https://precondition.github.io/home-row-mods#use-caps-lock">3</a>)</sup>. And if you are a fast typer, you could accidentally invocation of key shortcuts.
 
 ## 💻 Workflow
 
