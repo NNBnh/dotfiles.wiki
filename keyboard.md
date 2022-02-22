@@ -98,7 +98,11 @@ Using vertical combos is like having 2 more rows on your keyboard that you can e
 
 #### 🛠️ Execution
 
-#TODO
+> _Inspire from the stenography, keycaps should have vertical gap between two keys as short as possible._
+
+Because the top vertical combos row is easier to reach than the bottom vertical combos row:
+- The numbers row will be on the bottom because according to [this chart](http://xahlee.info/comp/computer_language_char_distribution.html) numbers is less frequently use that symbols.
+- Symbols and a few function keys will be place on the top row, those keys will be place roughly to the [same chart](http://xahlee.info/comp/computer_language_char_distribution.html).
 
 #### 🚥 Horizontal combos?
 
