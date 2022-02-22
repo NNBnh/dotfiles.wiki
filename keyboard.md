@@ -83,11 +83,7 @@ Vertical combos is [combos](http://combos.gboards.ca/docs/combos) bind to two ad
 
 #### 📔 Story
 
-[Absolem Club Discord](https://zealot.hu/absolem/#club)
-
-[this comment](https://discord.com/channels/714176584269168732/846328975570763806/849747903497109524)
-
-#TODO
+When I used to think the [4x6 Dactyl-ManuForm keyboard](https://config.qmk.fm/#/handwired/dactyl_manuform/4x6/LAYOUT) is the smallest keyboard that I can use without making the layout nonsensically complex. I browsing through the [Absolem Club's Discord](https://zealot.hu/absolem/#club) and stumbled upon this comment [this comment](https://discord.com/channels/714176584269168732/846328975570763806/849943329953284096). At the first glance I thought this is just an average complicate layout, because I used to think: "those small keyboard only usable with complex layout". Then I saw the combos section, let's it sink in for a few second, I realize how brilliant it is.
 
 #### ❓ Reason
 
@@ -117,7 +113,7 @@ But as I previously stated:
 
 > Because on the keyboard especially ortholinear one, it's designed so each column only got assigned to one finger, even **<u>two columns got assigned to the index fingers</u>**...
 
-[#TODO](http://www.keyboard-layout-editor.com/#/gists/6b1392de7a56df88aecf96eb511fcc23)
+So we could adding combos to the keyboard like [this](http://www.keyboard-layout-editor.com/#/gists/6b1392de7a56df88aecf96eb511fcc23) without accidentally trigger the combos. Though I don't do this because my current layout already have enough keys, this just add more complexity. Plus it's will be a bit more difficult to press on keyboard with column offset.
 
 ### 🔣 Function layer
 
