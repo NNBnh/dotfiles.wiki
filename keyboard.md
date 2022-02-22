@@ -71,8 +71,7 @@ The grey joint between two keys represent the keybind when pressing those two ke
 
 All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury"). But I all so add <kbd>CTRL</kbd> mod-tap to <kbd>ENTER</kbd> so user can perform <kbd>CTRL</kbd>+<kbd>ALT</kbd>+... shotcut without leaving the home position.
 
-
-> #### 🚫 Why don't I use home row mods?
+> #### 🚫 Why I don't use home row mods
 >
 > _Although [Home row mods](https://precondition.github.io/home-row-mods) is pretty convenient improvement over tradition mod key positions, I bring a lot of complexity to the user experience and even the layout it self <sup>(e.g<a href="https://precondition.github.io/home-row-mods#disabling-home-row-mods-when-gaming">1</a>, <a href="https://precondition.github.io/home-row-mods#putting-home-row-mods-on-almost-all-layers">2</a>, <a href="https://precondition.github.io/home-row-mods#use-caps-lock">3</a>)</sup>. And if you are a fast typer, you could accidentally invocation of key shortcuts._
 
@@ -83,6 +82,10 @@ All character, number, symbol and important function keys (<kbd>SPACE</kbd>, <kb
 Vertical combos is [combos](http://combos.gboards.ca/docs/combos) bind to two adjacent keys on the same column, user trigger vertical combos by pressing those two keys at the same time in between those key with one finger.
 
 #### 📔 Story
+
+[Absolem Club Discord](https://zealot.hu/absolem/#club)
+
+[this comment](https://discord.com/channels/714176584269168732/846328975570763806/849747903497109524)
 
 #TODO
 
@@ -106,7 +109,15 @@ Because the top vertical combos row is easier to reach than the bottom vertical 
 
 #### 🚥 Horizontal combos?
 
-#TODO
+Why not using horizontal combos? because user can accidentally trigger the combos pretty easy, examples:
+- A combo between <kbd>W</kbd> and <kbd>E</kbd> could be accidentally trigger when type the word "we" too fast.
+- A combo between <kbd>E</kbd> and <kbd>R</kbd> could be accidentally trigger in a FPS game when player try to reload with <kbd>R</kbd> while move forward with <kbd>E</kbd> (using [ESDF](http://use-esdf.org)).
+
+But as I previously stated:
+
+> Because on the keyboard especially ortholinear one, it's designed so each column only got assigned to one finger, even **<u>two columns got assigned to the index fingers</u>**...
+
+[#TODO](http://www.keyboard-layout-editor.com/#/gists/6b1392de7a56df88aecf96eb511fcc23)
 
 ### 🔣 Function layer
 
@@ -154,4 +165,4 @@ Current use cases:
 
 Special thanks to:
 - [**Keyboard guide**](http://xahlee.info/kbd/keyboarding.html) by [Xah Lee](http://xahlee.info/index.html)
-- #TODO
+- [**Vertical combos idea**](https://discord.com/channels/714176584269168732/846328975570763806/849747903497109524) by [Okke Formsma](https://github.com/okke-formsma)
