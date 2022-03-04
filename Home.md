@@ -42,6 +42,7 @@ There are various approaches to managing your dotfiles, one of them are [Home ma
 - [**Brodie Robertson's Youtube channel**](https://www.youtube.com/c/BrodieRobertson) [=](https://github.com/BrodieRobertson "Brodie Robertson's Github page") He is _'the cooler DistroTube'_.
 - [**Wolfgang's Youtube channel**](https://www.youtube.com/c/WolfgangsChannel) [=](https://github.com/notthebee "Wolfgang's Github page") He doesn't make videos very often but each of his work is extremely quality and covers many interesting topics in deep analysis.
 - [**Luke Smith's Youtube channel**](https://www.youtube.com/c/LukeSmithxyz) [=](https://github.com/LukeSmithxyz "Luke Smith's Github page") The classic Linux man.
+- [**Home Manager's Configuration Options**](https://nix-community.github.io/home-manager/options.html) [=](https://github.com/nix-community "Nix community") Handy for Home Manager user.
 
 ## 📢 Highlights
 
