@@ -14,7 +14,7 @@
 - [Become a Hackerman](hackerman)
 - [README with Me](readme)
 
-## 📐 Design principles
+## 📐 Designs
 
 - [Keyboard design](keyboard)
 - [CLI utilitie's jobs](util-job)
