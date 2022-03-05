@@ -51,9 +51,12 @@ The function layer design are extremely simple and easy to remember:
 </details>
 </blockquote>
 
-I like to have a tiny/<40% keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people and even me in the past designed my system keybind with 3 to 4 function layers which make the keymap unnecessarily complicated. Therefore I will only make 2.5 layers on this design, the default layer, one simple function layer and a "vertical combos layer".
+I like to have a tiny/<40% keyboard because I prefer my finger to stay comfy on the home row without stretching out too much. Of course this mean that some keys need to be on the new layer, but many people, even me in the past, designed the system keybind with 3 to 4 layers which make the keymap unnecessarily complicated. Therefore I will only make 2.5 layers on this design:
+- The default layer.
+- One simple function layer.
+- And a vertical combos _"layer"_.
 
-I also like to have my keyboard split with thumb cluster for maximal ergonomics, there for any split 3x5+3 is good enough. After year of keyboard layout brainstorming, this is what I come up with, I call it **Dead Sim layout** because this layout is dead simple:
+I also like to have my keyboard split with thumb cluster for maximal ergonomics, therefor any split 3x5+3 is good enough. After years of keyboard layout brainstorming, this is what I come up with, I call it **Dead Sim layout** because this layout is dead simple:
 
 <p align="center"><img src="https://user-images.githubusercontent.com/43980777/154833505-be1617c0-6700-46df-b17d-06f274d077c1.png"></p>
 <p align="center"><a href="http://www.keyboard-layout-editor.com/#/gists/924bfb0600c3ea71dea6ba55828f9889">Keyboard layout editor file</a>
@@ -69,7 +72,7 @@ The grey joint between two keys represent the keybind when pressing those two ke
 
 ### 🔡 Default layer
 
-All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury"). But I all so add <kbd>CTRL</kbd> mod-tap to <kbd>ENTER</kbd> so user can perform <kbd>CTRL</kbd>+<kbd>ALT</kbd>+... shotcut without leaving the home position.
+All Mods key are now on the thumb cluster to avoid [RSI pinky problem](https://en.wikipedia.org/wiki/Repetitive_strain_injury "Repetitive Strain Injury"). But I also add <kbd>CTRL</kbd> mod-tap to <kbd>ENTER</kbd> so user can perform <kbd>CTRL</kbd>+<kbd>ALT</kbd>+... shotcut without leaving the home position.
 
 > #### 🚫 Why I don't use home row mods
 >
@@ -148,7 +151,7 @@ Because of this method plus I already full screen most of my windows, I don't fi
 
 ### 🖱️ Pointer device
 
-Although I use a keyboard focus workflow, I'm not upset with doing everything with a keyboard. Some task like move/resize window, web browsing, graphic design... is better suited for pointer device.
+Although I use a keyboard focus workflow, I'm not obsessed with doing everything with a keyboard. Some task like move/resize window, web browsing, graphic design... is better suited for pointer device.
 
 I have switch from using mouse to tablet and now I'm mainly using touchpad because it's very ergonomic. Having a touchpad right under my keyboard is super convenient. No need for [link hints](https://lydell.github.io/LinkHints), I can move my two thumbs on the touchpad to quickly navigate while still maintain my hands on the typing position. And it's not slow at all, I can easily navigate the web at 9/10 the speed of using mouse without moving my hand far to the right.
 
