@@ -145,7 +145,7 @@ I have explain why I prefer floating WM over tiling WM on [WHICH](https://github
 >
 > _If user press <kbd>GUI</kbd> when inside the menu, it will switch to the previous focused window, this make switching back and forth between 2 windows very fast and convenient._
 
-With this I can navigate through windows blazing fast, with just 2-3 keypress to jump to the exact window that I want. Way faster that the tradition tiling WM where you have to switch to the correct workspace, spam <kbd>ALT</kbd>+<kbd>TAB</kbd> or <kbd>SUPER</kbd> + [Arrow keys] to the exact window that I want which requires from 2 sometime up to 7 keypress.
+With this I can navigate through windows blazing fast, with just 2-3 keypress to jump to the exact window that I want. Way faster that the tradition tiling WM where you have to switch to the correct workspace, spam <kbd>ALT</kbd>+<kbd>TAB</kbd> or <kbd>GUI</kbd> + [Arrow keys] to the exact window that I want which requires from 2 sometime up to 7 keypress.
 
 Because of this method plus I already full screen most of my windows, I don't find workspace ([virtual desktop](https://en.wikipedia.org/wiki/Virtual_desktop)) to be useful to my workflow anymore, therefore I ditch it.
 
