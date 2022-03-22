@@ -242,9 +242,9 @@ Similar to media player, the browser can view local images acceptable.
 
 |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 |-|-|-|-|-|-|
-|[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"|
+|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, it integrate very well will [Home manager](https://github.com/nix-community/home-manager)|
+|[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"|
 |[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Meh](https://www.privacyguides.org/browsers)|Good|_UnGoogle Chromium > Brave_|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, took some time to configure. After that, Firefox is nearly perfect (the user experience it's a bit janky and it create `~/.mozilla/` junk)|
 |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing|
 |[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome|
 
@@ -284,11 +284,17 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
 |-|-|-|-|-|-|
 |[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|Best|Good|If someone asks me what drawing software they should use, i will recommend Krita. It is highly customizable/extensible. Krita focuses a lot on drawing but is not perfect for manipulating images|
-|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Best|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org)). It's a pretty good image manipulation|
+|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very good|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org)). It's a pretty good image manipulation|
 |[![Photopea](https://img.shields.io/badge/photopea%20-%2318A497.svg?style=for-the-badge&logo=photopea&logoColor=FFFFFF)](https://www.photopea.com)|Meh|Good|Meh|Good|Image editor but it's a web app, pretty good for a quick picture fixing|
 |[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)|Meh|Good|Meh|Good|Another web app image editor, this is my first image editor that i use (other than MS paint), it used to have fewer ads than the last time i check|
 |[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|Meh|Best|Meh|Good|Best alternative to Photoshop|
 |[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Evil|Good|Meh|Good|I use (crack) Photoshop longer than any other image editor. It was heavy, laggy and crash all the time. Then i switched to Affinity Photo and my life got better|
+
+> 📢 **Honorable Mention**:
+>
+> |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
+> |-|-|-|-|-|-|
+> |[![Aseprite](https://img.shields.io/badge/aseprite%20-%237D929E.svg?style=for-the-badge&logo=aseprite&logoColor=FFFFFF)](https://www.aseprite.org)|[OSS](https://en.wikipedia.org/wiki/Open-source_software)|Meh|Meh|Best|Pixel art focus drawing tool|
 
 </details>
 
@@ -311,6 +317,12 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 |[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game|
 |[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version|
 
+> 📢 **Honorable Mention**:
+>
+> |Name|Conscience|2D|3D|Weight|Description|
+> |-|-|-|-|-|-|
+> |[![TIC-80](https://img.shields.io/badge/tic--80%20-%2341A6F6.svg?style=for-the-badge&logo=retroarch&logoColor=FFFFFF)](https://tic80.com/) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very light|Probably the best [fantasy consoles](https://en.wikipedia.org/wiki/Fantasy_video_game_console), it's support a bunch of languages (Lua, Ruby, ...), everything you need is built-in and with enough freedom|
+
 ## ⌨️ Programing
 
 ### 🐚 Interactive shell
@@ -332,7 +344,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 >
 > |Name|Description|
 > |-|-|
-> |[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)|It's an alternative to Powershell, still a `WIP` and unusable|
+> |[![Hilbish](https://img.shields.io/badge/hilbish%20-%23EC72BC.svg?style=for-the-badge&logo=lua&logoColor=FFFFFF)](https://github.com/Rosettea/Hilbish)|Basicly using [Lua](https://www.lua.org) as shell, still `WIP` and unusable|
+> |[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)|It's an alternative to Powershell, still `WIP` and unusable|
 
 > _For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells)._
 
@@ -341,6 +354,7 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 |Name|Description|
 |-|-|
 |[![Ruby](https://img.shields.io/badge/ruby%20-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=FFFFFF)](https://www.ruby-lang.org) !|Because of the significant similarity to shell script, it's the best alternative to shell script. It's take the convenient design of Python and improve upon it, no more [off-side rule](http://xahlee.info/comp/python_syntax_design_indentation_vs_nesting.html) or [list comprehension](http://xahlee.info/comp/list_comprehension.html). Ruby give user more options but still extremely consistent at the same time|
+|[![Lua](https://img.shields.io/badge/lua%20-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=FFFFFF)](https://www.lua.org)|_"Lua is the most underrated programing language"_: It's super tiny and portable, it's design is more simple than Python and probably the fastest [scripting language](https://en.wikipedia.org/wiki/Scripting_language). But I still prefer the convenient of Ruby|
 |[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org)|Popular, easy and fun to write but a bit slow. Although it isn't as portable as shell script, it's still pre install on many big OS or come with many popular software. It's a good alternative to shell script|
 |[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small CLI utilities but if the product has more than 80 lines of code it will be really frustrating to maintain, for that reason i now switch to some more main stream scripting language (but if you still want to write shell script i highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck))|
 |[![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)|Although it's better than BASH, Perl is less portable than BASH and have many [Criticism](https://en.wikipedia.org/wiki/Perl#Criticism)|
