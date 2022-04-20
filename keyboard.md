@@ -1,7 +1,7 @@
 <h1 align="center">Keyboard design</h1>
 <p align="center">All thought about keyboard and input device</p>
-<p align="center"><img width="50%" src="https://github.com/pashutk/chocofi/raw/main/images/IMG_7067.jpeg"></p></p>
-<p align="center">Image from <a href="https://github.com/pashutk/chocofi">Chocofi</a></p>
+<p align="center"><img width="50%" src="https://user-images.githubusercontent.com/43980777/164251702-809f5668-f35c-4f63-bcb6-063a25d1981b.png"></p></p>
+<p align="center">Image from <a href="https://evantravers.com/articles/2022/04/19/review-corne-ish-zen">Corne-ish Zen Review</a> by <a href="https://evantravers.com/about-me">Evan</a></p>
 
 ## 💡 About
 
