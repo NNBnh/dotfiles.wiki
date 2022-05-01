@@ -14,17 +14,7 @@ The lists have been sorted by most recommended to the least.
 
 ### 💾 Operating system
 
-> _NOTE:_
->
-> | Packages and software | Description                                                                                                                                     |
-> | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-> | `*NIX`                | CLI and TUI tools for programer and *hackerman*                                                                                             |
-> | Advance               | Extremely large amount of packager                                                                                                              |
-> | Stable                | Self explain                                                                                                                                    |
-> | Addition              | Package manager with some packages pre-added to the repository                                                                                  |
-> | Legacy                | Old software that is no longer supported, it only works on the operating system where it was built                                              |
-> | Games                 | Self explain                                                                                                                                    |
-> | Expensive             | Software that look nice and easy to use but expensive and has cheaper (even free) equivalent that do exactly the same on other operating system |
+_#TODO_
 
 |Name|Conscience|Weight|Packages and software|Customizable|Description|
 |-|-|-|-|-|-|
@@ -47,6 +37,8 @@ The lists have been sorted by most recommended to the least.
 
 ### 🏞️ Desktop environment
 
+_#TODO_
+
 Desktop environment are bloat and I now only use windows manager.
 Using just windows manager is hard and take time to config and get used to,
 other than that a windows manager can give you endless customizability freedom to build your lightning fast workflow.
@@ -66,6 +58,8 @@ other than that a windows manager can give you endless customizability freedom t
 </details>
 
 ### 🪟 Windows manager
+
+_#TODO_
 
 I used to use an advanced tiling wm but after I read [this post](http://xahlee.info/linux/why_tiling_window_manager_sucks.html), I switching to using a floating wm. When I first reading the post, I hate it, I think this is stupid, he just using the wrong way... But then I realize that my workflow rarely need tiling windows in a complex way to begin with:
 - When I'm using GUI app with my [pointer device](https://github.com/NNBnh/dots/wiki/keyboard#%EF%B8%8F-pointer-device), I alway full screen the apps.
@@ -106,6 +100,8 @@ I used to use an advanced tiling wm but after I read [this post](http://xahlee.i
 
 ### ➖ Bar
 
+_#TODO_
+
 All I used to need a bar to show me time, list all workspace with windows and mark the current workspace. But now I can ditch it because don't need any of this any more:
 - I have a clock at my desk and I wear a watch if I go outside.
 - I switch my workflow to only use a single workspace now.
@@ -121,7 +117,7 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 |[![Polybar](https://img.shields.io/badge/polybar%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://polybar.github.io)|Very customizable but not as good as Waybar|
 |[![Tint2](https://img.shields.io/badge/tint2%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://wiki.archlinux.org/title/Tint2)|Although it's a bit limit, it's very easy to config, maybe that it's all you need|
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
 > |Name|Description|
 > |-|-|
@@ -131,6 +127,8 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 
 ### 🔤 Font
 
+_#TODO_
+
 |Name|Aesthetic|Ligatures|Description|
 |-|-|-|-|
 |[![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka) !|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Good|Made by [Belleve](https://github.com/be5invis), _Iosevka Curly_ is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono)|
@@ -138,6 +136,8 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 |[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|The base font ([Fira mono](https://mozilla.github.io/Fira)) is made by [Mozilla](https://www.mozilla.org), the ligatures variant (Fira code) is made by [Nikita Prokopov](https://github.com/tonsky), highly recommended if you are a coder and you only care about ligatures|
 
 ### 🎨 Color scheme
+
+_#TODO_
 
 > _I rank these color scheme only by it's color and not by it's availability because i use [Base16 theme architecture](http://www.chriskempson.com/projects/base16)._
 >
@@ -161,6 +161,8 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 
 ### 📟 Terminal emulator
 
+_#TODO_
+
 |Name|[Ligatures](https://en.wikipedia.org/wiki/Ligature_(writing))|Graphics rendering|Weight|Customizable|Description|
 |-|-|-|-|-|-|
 |[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty) !|Yes|[Best](https://sw.kovidgoyal.net/kitty/graphics-protocol.html)|Bloat|Easy|It has everything i need but also has a lot of bloated features that conflict with a terminal multiplexer or other tool|
@@ -171,10 +173,12 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 
 ### 📁 Files manager
 
+_#TODO_
+
 I no longer use a dedicated files manager,
 I instead have a more minimal approach for files management through my shell (learn more on [this article](https://github.com/NNBnh/dots/wiki/files-manager)).
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
 > [![RPG CLI](https://img.shields.io/badge/rpg_cli%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/facundoolano/rpg-cli)
 >
@@ -197,7 +201,7 @@ I instead have a more minimal approach for files management through my shell (le
 |[![VIFM](https://img.shields.io/badge/vifm%20-%2300677A.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://vifm.info/)|TUI|Bloat|Faster than Ranger but have an outdated design and again: takes a lot of time to config and still dissatisfied|
 |[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|GUI (XFCE)|Meh|Not as clean and functional as Nemo, dosen't even have undo|
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
 > |Name|UI|Weight|Description|
 > |-|-|-|-|
@@ -207,6 +211,8 @@ I instead have a more minimal approach for files management through my shell (le
 </details>
 
 ### 🎞️ Media player
+
+_#TODO_
 
 I realized that the browser can play media pretty well, it's fit for my need, I no longer need a dedicated media player.
 
@@ -222,6 +228,8 @@ I realized that the browser can play media pretty well, it's fit for my need, I 
 
 ### 🖼️ Image viewer
 
+_#TODO_
+
 Similar to media player, the browser can view local images acceptable.
 
 <details>
@@ -235,7 +243,7 @@ Similar to media player, the browser can view local images acceptable.
 |[![SXIV](https://img.shields.io/badge/sxiv%20-%23222222.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/muennich/sxiv)|Light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more|
 |[![FEH](https://img.shields.io/badge/feh%20-%23CA022E.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://feh.finalrewind.org)|Meh|Meh|Meh|
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
 > |Name|Weight|Customizable|Description|
 > |-|-|-|-|
@@ -245,9 +253,9 @@ Similar to media player, the browser can view local images acceptable.
 
 ### 🌏 Web browser
 
-***Web browser*** + ***Document viewer*** + ***Image viewer*** + ***Media player*** + ***Office suite*** ([OnlyOffice](http://www.onlyoffice.com)) + ***Image manipulation*** ([Photopea](https://www.photopea.com)) + ***Vectors design*** ([Figma](https://www.figma.com))
+_#TODO_
 
-> _Also take a look at_ [`/wg/ - /stpg/`](https://stpg.tk) _to create your own startpages._
+Web browser + Document viewer + Image viewer + Media player + Office suite ([OnlyOffice](http://www.onlyoffice.com)) + Image manipulation ([Photopea](https://www.photopea.com)) + Vectors design ([Figma](https://www.figma.com))
 
 |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 |-|-|-|-|-|-|
@@ -257,16 +265,20 @@ Similar to media player, the browser can view local images acceptable.
 |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing|
 |[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome|
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
 > |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 > |-|-|-|-|-|-|
 > |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh|It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does|
 > |[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh|It's come default with the Windows 10 installation so you don't need to install Chrome, that all|
 
+> _Also take a look at_ [`/wg/ - /stpg/`](https://stpg.tk) _to create your own startpages._
+
 ## 👓 Productivity
 
 ### 📝 Text editor
+
+_#TODO_
 
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
@@ -284,6 +296,8 @@ Similar to media player, the browser can view local images acceptable.
 
 ### 🖌️ Image editor
 
+_#TODO_
+
 I no longer use a dedicated image editor,
 I now draw illustrator and pixel art on Blender to fit my 3D modeling workflow.
 I rarely need to manipulate image, but if I do, I will use [Photopea](https://www.photopea.com).
@@ -295,12 +309,12 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 |-|-|-|-|-|-|
 |[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|Best|Good|If someone asks me what drawing software they should use, i will recommend Krita. It is highly customizable/extensible. Krita focuses a lot on drawing but is not perfect for manipulating images|
 |[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very good|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org)). It's a pretty good image manipulation|
-|[![Photopea](https://img.shields.io/badge/photopea%20-%2318A497.svg?style=for-the-badge&logo=photopea&logoColor=FFFFFF)](https://www.photopea.com)|Meh|Good|Meh|Good|Image editor but it's a web app, pretty good for a quick picture fixing|
+|[![Photopea](https://img.shields.io/badge/photopea%20-%2318A497.svg?style=for-the-badge&logo=photopea&logoColor=FFFFFF)](https://www.photopea.com)|Meh|Good|Meh|Good|Image editor but it's a web app, pretty good for a quick picture edit|
 |[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)|Meh|Good|Meh|Good|Another web app image editor, this is my first image editor that i use (other than MS paint), it used to have fewer ads than the last time i check|
 |[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|Meh|Best|Meh|Good|Best alternative to Photoshop|
 |[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Evil|Good|Meh|Good|I use (crack) Photoshop longer than any other image editor. It was heavy, laggy and crash all the time. Then i switched to Affinity Photo and my life got better|
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
 > |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
 > |-|-|-|-|-|-|
@@ -310,15 +324,17 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 ### 🎥 Graphic editor
 
-[![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)
+|[![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)|Motion graphics + 3D modeling + Drawing + Video editor|
+|-|-|
 
-***Motion graphics*** + ***3D modeling*** + ***Drawing*** + ***Video editor***
 - Blender can create 3D motion graphics and 2D animation
 - It's a great 3D modeling tool for creating game asset
-- It's a surprisingly good drawing software even for 2D.
-- Can use as a hardcore video editor (yes, i know what you're thinking).
+- It's a surprisingly good drawing software for 2D.
+- Can use as a hardcore video editor.
 
 ### 🎮 Game engine
+
+_#TODO_
 
 |Name|Conscience|2D|3D|Weight|Description|
 |-|-|-|-|-|-|
@@ -327,7 +343,7 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 |[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game|
 |[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version|
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
 > |Name|Conscience|2D|3D|Weight|Description|
 > |-|-|-|-|-|-|
@@ -336,6 +352,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 ## ⌨️ Programing
 
 ### 🐚 Interactive shell
+
+_#TODO_
 
 > _I rank these shells only by it's interactive usage and some light shell scripting._
 >
@@ -350,7 +368,7 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 |[![ZSH](https://img.shields.io/badge/zsh%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://wiki.archlinux.org/index.php/Zsh)|Because it's (mostly) compatible with BASH, it's the most popular shell out there, it isn't offer many interactive features and most must be installed through plugins and took a lot of time to config and even then you will still feel unsatisfied|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|It's too old and barebone in term of interactive features, use anything else but it|
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
 > |Name|Description|
 > |-|-|
@@ -360,6 +378,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 > _For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells)._
 
 ### 📜 Scripting language
+
+_#TODO_
 
 |Name|Description|
 |-|-|
@@ -383,9 +403,9 @@ I realized that I don't need a bloat prompt, most of the information it's show a
 
 |Name|Shell|Description|
 |-|-|-|
-|[![Starship](https://img.shields.io/badge/starship%20-%23DD0B78.svg?style=for-the-badge&logo=starship&logoColor=FFFFFF)](https://github.com/romkatv/powerlevel10k)|Cross shell|Written in Rust so it's lightning fast, also [pretty customizable](https://github.com/starship/starship/discussions/1107)|
-|[![Spaceship](https://img.shields.io/badge/spaceship%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://spaceship-prompt.sh)|Zsh|Not as great as Starship|
-|[![Powerlevel10k](https://img.shields.io/badge/powerlevel10k%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://starship.rs)|Zsh|Bloat, take some time to config|
+|[![Starship](https://img.shields.io/badge/starship%20-%23DD0B78.svg?style=for-the-badge&logo=starship&logoColor=FFFFFF)](https://github.com/romkatv/powerlevel10k)|Cross shell|Written in Rust so it's lightning fast, also [pretty customizable](https://github.com/starship/starship/discussions/1107).|
+|[![Spaceship](https://img.shields.io/badge/spaceship%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://spaceship-prompt.sh)|Zsh|Not as great as Starship.|
+|[![Powerlevel10k](https://img.shields.io/badge/powerlevel10k%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://starship.rs)|Zsh|Bloat, take some time to config.|
 
 </details>
 
@@ -393,98 +413,59 @@ I realized that I don't need a bloat prompt, most of the information it's show a
 
 ### ℹ️ Sysfetch
 
+<sup>**[List of fetch tools](https://github.com/beucismis/awesome-fetch)**</sup>
+
 I have realized that I didn't actually need a dedicated tool to get my system information. I only need it to show flex my rice on Reddit, so I just write a new fetch script and `cat` it when taking screenshot for my rice.
 
 <details>
 <summary>My old ranking</summary>
 
-|Name|Description|
-|-|-|
-|[![Bfetch](https://img.shields.io/badge/bfetch%20-%23FFC387.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://github.com/NNBnh/bfetch)|This is just a framework to display your own sysfetch script, a bit slow|
-|[![Neofetch](https://img.shields.io/badge/neofetch%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/neofetch)|Bloat but have everything that you need to fetch out of your system|
-|[![Pfetch](https://img.shields.io/badge/pfetch%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/pfetch)|Lighter and Faster than Neofetch but with less feature|
+1. [Bfetch](https://github.com/NNBnh/bfetch) : This is just a framework to display your own sysfetch script, a bit slow.
+2. [Neofetch](https://github.com/dylanaraps/neofetch) : Bloat but have everything that you need to fetch out of your system.
+3. [Pfetch](https://github.com/dylanaraps/pfetch) : Lighter and Faster than Neofetch but with less feature.
 
 </details>
 
-> _Check out [r/sysfetch](https://www.reddit.com/r/sysfetch) for more awesome system information tool._
-
 ### ❇️ Terminal multiplexers / session management
 
-I no longer found a terminal multiplexers or session management useful so i don't use any,
-I just use a [job control](http://xahlee.info/linux/linux_job_control.html) provided by the command shell or just open another terminal if I'm on a WM.
+<sup>**[List of terminal multiplexers](https://wiki.archlinux.org/title/List_of_applications#Terminal_multiplexers)**</sup>
 
-<details>
-<summary>My old ranking</summary>
+I no longer found a terminal multiplexers or session management useful anymore.
+If I want, I just use a [job control](http://xahlee.info/linux/linux_job_control.html) provided by the command shell or just open another terminal if on a WM.
 
-|Name|Weight|Description|
-|-|-|-|
-|[![Abduco](https://img.shields.io/badge/abduco%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.brain-dump.org/projects/abduco)|Very light|Some time terminal sessions is all you want, everything else is the job of the window manager  (I even make a session managers with it call [SSmana](https://gist.github.com/NNBnh/2e36c30a7c24d33fb3f5058f16a02c42))|
-|[![Tab](https://img.shields.io/badge/tab%20-%234932E7.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/austinjones/tab-rs)|Light|It's like Abduco but with more features|
-|[![Zellij](https://img.shields.io/badge/zellij%20-%237E9FBE.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://zellij.dev)|Meh|Written in [Rust](https://www.rust-lang.org): "At its core, it is a terminal multiplexer, but this is merely its infrastructure layer"|
-|[![Screen](https://img.shields.io/badge/screen%20-%23A42E2B.svg?style=for-the-badge&logo=gnu&logoColor=FFFFFF)](https://www.gnu.org/software/screen)|Less meh|For [GNU](https://www.gnu.org) fan|
-|[![Tmux](https://img.shields.io/badge/tmux%20-%231BB91F.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/tmux/tmux/wiki)|Meh|For [`ssh`](https://www.ssh.com/ssh) user|
-|[![Byobu](https://img.shields.io/badge/byobu%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.byobu.org)|Bloat|For n00b|
-
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
-> |Name|Weight|Description|
-> |-|-|-|
-> |[![VTM](https://img.shields.io/badge/vtm%20-%231BB91F.svg?style=for-the-badge&logo=windows-terminal&logoColor=FFFFFF)](https://github.com/netxs-group/vtm)|Very bloat|A beautiful terminal multiplexer with a full floating/tiling window manager + blur...|
+> - [Tab](https://github.com/austinjones/tab-rs) : It's like [Abduco](https://www.brain-dump.org/projects/abduco) but with more features.
+> - [VTM](https://github.com/netxs-group/vtm) : A beautiful terminal multiplexer with a full floating/tiling window manager + blur...
 
 </details>
 
 ### ✂️ Media manipulation
 
-|Name|Description|
-|-|-|
-|[![FFmpeg](https://img.shields.io/badge/ffmpeg%20-%23007808.svg?style=for-the-badge&logo=ffmpeg&logoColor=FFFFFF)](https://ffmpeg.org)|Can manipulate image/video/audio and convert between them. Although for image it isn't as advance as ImageMagick, it can do anything that i need|
-|[![ImageMagick](https://img.shields.io/badge/imagemagick%20-%23253994.svg?style=for-the-badge&logo=reverbnation&logoColor=FFFFFF)](https://imagemagick.org)|Can only manipulate image :(|
+1. [**FFmpeg**](https://ffmpeg.org) : Can manipulate image/video/audio and convert between them. Although for image it isn't as advance as ImageMagick, it can do anything that I need.
+2. [**ImageMagick**](https://imagemagick.org) : Very powerful but can only manipulate image.
 
-> 📢 **Honorable Mention**:
+> 📢 **Honorable Mention**
 >
-> |Name|Description|
-> |-|-|
-> |[![Autotyler](https://img.shields.io/badge/autotyler%20-%23FFFFFF.svg?style=for-the-badge)](https://wareya.github.io/webtyler)|An autotile conversion tool for turning small/incomplete autotile tilesets into complete, fleshed-out ones|
+> [**Autotyler**](https://wareya.github.io/webtyler) : An autotile conversion tool for turning small/incomplete autotile tilesets into complete, fleshed-out ones.
 
 ### 📥 Download tool
 
-Because now I move from writing shell script to [Python](https://www.python.org), i use [requests](https://pypi.org/project/requests) and don't often need a download tool. But when i do, i would use:
-
-[![CURL](https://img.shields.io/badge/curl%20-%23073551.svg?style=for-the-badge&logo=curl&logoColor=FFFFFF)](https://curl.haxx.se)
+Because now I move from writing shell script to [Ruby](https://www.ruby-lang.org), i use [`net/http`](https://jhawthorn.github.io/curl-to-ruby) and don't often need a download tool. But when i do, i would use [Curl](https://curl.haxx.se).
 
 > Q: Why not use [Wget2](https://www.gnu.org/software/wget) or [Aria2](https://aria2.github.io)?
 >
 > A: Just look at this [Download tool's comparison table](https://curl.se/docs/comparison-table.html).
 
-> _Also take a look at [Awesome console services](https://github.com/chubin/awesome-console-services) for a curated list of awesome console services._
-
-### 🧲 Selector
-
-I no longer found a selector useful so i don't use any.
-
-<details>
-<summary>My old ranking</summary>
-
-|Name|Description|
-|-|-|
-|[![FZF](https://img.shields.io/badge/fzf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/junegunn/fzf)|Extremely customizable|
-|[![Skim](https://img.shields.io/badge/skim%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/lotabout/skim)|Not as customizable as FZF, [it's exclusive feature](https://github.com/lotabout/skim#differences-to-fzf) isn't useful enough to use it over FZF|
-|[![FZY](https://img.shields.io/badge/fzy%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/jhawthorn/fzy)|Super fast and minimalistic, other than that it have nothing|
+> _Also check out [Awesome console services](https://github.com/chubin/awesome-console-services)!_
 
 </details>
 
 ### 📊 System monitor
 
-|Name|Description|
-|-|-|
-|[![PS](https://img.shields.io/badge/ps%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://en.wikipedia.org/wiki/Ps_(Unix)) !|Builtin to almost all `*NIX` system, it follow the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy)|
-|[![Procs](https://img.shields.io/badge/procs%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/dalance/procs)|A replacement for `ps` written in [Rust](https://www.rust-lang.org), lighter than most other options but still pretty bloat compared to the real real `ps`|
-|[![Glances](https://img.shields.io/badge/glances%20-%2359D16C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://nicolargo.github.io/glances)|Have the most functionality|
-|[![Btop++](https://img.shields.io/badge/btop++%20-%23FF0000.svg?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF)](https://github.com/aristocratos/btop)|Style and _Hackerman_ looking but a bit clutter|
-|[![Gotop](https://img.shields.io/badge/gotop%20-%23C1392B.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/xxxserxxx/gotop)|Clean and _gamer_ looking|
-|[![Htop](https://img.shields.io/badge/htop%20-%2330B0C0.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://htop.dev)|Meh, Glances is better|
+<sup>**list of [task managers](https://wiki.archlinux.org/title/List_of_applications#System_monitors) and [system monitors](https://wiki.archlinux.org/title/List_of_applications#System_monitors)**</sup>
 
-> _For more, take a look at [Top's alternatives](https://github.com/xxxserxxx/gotop#alternatives)._
+_#TODO_
 
 ### 🎨 Color schemes manager
 
@@ -493,15 +474,14 @@ I don't need a color schemes manager anymore. I realize that:
   - GUI applications that aren't easy/impossible to theme.
   - TUI applications configured to utilize the terminal default colors therefore adapt automatically when the terminal change colors.
 2. The only two things that I want to manage their appearance are the terminal and the windows manager. Which I want a lot of control not just over their color but also font, opacity... That writing my own script to manage would be a way better approach.
+3. I don't change my color schemes much often.
 
 <details>
 <summary>My old ranking</summary>
 
-|Name|Description|
-|-|-|
-|[![Flavours](https://img.shields.io/badge/flavours%20-%233681AB.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/misterio77/flavours)|A manager/builder for [Base16](http://www.chriskempson.com/projects/base16): the biggest color scheme ecosystem, but can only set 8 terminal's colors|
-|[![Wpgtk](https://img.shields.io/badge/wpgtk%20-%23EF5350.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/deviantfero/wpgtk)|Pywal with some more feature and can set 16 terminal's colors|
-|[![Pywal](https://img.shields.io/badge/pywal%20-%23F1F1F1.svg?style=for-the-badge&logo=python&logoColor=333333)](https://github.com/dylanaraps/pywal)|A pretty good schemes manager has supported [a decent amount of software](https://github.com/dylanaraps/pywal/wiki/Customization#table-of-contents), but can only set 8 terminal's colors|
-|[![BUI](https://img.shields.io/badge/bui%20-%23F7CA88.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://github.com/superb-ui/bui)|It's was created for my personal uses, at that point i thought that config with environment variables would be a good idea... It's not, please don't use this, it's very janky|
+1. [**Flavours**](https://github.com/misterio77/flavours) : A manager/builder for [Base16](http://www.chriskempson.com/projects/base16): the biggest color scheme ecosystem, but can only set 8 terminal's colors.
+2. [**Wpgtk**](https://github.com/deviantfero/wpgtk) : Pywal with some more feature and can set 16 terminal's colors.
+3. [**Pywal**](https://github.com/dylanaraps/pywal) : A pretty good schemes manager has supported [a decent amount of software](https://github.com/dylanaraps/pywal/wiki/Customization#table-of-contents), but can only set 8 terminal's colors.
+4. [**BUI**](https://github.com/superb-ui/bui) : It's was created for my personal uses, at that point i thought that config with environment variables would be a good idea... It's not, please don't use this, it's very janky.
 
 </details>
