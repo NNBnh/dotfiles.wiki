@@ -136,7 +136,7 @@ my workflow can be summed up like this:
 
 <sup>Basically "Less is more".<sup>
 
-I have explain why I prefer floating WM over tiling WM on [WHICH](https://github.com/NNBnh/dots/wiki/which#-windows-manager) so go check it out then come back. After reading that you must have notice that I alway full screen every apps, so how do I manipulate windows and navigate between them? The answer: I use `menu4all`, a script to launch a menu that:
+I have explain why I prefer floating WM over tiling WM on [WHICH](https://github.com/NNBnh/dots/wiki/which#-windows-manager) so go check it out then come back. After reading that you must have notice that I alway full screen every apps, so how do I manipulate windows and navigate between them? The answer: I use `menu4all`, a menu that:
 - Display time and battery percent.
 - List all windows and WM actions with a prefix characters.
 - Similar to [link hints](https://lydell.github.io/LinkHints), if user type out that 1-2 prefix characters it will switch to that window or perform that action.
