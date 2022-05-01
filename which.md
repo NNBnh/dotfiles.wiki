@@ -30,7 +30,7 @@ The lists have been sorted by most recommended to the least.
 |-|-|-|-|-|-|
 |[![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Minimalism|`*NIX`, advance|Flexible|It has the 2nd largest package library (just behind Arch), it's like [Gentoo](https://www.gentoo.org) (meaning you have to wait for it to build everything) but after that, you will have a nice, clean system. Every time you rebuild the OS it will save a generation so if your system some how break you can alway roll back|
 |[![Void Linux](https://img.shields.io/badge/void_linux%20-%23478061.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://voidlinux.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Minimalism|`*NIX`, advance, stable|Flexible|Enter the void and get the best of everything, the package list is rich! It's may not as rich as Arch but it's easier to install (no more tinkering with AUR and break the whole system) and a bit more stable. The installation is hardcore but way easier than Arch and the system files manager is more organized similar to BSD|
-|[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Light|`*NIX`, advance|Flexible|I used to play with Arch BTW. An advanced distribution for an OS ricer. It has the largest number of packages due to [AUR](https://aur.archlinux.org), you don't have to install many packages manually but at the cost of breaking your system at any point. If you find Arch is too hard to install, try [Archfi](https://github.com/MatMoul/archfi)|
+|[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Light|`*NIX`, advance|Flexible|I used to play with Arch BTW. An advanced distribution for an OS ricer. It has the largest number of packages due to [AUR](https://aur.archlinux.org), you don't have to install many packages manually but at the cost of breaking your system at any point|
 |[![Debian](https://img.shields.io/badge/debian%20-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=FFFFFF)](https://www.debian.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Light|`*NIX`, most stable|Flexible|Very very stable but a bit lacking in software compared to Arch and Void. It's not that bad, you'll still find most of the stuff you want but it lacks a lot of cool packages for an OS ricer (you can still install it manually)|
 |[![Manjaro](https://img.shields.io/badge/manjaro%20-%2335BF5C.svg?style=for-the-badge&logo=manjaro&logoColor=FFFFFF)](https://manjaro.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Bloat|`*NIX`, advance, addition|Flexible|Arch based distro a.k.a Arch for n00b, recommend over Debian (and Debian based distro) if you are a thinker|
 |[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com) [![Pop!_OS](https://img.shields.io/badge/pop!__os%20-%23FAA41A.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](https://pop.system76.com) [![Elementary OS](https://img.shields.io/badge/elementary_os%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io) [![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org)|Meh|Bloat|`*NIX`, most stable, addition|Flexible|Debian based distro a.k.a Debian for n00b, recommend if you are not a thinker|
@@ -174,6 +174,14 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 I no longer use a dedicated files manager,
 I instead have a more minimal approach for files management through my shell (learn more on [this article](https://github.com/NNBnh/dots/wiki/files-manager)).
 
+> 📢 **Honorable Mention**:
+>
+> [![RPG CLI](https://img.shields.io/badge/rpg_cli%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/facundoolano/rpg-cli)
+>
+> **Your filesystem as a dungeon!**
+>
+> It's command-line interface can be used as a `cd` replacement where you randomly encounter enemies as you change directories.
+
 <details>
 <summary>My old ranking</summary>
 
@@ -194,6 +202,7 @@ I instead have a more minimal approach for files management through my shell (le
 > |Name|UI|Weight|Description|
 > |-|-|-|-|
 > |[![Files](https://img.shields.io/badge/files%20-%23FFFFFF.svg?style=for-the-badge&logo=windows&logoColor=333333)](https://github.com/files-community/Files)|GUI|Meh|"An enthusiast take on what a modern file explorer should be", it's only run on Windows but it's a good alternative to _file explorer_|
+> |[![CliFM](https://img.shields.io/badge/clifm%20-%232A2A2A.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/leo-arch/clifm)|Semi CLI|Light|Shell-like terminal file manager, a pretty cool concept but I wish to have all of it's feature on the shell I'm using and not have to enter a new shell that only good for files management|
 
 </details>
 
@@ -261,7 +270,8 @@ Similar to media player, the browser can view local images acceptable.
 
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
-|[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Have the best default, its ideology is very similar to Kakoune but it have a way better design. Also Helix have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features)|
+|[![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Probably the best designed text editor that I know of. It's have a strong Ideology, more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune. Still in development|
+|[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Its ideology is very similar to Kakoune but it have a way better design. Also Helix have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features) but some time feel really bloated|
 |[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular|
 |[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a lot of epic GUI](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
 |[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a shitty GUI](https://vimhelp.org/gui.txt.html)|Light|Easy|[_Neovim > Vim_](https://neovim.io/doc/user/nvim.html#nvim-from-vim)|
