@@ -28,7 +28,6 @@ There are various approaches to managing your dotfiles, one of them are [Home ma
 
 ## 🧰 Applications & Utilities
 
-- [**WH.I.CH**](https://github.com/NNBnh/dots/wiki/which) [=](https://github.com/NNBnh "NNB's Github page") List of software that I have experience and knowledge of, what i choose and **why i choose**.
 - [**List of applications/Utilities**](https://wiki.archlinux.org/index.php/List_of_applications/Utilities) [=](https://wiki.archlinux.org "Arch Wiki") Applications list from [Arch Wiki](https://wiki.archlinux.org).
 - [**ALTERNATIVES TO BLOATWARE**](https://github.com/mayfrost/guides/blob/master/ALTERNATIVES.md) [=](https://github.com/mayfrost "Mayfrost's Github page") The list is built pointing to software that has alternatives with less dependencies, and addressing dependencies was the easy thing.
 - [**Vince's repositories**](https://github.com/vinceliuice?tab=repositories) [=](https://github.com/vinceliuice "Vince's Github page") Vince makes a lot of themes for many desktop environments like GTK, KDE, cursor, icons...
@@ -42,7 +41,6 @@ There are various approaches to managing your dotfiles, one of them are [Home ma
 - [**Brodie Robertson's Youtube channel**](https://www.youtube.com/c/BrodieRobertson) [=](https://github.com/BrodieRobertson "Brodie Robertson's Github page") He is _'the cooler DistroTube'_.
 - [**Wolfgang's Youtube channel**](https://www.youtube.com/c/WolfgangsChannel) [=](https://github.com/notthebee "Wolfgang's Github page") He doesn't make videos very often but each of his work is extremely quality and covers many interesting topics in deep analysis.
 - [**Luke Smith's Youtube channel**](https://www.youtube.com/c/LukeSmithxyz) [=](https://github.com/LukeSmithxyz "Luke Smith's Github page") The classic Linux man.
-- [**Home Manager's Configuration Options**](https://nix-community.github.io/home-manager/options.html) [=](https://github.com/nix-community "Nix community") Handy for Home Manager user.
 
 ## 📢 Highlights
 
