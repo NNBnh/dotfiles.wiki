@@ -22,7 +22,7 @@ This is just a small list of guides on system configuration from the command lin
 
 ## 🖱️ Devices
 
-- [Sound](https://alsa.opensrc.org/Amixer)
+- [Sound](https://cheat.sh/pactl)
 - [Keyboard](https://wiki.archlinux.org/title/Category:Keyboard_configuration)
 - [Mouse](https://wiki.archlinux.org/title/Category:Mice)
 - [Touchpad](https://wiki.archlinux.org/title/Touchpad_Synaptics)
