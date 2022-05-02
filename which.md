@@ -2,7 +2,14 @@
 <p align="center"><i>Why ~ ?</i></p>
 <p align="center"><a href="https://www.youtube.com/watch?v=F5GjEwI8wEA"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/281/thinking-face_1f914.png"></a></p>
 
+|Name|Aesthetic|Ligatures|Description|
+
+1. [**Iosevka**](https://typeof.net/Iosevka) ! by [Belleve](https://github.com/be5invis): _Iosevka Curly_ is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono).
+2. [**JetBrains Mono**](https://www.jetbrains.com/lp/mono) from [JetBrains](https://www.jetbrains.com) : .
+3. [**FiraCode**](https://github.com/tonsky/FiraCode) : The base font ([Fira mono](https://mozilla.github.io/Fira)) is made by [Mozilla](https://www.mozilla.org), the ligatures variant (Fira code) is made by [Nikita Prokopov](https://github.com/tonsky), highly recommended if you are a coder and you only care about ligatures.
+
 ## 💡 About
+
 People may ask:
 
 > Why?
@@ -16,18 +23,12 @@ The lists have been sorted by most recommended to the least.
 
 ### 💾 Operating system
 
+<sup>**[Distro Chooser](https://distrochooser.de)**</sup>
+
 _#TODO_
 
-|Name|Conscience|Weight|Packages and software|Customizable|Description|
-|-|-|-|-|-|-|
-|[![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Minimalism|`*NIX`, advance|Flexible|It has the 2nd largest package library (just behind Arch), it's like [Gentoo](https://www.gentoo.org) (meaning you have to wait for it to build everything) but after that, you will have a nice, clean system. Every time you rebuild the OS it will save a generation so if your system some how break you can alway roll back|
-|[![Void Linux](https://img.shields.io/badge/void_linux%20-%23478061.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://voidlinux.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Minimalism|`*NIX`, advance, stable|Flexible|Enter the void and get the best of everything, the package list is rich! It's may not as rich as Arch but it's easier to install (no more tinkering with AUR and break the whole system) and a bit more stable. The installation is hardcore but way easier than Arch and the system files manager is more organized similar to BSD|
-|[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Light|`*NIX`, advance|Flexible|I used to play with Arch BTW. An advanced distribution for an OS ricer. It has the largest number of packages due to [AUR](https://aur.archlinux.org), you don't have to install many packages manually but at the cost of breaking your system at any point|
-|[![Debian](https://img.shields.io/badge/debian%20-%23A81D33.svg?style=for-the-badge&logo=debian&logoColor=FFFFFF)](https://www.debian.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Light|`*NIX`, most stable|Flexible|Very very stable but a bit lacking in software compared to Arch and Void. It's not that bad, you'll still find most of the stuff you want but it lacks a lot of cool packages for an OS ricer (you can still install it manually)|
-|[![Manjaro](https://img.shields.io/badge/manjaro%20-%2335BF5C.svg?style=for-the-badge&logo=manjaro&logoColor=FFFFFF)](https://manjaro.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Bloat|`*NIX`, advance, addition|Flexible|Arch based distro a.k.a Arch for n00b, recommend over Debian (and Debian based distro) if you are a thinker|
-|[![Ubuntu](https://img.shields.io/badge/ubuntu%20-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)](https://ubuntu.com) [![Pop!_OS](https://img.shields.io/badge/pop!__os%20-%23FAA41A.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](https://pop.system76.com) [![Elementary OS](https://img.shields.io/badge/elementary_os%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io) [![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org)|Meh|Bloat|`*NIX`, most stable, addition|Flexible|Debian based distro a.k.a Debian for n00b, recommend if you are not a thinker|
-|[![Windows](https://img.shields.io/badge/windows_9%20-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://www.microsoft.com/en-gb/software-download/windows10)|Evil|Very bloat|Legacy, games|Limit|Windows 10 with [windows 10 Debloater](https://github.com/sycnex/windows10debloater). As an OS ricer and a dev, Windows has a lot of limitations, hard to customize, most CLI tool isn't as good and easy to use as it is with `*NIX` even with [`wsl`](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux). Still handy to have in some cases|
-|[![Mac OS](https://img.shields.io/badge/mac_os%20-%23999999.svg?style=for-the-badge&logo=apple&logoColor=FFFFFF)](https://www.apple.com/macos)|Evil|Very bloat|`*NIX`, stable, expensive|Limit|Have the best default _out of the box_ experience, you need a MacBook (which is expensive) or good luck try to [Hackintosh](https://community.hackintoshshop.com). Recommend if you are really not a thinker or you are an Apple fan|
+[![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org)
+[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)
 
 > _If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434):_
 >
@@ -41,23 +42,27 @@ _#TODO_
 
 ### 🏞️ Desktop environment
 
-_#TODO_
+<sup>**[List of desktop environments](https://wiki.archlinux.org/title/Desktop_environment#List_of_desktop_environments)**</sup>
 
 Desktop environment are bloat and I now only use windows manager.
 Using just windows manager is hard and take time to config and get used to,
 other than that a windows manager can give you endless customizability freedom to build your lightning fast workflow.
 
+> _Want to ditch the DE but feel missing the config app? Check out how to do [Setting from CLI](https://github.com/NNBnh/dots/wiki/setting)._
+
 <details>
 <summary>My old ranking</summary>
 
+_#TODO_
+
 |Name|Weight|Customizable|Description|
 |-|-|-|-|
-|[![KDE Plasma](https://img.shields.io/badge/kde%20-%231D99F3.svg?style=for-the-badge&logo=kde&logoColor=FFFFFF)](https://www.kde.org/plasma-desktop)|Normal|Semi advance|A [KDE](https://develop.kde.org/products/frameworks) base desktop environment, this is the most advanced and easy to customize desktop environment, it's perfect for new Linux user that looking to customizability because it can be rice to how ever you desire|
-|[![Gnome](https://img.shields.io/badge/gnome%20-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](www.gnome.org)|Normal|Normal|A [GTK](https://www.gtk.org) base desktop environment, it's very polished and consistent in design but it's very restrictive in terms of customization and you have to commit to it's workflow|
-|[![Pantheon](https://img.shields.io/badge/pantheon%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io)|Normal|Meh|An [Mac OS](https://www.apple.com/macos) looking desktop environment, it's very well designed|
-|[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect|
-|[![LXDE](https://img.shields.io/badge/lxde%20-%23ED4933.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://www.lxde.org)|Very light|Advance|LXDE embodies the traditional [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability, recommend to use as a backup desktop environment along side your window manager|
-|[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org)|Light|Advance|Like LXDE, XFCE embodies the traditional [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), it is actually slower than KDE so it's not recommend to use it over KDE but could also be used as a backup desktop environment along side your window manager|
+|[![KDE Plasma](https://img.shields.io/badge/kde%20-%231D99F3.svg?style=for-the-badge&logo=kde&logoColor=FFFFFF)](https://www.kde.org/plasma-desktop)|Normal|Semi advance|A [KDE](https://develop.kde.org/products/frameworks) base desktop environment, this is the most advanced and easy to customize desktop environment, it's perfect for new Linux user that looking to customizability because it can be rice to how ever you desire.|
+|[![Gnome](https://img.shields.io/badge/gnome%20-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](www.gnome.org)|Normal|Normal|A [GTK](https://www.gtk.org) base desktop environment, it's very polished and consistent in design but it's very restrictive in terms of customization and you have to commit to it's workflow.|
+|[![Pantheon](https://img.shields.io/badge/pantheon%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io)|Normal|Meh|An [Mac OS](https://www.apple.com/macos) looking desktop environment, it's very well designed.|
+|[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect.|
+|[![LXDE](https://img.shields.io/badge/lxde%20-%23ED4933.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://www.lxde.org)|Very light|Advance|LXDE embodies the traditional [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability, recommend to use as a backup desktop environment along side your window manager.|
+|[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org)|Light|Advance|Like LXDE, XFCE embodies the traditional [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy), it is actually slower than KDE so it's not recommend to use it over KDE but could also be used as a backup desktop environment along side your window manager.|
 
 </details>
 
@@ -65,41 +70,35 @@ other than that a windows manager can give you endless customizability freedom t
 
 ### 🪟 Windows manager
 
-_#TODO_
+<sup>**[List of windows managers](https://wiki.archlinux.org/title/Window_manager#List_of_window_managers)**</sup>
 
-I used to use an advanced tiling wm but after I read [this post](http://xahlee.info/linux/why_tiling_window_manager_sucks.html), I switching to using a floating wm. When I first reading the post, I hate it, I think this is stupid, he just using the wrong way... But then I realize that my workflow rarely need tiling windows in a complex way to begin with:
-- When I'm using GUI app with my [pointer device](https://github.com/NNBnh/dots/wiki/keyboard#%EF%B8%8F-pointer-device), I alway full screen the apps.
+I used to use an advanced tiling WM but after I read [this post](http://xahlee.info/linux/why_tiling_window_manager_sucks.html), I switching to using a floating WM. When I first reading the post, I hate it, I think it is stupid, he just using the wrong way... But then I realize that my workflow rarely need tiling windows in a complex way to begin with:
+- When I'm using GUI app with my [pointer device](https://github.com/NNBnh/dots/wiki/keyboard#%EF%B8%8F-pointer-device), I always full screen the apps.
 - When using the terminal or text editor, I just want to look at the focus window and see no value of looking at 3-4 terminal at the same time.
 - Tiling 3-4 windows on the screen make everything cramped, the only advantage of this is to easily interact things between windows with a mouse which contradict with my keyboard focus workflow.
 - The most complex tiling that I ever done is tiling the text editor and the document side to side, and even then I rarely rarely do so.
 
-|Name|Description|
-|-|-|
-|[![Berry](https://img.shields.io/badge/berry%20-%237253ED.svg?style=for-the-badge&logo=raspberry-pi&logoColor=FFFFFF)](https://berrywm.org) !|The most minimal WM in both size and design|
-|[![Worm](https://img.shields.io/badge/berry%20-%23FFFFFF.svg?style=for-the-badge&logo=nim&logoColor=333333)](https://github.com/codic12/worm)|It's also have a light tiling mode, some design are more minimal than Berry but overall is bloater|
-|[![Wayfire](https://img.shields.io/badge/wayfire%20-%23333333.svg?style=for-the-badge&logo=freecodecamp&logoColor=FFFFFF)](https://wayfire.org)|A simple Wayland compositor but still bloat|
-|[![NoWM](https://img.shields.io/badge/nowm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/K4zoku/nowm)|managing windows from TTY, it is too little!|
-|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Bloat... but pretty stable|
-
 <details>
 <summary>My old ranking</summary>
+
+_#TODO_
 
 > _The less widgets (bar, menu) the windows manager have, the lighter and better it is._
 >
 > _(this has been explained in [Windows manager's jobs](https://github.com/NNBnh/dots/wiki/wm-job))._
 
-|Name|[Structure](https://github.com/NNBnh/dots/wiki/structure)|[Bar](https://en.wikipedia.org/wiki/Taskbar)|[Menu](https://en.wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://en.wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
+|Name|[Structure](https://github.com/NNBnh/dots/wiki/structure)|[Bar](https://wikipedia.org/wiki/Taskbar)|[Menu](https://wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
 |-|-|-|-|-|-|-|-|
 |[![Qtile](https://img.shields.io/badge/qtile%20-%233776AB.svg?style=for-the-badge&logo=quicktime&logoColor=FFFFFF)](http://www.qtile.org) !|Tree|Yes|No|Border|Easy|[Python](https://www.python.org)|With [Plasma](https://github.com/numirias/qtile-plasma) it can be use tree-base tiling system like I3 and Sway but because Qtile is [Python-base](https://www.python.org), it's way more hackable|
-|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3)|Tree|Yes|No|Tabsbar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is two of the best windows manager because it's using tree-base tiling system, this allows for more flexible layouts than the list-based approach used by other windows manager|
+|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3)|Tree|Yes|No|Tabsbar|Easy|[Plain text](https://wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is two of the best windows manager because it's using tree-base tiling system, this allows for more flexible layouts than the list-based approach used by other windows manager|
 |[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge&logo=analogue&logoColor=FFFFFF)](https://herbstluftwm.org)|Tree|No|No|Border|Normal|Script|A blend between I3 (Tree tiling structure) and Xmonad (dynamic)|
 |[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge&logo=tiktok&logoColor=FFFFFF)](https://github.com/baskerville/bspwm)|Binary tree|No|No|Border|Normal|Script|My first windows manager, very minimalistic but it's using **binary** tree tiling system which is confusing|
-|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge&logo=the-spriters-resource&logoColor=FFFFFF)](https://github.com/conformal/spectrwm)|Dynamic list|Yes|Yes|Border|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|Xmonad but better|
+|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge&logo=the-spriters-resource&logoColor=FFFFFF)](https://github.com/conformal/spectrwm)|Dynamic list|Yes|Yes|Border|Easy|[Plain text](https://wikipedia.org/wiki/Plain_text)|Xmonad but better|
 |[![Xmonad](https://img.shields.io/badge/xmonad%20-%235D4F85.svg?style=for-the-badge&logo=haskell&logoColor=FFFFFF)](https://xmonad.org)|Dynamic list|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|A dynamic windows manager but lighter and way easier to config than Awesome WM|
 |[![Awesome WM](https://img.shields.io/badge/awesomewm%20-%23535D6C.svg?style=for-the-badge&logo=awesomewm&logoColor=FFFFFF)](https://awesomewm.org)|Dynamic list|Yes|Yes|Advance|Hard|[Lua](https://www.lua.org)|It's have a powerful widget system that can be any UI elements from taskbar to menu, dashboard, lockscreen..., its takes a lot of time to config and you have to learn [Awesome API](https://awesomewm.org/apidoc/index.html)|
-|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://en.wikipedia.org/wiki/Plain_text)|Awesome WM without widgets|
-|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://en.wikipedia.org/wiki/Init)|Openbox but a bit more advance|
-|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://en.wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|User friendly, it's window decoration isn't as good as other|
+|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://wikipedia.org/wiki/Plain_text)|Awesome WM without widgets|
+|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://wikipedia.org/wiki/Init)|Openbox but a bit more advance|
+|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|User friendly, it's window decoration isn't as good as other|
 |[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic list|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile DWM yourself to config which it's suck more, just use Awesome WM which it's _secretly_ a fork of DWM|
 
 </details>
@@ -108,14 +107,16 @@ I used to use an advanced tiling wm but after I read [this post](http://xahlee.i
 
 ### ➖ Bar
 
-_#TODO_
+<sup>**[List of bars](https://wiki.archlinux.org/title/List_of_applications#Taskbars)**</sup>
 
-All I used to need a bar to show me time, list all workspace with windows and mark the current workspace. But now I can ditch it because don't need any of this any more:
-- I have a clock at my desk and I wear a watch if I go outside.
-- I switch my workflow to only use a single workspace now.
+All I used to need a bar to show me time, battery percent and windows list.
+But now no longer need it because I prefer to use applications in full screen,
+then display those information on [`menu4all`](https://github.com/NNBnh/dots/wiki/keyboard#-workflow).
 
 <details>
 <summary>My old ranking</summary>
+
+_#TODO_
 
 |Name|Description|
 |-|-|
@@ -139,11 +140,7 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 
 _#TODO_
 
-|Name|Aesthetic|Ligatures|Description|
-|-|-|-|-|
-|[Iosevka](https://typeof.net/Iosevka) !|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Good|Made by [Belleve](https://github.com/be5invis), _Iosevka Curly_ is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono)|
-|[JetBrains](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), a perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
-|[FiraCode](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|The base font ([Fira mono](https://mozilla.github.io/Fira)) is made by [Mozilla](https://www.mozilla.org), the ligatures variant (Fira code) is made by [Nikita Prokopov](https://github.com/tonsky), highly recommended if you are a coder and you only care about ligatures|
+
 
 <br>
 
@@ -177,7 +174,7 @@ _#TODO_
 
 _#TODO_
 
-|Name|[Ligatures](https://en.wikipedia.org/wiki/Ligature_(writing))|Graphics rendering|Weight|Customizable|Description|
+|Name|[Ligatures](https://wikipedia.org/wiki/Ligature_(writing))|Graphics rendering|Weight|Customizable|Description|
 |-|-|-|-|-|-|
 |[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty) !|Yes|[Best](https://sw.kovidgoyal.net/kitty/graphics-protocol.html)|Bloat|Easy|It has everything i need but also has a lot of bloated features that conflict with a terminal multiplexer or other tool|
 |[![WezTerm](https://img.shields.io/badge/wezterm%20-%234D49ED.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://wezfurlong.org/wezterm)|Yes|Best [*](https://sw.kovidgoyal.net/kitty/graphics-protocol.html "Kitty graphics support")|Bloat|Semi easy|Somewhat more bloat compared to Kitty|
@@ -205,7 +202,7 @@ I instead have a more minimal approach for files management through my shell (le
 
 |Name|UI|Weight|Description|
 |-|-|-|-|
-|[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|TUI|Light|Very customizable and follows the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
+|[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|TUI|Light|Very customizable and follows the [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
 |[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|GUI (Cinnamon)|Less meh|It has everything a backup files manager should have|
 |[![XPLR](https://img.shields.io/badge/xplr%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/sayanarijit/xplr)|TUI|Light|Although it's UI kind of overwhelming, it's extremely hackable and integrate well with other `cli` tools|
 |[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/jarun/nnn)|TUI|Bloat|Way faster and more customizble than Ranger with [too many features](https://github.com/jarun/nnn#features)|
@@ -279,9 +276,9 @@ Web browser + Document viewer + Image viewer + Media player + Office suite ([Onl
 
 |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 |-|-|-|-|-|-|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, it integrate very well will [Home manager](https://github.com/nix-community/home-manager)|
-|[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"|
-|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Meh](https://www.privacyguides.org/browsers)|Good|_UnGoogle Chromium > Brave_|
+|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, it integrate very well will [Home manager](https://github.com/nix-community/home-manager)|
+|[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"|
+|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Meh](https://www.privacyguides.org/browsers)|Good|_UnGoogle Chromium > Brave_|
 |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing|
 |[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome|
 
@@ -304,17 +301,17 @@ _#TODO_
 
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
-|[![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Probably the best designed text editor that I know of. It's have a strong Ideology, more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune. Still in development|
-|[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Its ideology is very similar to Kakoune but it have a way better design. Also Helix have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features) but some time feel really bloated|
-|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular|
-|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a lot of epic GUI](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
-|[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a shitty GUI](https://vimhelp.org/gui.txt.html)|Light|Easy|[_Neovim > Vim_](https://neovim.io/doc/user/nvim.html#nvim-from-vim)|
-|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|GUI and a shitty TUI|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
-|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|GUI|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
-|[![VScode](https://img.shields.io/badge/vscode%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://code.visualstudio.com)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Bloat|Advance|[_VScodium > VScode_](https://vscodium.com/#why)|
-|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Meh|Semi advance|Booting up a bit slow, more customizable (but harder) than VScode and VScodium|
+|[![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Probably the best designed text editor that I know of. It's have a strong Ideology, more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune. Still in development|
+|[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Its ideology is very similar to Kakoune but it have a way better design. Also Helix have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features) but some time feel really bloated|
+|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular|
+|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a lot of epic GUI](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
+|[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a shitty GUI](https://vimhelp.org/gui.txt.html)|Light|Easy|[_Neovim > Vim_](https://neovim.io/doc/user/nvim.html#nvim-from-vim)|
+|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|GUI and a shitty TUI|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
+|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|GUI|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
+|[![VScode](https://img.shields.io/badge/vscode%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://code.visualstudio.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Bloat|Advance|[_VScodium > VScode_](https://vscodium.com/#why)|
+|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Meh|Semi advance|Booting up a bit slow, more customizable (but harder) than VScode and VScodium|
 |[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|GUI|Meh|Meh|Booting up very fast, (often pop up asking you to buy license but you can use it forever, just like Winrar)|
-|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
+|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
 
 <br>
 
@@ -331,8 +328,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
 |-|-|-|-|-|-|
-|[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Meh|Best|Good|If someone asks me what drawing software they should use, i will recommend Krita. It is highly customizable/extensible. Krita focuses a lot on drawing but is not perfect for manipulating images|
-|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very good|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org)). It's a pretty good image manipulation|
+|[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|Best|Good|If someone asks me what drawing software they should use, i will recommend Krita. It is highly customizable/extensible. Krita focuses a lot on drawing but is not perfect for manipulating images|
+|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very good|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org)). It's a pretty good image manipulation|
 |[![Photopea](https://img.shields.io/badge/photopea%20-%2318A497.svg?style=for-the-badge&logo=photopea&logoColor=FFFFFF)](https://www.photopea.com)|Meh|Good|Meh|Good|Image editor but it's a web app, pretty good for a quick picture edit|
 |[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)|Meh|Good|Meh|Good|Another web app image editor, this is my first image editor that i use (other than MS paint), it used to have fewer ads than the last time i check|
 |[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|Meh|Best|Meh|Good|Best alternative to Photoshop|
@@ -342,7 +339,7 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 >
 > |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
 > |-|-|-|-|-|-|
-> |[![Aseprite](https://img.shields.io/badge/aseprite%20-%237D929E.svg?style=for-the-badge&logo=aseprite&logoColor=FFFFFF)](https://www.aseprite.org)|[OSS](https://en.wikipedia.org/wiki/Open-source_software)|Meh|Meh|Best|Pixel art focus drawing tool|
+> |[![Aseprite](https://img.shields.io/badge/aseprite%20-%237D929E.svg?style=for-the-badge&logo=aseprite&logoColor=FFFFFF)](https://www.aseprite.org)|[OSS](https://wikipedia.org/wiki/Open-source_software)|Meh|Meh|Best|Pixel art focus drawing tool|
 
 </details>
 
@@ -366,7 +363,7 @@ _#TODO_
 
 |Name|Conscience|2D|3D|Weight|Description|
 |-|-|-|-|-|-|
-|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Semi meh|Very light|Godot is the fastest growing game engine. It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game. Godot is also free so give it a try first|
+|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Semi meh|Very light|Godot is the fastest growing game engine. It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game. Godot is also free so give it a try first|
 |[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)|Meh|Good|Very meh|Light|GameMaker 2D is alright, just don't think about making a 3D game with it|
 |[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game|
 |[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version|
@@ -375,7 +372,7 @@ _#TODO_
 >
 > |Name|Conscience|2D|3D|Weight|Description|
 > |-|-|-|-|-|-|
-> |[![TIC-80](https://img.shields.io/badge/tic--80%20-%2341A6F6.svg?style=for-the-badge&logo=retroarch&logoColor=FFFFFF)](https://tic80.com/) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very light|Probably the best [fantasy consoles](https://en.wikipedia.org/wiki/Fantasy_video_game_console), it's support a bunch of languages (Lua, Ruby, ...), everything you need is built-in and with enough freedom|
+> |[![TIC-80](https://img.shields.io/badge/tic--80%20-%2341A6F6.svg?style=for-the-badge&logo=retroarch&logoColor=FFFFFF)](https://tic80.com/) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very light|Probably the best [fantasy consoles](https://wikipedia.org/wiki/Fantasy_video_game_console), it's support a bunch of languages (Lua, Ruby, ...), everything you need is built-in and with enough freedom|
 
 <br><br><br>
 
@@ -387,7 +384,7 @@ _#TODO_
 
 > _I rank these shells only by it's interactive usage and some light shell scripting._
 
-> _This list dosen't include specs comparison. For that, take a look at [Comparison of command shells](https://en.wikipedia.org/wiki/Comparison_of_command_shells)._
+> _This list dosen't include specs comparison. For that, take a look at [Comparison of command shells](https://wikipedia.org/wiki/Comparison_of_command_shells)._
 
 [![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh) !
 - Basically [Python](https://www.python.org) (yes, the real interactive Python) with better shell integration.
@@ -429,7 +426,7 @@ _#TODO_
 
 ### 📜 Scripting language
 
-<sup>**[List of scripting languages](https://en.wikipedia.org/wiki/Scripting_language)**</sup>
+<sup>**[List of scripting languages](https://wikipedia.org/wiki/Scripting_language)**</sup>
 
 [![Ruby](https://img.shields.io/badge/ruby%20-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=FFFFFF)](https://www.ruby-lang.org) !
 - Because of the significant similarity to shell script, it's the best alternative to shell script.
@@ -447,13 +444,13 @@ _#TODO_
 - It's one of the most popular scripting language, it's easy to write but run a bit slow.
 - Although it isn't as portable as shell script, it's still pre-install on many big OS or come with many popular software.
 
-[![Shell](https://img.shields.io/badge/shell%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://en.wikipedia.org/wiki/POSIX)
-- Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts (e.g: [Dash](http://gondor.apana.org.au/~herbert/dash)), this mean the products can be easily install and run on any `*NIX` OS without much dependencies.
+[![Shell](https://img.shields.io/badge/shell%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wikipedia.org/wiki/POSIX)
+- Any [`POSIX` compliance](https://wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts (e.g: [Dash](http://gondor.apana.org.au/~herbert/dash)), this mean the products can be easily install and run on any `*NIX` OS without much dependencies.
 - The language is quite easy to write small CLI utilities but if the product has more than 50 lines of code it will be really frustrating to maintain, for that reason I now switch to some more main stream scripting language.
 - (But if you still want to write shell script I highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck)).
 
 [![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)
-- Although it's better than Bash, Perl is less portable than Bash and have many [Criticism](https://en.wikipedia.org/wiki/Perl#Criticism).
+- Although it's better than Bash, Perl is less portable than Bash and have many [Criticism](https://wikipedia.org/wiki/Perl#Criticism).
 
 [![Bash](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)
 - Doesn't better much than Dash and doesn't even that portable.
