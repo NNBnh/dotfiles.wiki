@@ -196,9 +196,7 @@ I instead have a more minimal approach for files management through my shell (le
 
 > 📢 **Honorable Mention**
 >
-> [![RPG CLI](https://img.shields.io/badge/rpg_cli%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/facundoolano/rpg-cli)
->
-> **Your filesystem as a dungeon!**
+> [**RPG CLI**](https://github.com/facundoolano/rpg-cli) : _"Your filesystem as a dungeon!"_
 >
 > It's command-line interface can be used as a `cd` replacement where you randomly encounter enemies as you change directories.
 
@@ -348,6 +346,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 </details>
 
+<br>
+
 ### 🎥 Graphic editor
 
 |[![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)|Motion graphics + 3D modeling + Drawing + Video editor|
@@ -383,44 +383,80 @@ _#TODO_
 
 ### 🐚 Interactive shell
 
-_#TODO_
+<sup>**[List of shell](https://wiki.archlinux.org/title/Command-line_shell#List_of_shells) and [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells)**</sup>
 
 > _I rank these shells only by it's interactive usage and some light shell scripting._
->
+
 > _This list dosen't include specs comparison. For that, take a look at [Comparison of command shells](https://en.wikipedia.org/wiki/Comparison_of_command_shells)._
 
-|Name|Description|
-|-|-|
-|[![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh) !|Basically  [Python](https://www.python.org) (yes, the real interactive [Python](https://www.python.org)) with better shell integration, what make this (IMHO) better than Powershell is because [Python](https://www.python.org) is already a popular alternative to BASH in shell scripting and Xonsh come with [many interactive features](https://xon.sh/contents.html#comparison) which Powershell lacking|
-|[![Elvish](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)|This shell is like if Powershell's modern language features are combined with FISH's interactive features, it's built-in menu system is extremely powerful, it can become a tab completion selector, command/directory history searcher and even a files manager|
-|[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)|It's the most popular non-`POSIX` shell, it's lived up to its name as a "friendly interactive shell" because it have many interactive features without requiring extensive configuration|
-|[![Powershell](https://img.shields.io/badge/powershell%20-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=FFFFFF)](https://github.com/powershell/powershell)|Is it a shell with modern language features? Nah! More like a [C#](https://docs.microsoft.com/en-us/dotnet/csharp) variant with shell syntax, although [it's consistent and well design](http://xahlee.info/comp/why_i_love_powershell.html), it bundle with [`.NET`](https://dotnet.microsoft.com) integration bloatedness (which doesn't mean anything on Linux) and doesn't offer many interactive features compare to other shell|
-|[![ZSH](https://img.shields.io/badge/zsh%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://wiki.archlinux.org/index.php/Zsh)|Because it's (mostly) compatible with BASH, it's the most popular shell out there, it isn't offer many interactive features and most must be installed through plugins and took a lot of time to config and even then you will still feel unsatisfied|
-|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|It's too old and barebone in term of interactive features, use anything else but it|
+[![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh) !
+- Basically [Python](https://www.python.org) (yes, the real interactive Python) with better shell integration.
+- What make this (IMHO) better than Powershell is because:
+  - Python is already a general purpose full-fresh programing language.
+  - Python is a popular alternative to Bash in shell scripting.
+  - Xonsh come with [many interactive features](https://xon.sh/contents.html#comparison) which Powershell lacking.
+
+[![Elvish](https://img.shields.io/badge/elvish%20-%2355BB55.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://elv.sh)
+- This shell is like if Powershell's modern language features are combined with FISH's interactive features.
+- It's built-in menu system is extremely powerful, it can become a tab completion selector, command/directory history searcher and even a files manager.
+
+[![FISH](https://img.shields.io/badge/fish%20-%23D01F30.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://fishshell.com)
+- It's the most popular non-`POSIX` shell.
+- It's lived up to its name as a "friendly interactive shell" because it have many interactive features without requiring extensive configuration.
+
+[![Powershell](https://img.shields.io/badge/powershell%20-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=FFFFFF)](https://github.com/powershell/powershell)
+- Is it a shell with modern language features? Nah! More like a [C#](https://docs.microsoft.com/en-us/dotnet/csharp) variant with shell syntax.
+- [It's consistent and well design](http://xahlee.info/comp/why_i_love_powershell.html) but doesn't offer many interactive features compare to other shell.
+
+[![Zsh](https://img.shields.io/badge/zsh%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://wiki.archlinux.org/index.php/Zsh)
+- Because it's (mostly) compatible with Bash, Zsh's the most popular shell out there.
+- By default it doesn't offer much interactive features and most must be enable manually or installed through plugins.
+- Luckily Zsh is extremely extendable because of it's plugins ecosystem by its dedicated community.
+- It's took a lot of time and effort to config but even then you might still feel unsatisfied.
+
+[![Bash](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)
+- It's too old and barebone in term of interactive features, use anything else but it.
 
 > 📢 **Honorable Mention**
 >
-> |Name|Description|
-> |-|-|
-> |[![Hilbish](https://img.shields.io/badge/hilbish%20-%23EC72BC.svg?style=for-the-badge&logo=lua&logoColor=FFFFFF)](https://github.com/Rosettea/Hilbish)|Basicly using [Lua](https://www.lua.org) as shell, still `WIP` and unusable|
-> |[![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)|It's an alternative to Powershell, still `WIP` and unusable|
-
-> _For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells)._
+> [![Hilbish](https://img.shields.io/badge/hilbish%20-%23EC72BC.svg?style=for-the-badge&logo=lua&logoColor=FFFFFF)](https://github.com/Rosettea/Hilbish)
+> - Basicly using [Lua](https://www.lua.org) as shell, still `WIP` and unusable.
+>
+> [![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)
+> - It's an alternative to Powershell, still `WIP` and unusable.
 
 <br>
 
 ### 📜 Scripting language
 
-_#TODO_
+<sup>**[List of scripting languages](https://en.wikipedia.org/wiki/Scripting_language)**</sup>
 
-|Name|Description|
-|-|-|
-|[![Ruby](https://img.shields.io/badge/ruby%20-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=FFFFFF)](https://www.ruby-lang.org) !|Because of the significant similarity to shell script, it's the best alternative to shell script. It's take the convenient design of Python and improve upon it, no more [off-side rule](http://xahlee.info/comp/python_syntax_design_indentation_vs_nesting.html) or [list comprehension](http://xahlee.info/comp/list_comprehension.html). Ruby give user more options but still extremely consistent at the same time|
-|[![Lua](https://img.shields.io/badge/lua%20-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=FFFFFF)](https://www.lua.org)|_"Lua is the most underrated programing language"_: It's super tiny and portable, it's design is more simple than Python and probably the fastest [scripting language](https://en.wikipedia.org/wiki/Scripting_language). But I still prefer the convenient of Ruby|
-|[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org)|Popular, easy and fun to write but a bit slow. Although it isn't as portable as shell script, it's still pre install on many big OS or come with many popular software. It's a good alternative to shell script|
-|[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small CLI utilities but if the product has more than 80 lines of code it will be really frustrating to maintain, for that reason i now switch to some more main stream scripting language (but if you still want to write shell script i highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck))|
-|[![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)|Although it's better than BASH, Perl is less portable than BASH and have many [Criticism](https://en.wikipedia.org/wiki/Perl#Criticism)|
-|[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Doesn't better much than DASH/MKSH and doesn't even that portable|
+[![Ruby](https://img.shields.io/badge/ruby%20-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=FFFFFF)](https://www.ruby-lang.org) !
+- Because of the significant similarity to shell script, it's the best alternative to shell script.
+- It's take the convenient design of Python and improve upon it, no more [off-side rule](http://xahlee.info/comp/python_syntax_design_indentation_vs_nesting.html) or [list comprehension](http://xahlee.info/comp/list_comprehension.html).
+- Ruby give user more options but still extremely consistent at the same time.
+
+[![Lua](https://img.shields.io/badge/lua%20-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=FFFFFF)](https://www.lua.org)
+- _"Lua is the most underrated programing language"_
+  - It's super tiny and portable.
+  - It's design is more simple than Python.
+  - And probably the fastest scripting language.
+- But I still prefer the convenient of Ruby.
+
+[![Python](https://img.shields.io/badge/python%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://www.python.org)
+- It's one of the most popular scripting language, it's easy to write but run a bit slow.
+- Although it isn't as portable as shell script, it's still pre-install on many big OS or come with many popular software.
+
+[![Shell](https://img.shields.io/badge/shell%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://en.wikipedia.org/wiki/POSIX)
+- Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts (e.g: [Dash](http://gondor.apana.org.au/~herbert/dash)), this mean the products can be easily install and run on any `*NIX` OS without much dependencies.
+- The language is quite easy to write small CLI utilities but if the product has more than 50 lines of code it will be really frustrating to maintain, for that reason I now switch to some more main stream scripting language.
+- (But if you still want to write shell script I highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck)).
+
+[![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)
+- Although it's better than Bash, Perl is less portable than Bash and have many [Criticism](https://en.wikipedia.org/wiki/Perl#Criticism).
+
+[![Bash](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)
+- Doesn't better much than Dash and doesn't even that portable.
 
 <br><br><br>
 
