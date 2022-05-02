@@ -10,6 +10,8 @@ People may ask:
 Here is a list of software that I have experience or knowledge of, what i choose and **why i choose**.
 The lists have been sorted by most recommended to the least.
 
+<br><br><br>
+
 ## 🖥️ System
 
 ### 💾 Operating system
@@ -35,6 +37,8 @@ _#TODO_
 >
 > _Where_ "`?`" _is the NTFS volume's number._
 
+<br>
+
 ### 🏞️ Desktop environment
 
 _#TODO_
@@ -56,6 +60,8 @@ other than that a windows manager can give you endless customizability freedom t
 |[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org)|Light|Advance|Like LXDE, XFCE embodies the traditional [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy), it is actually slower than KDE so it's not recommend to use it over KDE but could also be used as a backup desktop environment along side your window manager|
 
 </details>
+
+<br>
 
 ### 🪟 Windows manager
 
@@ -98,6 +104,8 @@ I used to use an advanced tiling wm but after I read [this post](http://xahlee.i
 
 </details>
 
+<br>
+
 ### ➖ Bar
 
 _#TODO_
@@ -125,15 +133,19 @@ All I used to need a bar to show me time, list all workspace with windows and ma
 
 </details>
 
+<br>
+
 ### 🔤 Font
 
 _#TODO_
 
 |Name|Aesthetic|Ligatures|Description|
 |-|-|-|-|
-|[![Iosevka](https://img.shields.io/badge/iosevka%20-%2328C5F1.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://typeof.net/Iosevka) !|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Good|Made by [Belleve](https://github.com/be5invis), _Iosevka Curly_ is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono)|
-|[![JetBrains](https://img.shields.io/badge/jetBrains%20-%23167DFF.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), a perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
-|[![FiraCode](https://img.shields.io/badge/firacode%20-%23162B46.svg?style=for-the-badge&logo=adobe-fonts&logoColor=FFFFFF)](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|The base font ([Fira mono](https://mozilla.github.io/Fira)) is made by [Mozilla](https://www.mozilla.org), the ligatures variant (Fira code) is made by [Nikita Prokopov](https://github.com/tonsky), highly recommended if you are a coder and you only care about ligatures|
+|[Iosevka](https://typeof.net/Iosevka) !|Best, [customizable](https://github.com/be5invis/Iosevka#build-your-own-style)|Good|Made by [Belleve](https://github.com/be5invis), _Iosevka Curly_ is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono)|
+|[JetBrains](https://www.jetbrains.com/lp/mono)|Nice, clean|Good|JetBrains Mono from [JetBrains](https://www.jetbrains.com), a perfect blend between Iosevka (aesthetic) and FiraCode (ligatures)|
+|[FiraCode](https://github.com/tonsky/FiraCode)|Meh, clutter|Best|The base font ([Fira mono](https://mozilla.github.io/Fira)) is made by [Mozilla](https://www.mozilla.org), the ligatures variant (Fira code) is made by [Nikita Prokopov](https://github.com/tonsky), highly recommended if you are a coder and you only care about ligatures|
+
+<br>
 
 ### 🎨 Color scheme
 
@@ -157,6 +169,8 @@ _#TODO_
 |[![Solarized](https://img.shields.io/badge/solarized%20-%23528DA2.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://ethanschoonover.com/solarized)|Both|Made by [Ethan Schoonover](https://ethanschoonover.com), he designed this colorscheme with both precise CIELAB lightness relationships and a refined set of hues based on fixed color wheel relationships. It has been tested extensively in real world use on color calibrated displays and in a variety of lighting conditions... and it available/pre-installed everywhere. But i never find it nice|
 |[![Monokai](https://img.shields.io/badge/monokai%20-%23F92672.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://monokai.pro)|Warm|Made by [Monokai](https://monokai.nl), Monokai (not pro) is my first color scheme that i use, the background color is not dark enough, and the color scheme isn't fit well with the terminal|
 
+<br><br><br>
+
 ## ⚡️ Applications
 
 ### 📟 Terminal emulator
@@ -170,6 +184,8 @@ _#TODO_
 |[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|[Meh](https://st.suckless.org/patches/w3m)|Very light|~~Hard~~ [Easy](https://github.com/NNBnh/superb-st#%EF%B8%8F-configuration)|It's follow [Suckless philosophy](https://suckless.org/philosophy), ~~you have to compile and add a bunch of patches to ST yourself to config which it's suck more~~, but with [ST-flexipatch](https://github.com/bakkeby/st-flexipatch) we are able to transform ST into a perfect terminal: [SuperB ST](https://github.com/NNBnh/superb-st)|
 |[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|[No](https://github.com/alacritty/alacritty/issues/50)|Meh|Semi light|Easy|"Alacritty is the fastest terminal emulator in existence", except some [bloated features](https://github.com/alacritty/alacritty/blob/master/docs/features.md) it's very minimalistic|
 |[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Meh|Light|Meh|ST beat URXVT in almost every category|
+
+<br>
 
 ### 📁 Files manager
 
@@ -210,6 +226,8 @@ I instead have a more minimal approach for files management through my shell (le
 
 </details>
 
+<br>
+
 ### 🎞️ Media player
 
 _#TODO_
@@ -225,6 +243,8 @@ I realized that the browser can play media pretty well, it's fit for my need, I 
 |[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)|Bloat|Customizable and have a lot of features but the default clutter|
 
 </details>
+
+<br>
 
 ### 🖼️ Image viewer
 
@@ -251,6 +271,8 @@ Similar to media player, the browser can view local images acceptable.
 
 </details>
 
+<br>
+
 ### 🌏 Web browser
 
 _#TODO_
@@ -274,6 +296,8 @@ Web browser + Document viewer + Image viewer + Media player + Office suite ([Onl
 
 > _Also take a look at_ [`/wg/ - /stpg/`](https://stpg.tk) _to create your own startpages._
 
+<br><br><br>
+
 ## 👓 Productivity
 
 ### 📝 Text editor
@@ -293,6 +317,8 @@ _#TODO_
 |[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Meh|Semi advance|Booting up a bit slow, more customizable (but harder) than VScode and VScodium|
 |[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|GUI|Meh|Meh|Booting up very fast, (often pop up asking you to buy license but you can use it forever, just like Winrar)|
 |[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
+
+<br>
 
 ### 🖌️ Image editor
 
@@ -332,6 +358,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 - It's a surprisingly good drawing software for 2D.
 - Can use as a hardcore video editor.
 
+<br>
+
 ### 🎮 Game engine
 
 _#TODO_
@@ -348,6 +376,8 @@ _#TODO_
 > |Name|Conscience|2D|3D|Weight|Description|
 > |-|-|-|-|-|-|
 > |[![TIC-80](https://img.shields.io/badge/tic--80%20-%2341A6F6.svg?style=for-the-badge&logo=retroarch&logoColor=FFFFFF)](https://tic80.com/) !|[FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very light|Probably the best [fantasy consoles](https://en.wikipedia.org/wiki/Fantasy_video_game_console), it's support a bunch of languages (Lua, Ruby, ...), everything you need is built-in and with enough freedom|
+
+<br><br><br>
 
 ## ⌨️ Programing
 
@@ -377,6 +407,8 @@ _#TODO_
 
 > _For more, take a look at [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells)._
 
+<br>
+
 ### 📜 Scripting language
 
 _#TODO_
@@ -389,6 +421,8 @@ _#TODO_
 |[![DASH](https://img.shields.io/badge/dash%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](http://gondor.apana.org.au/~herbert/dash) [![MRSH](https://img.shields.io/badge/mrsh%20-%233395FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://mrsh.sh)|Any [`POSIX` compliance](https://en.wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts, this mean the products can be easily install and run on any `*NIX` OS without much dependencies. The language is quite easy to write small CLI utilities but if the product has more than 80 lines of code it will be really frustrating to maintain, for that reason i now switch to some more main stream scripting language (but if you still want to write shell script i highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck))|
 |[![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)|Although it's better than BASH, Perl is less portable than BASH and have many [Criticism](https://en.wikipedia.org/wiki/Perl#Criticism)|
 |[![BASH](https://img.shields.io/badge/bash%20-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://www.gnu.org/software/bash)|Doesn't better much than DASH/MKSH and doesn't even that portable|
+
+<br><br><br>
 
 ## 🧰 Utilities
 
@@ -411,6 +445,8 @@ I realized that I don't need a bloat prompt, most of the information it's show a
 
 > _If you looking for a way to write your own prompt with language other than the shell you are using, check out [DIYship](https://github.com/info-mono/diyship)._
 
+<br>
+
 ### ℹ️ Sysfetch
 
 <sup>**[List of fetch tools](https://github.com/beucismis/awesome-fetch)**</sup>
@@ -420,11 +456,13 @@ I have realized that I didn't actually need a dedicated tool to get my system in
 <details>
 <summary>My old ranking</summary>
 
-1. [Bfetch](https://github.com/NNBnh/bfetch) : This is just a framework to display your own sysfetch script, a bit slow.
-2. [Neofetch](https://github.com/dylanaraps/neofetch) : Bloat but have everything that you need to fetch out of your system.
-3. [Pfetch](https://github.com/dylanaraps/pfetch) : Lighter and Faster than Neofetch but with less feature.
+1. [**Bfetch**](https://github.com/NNBnh/bfetch) : This is just a framework to display your own sysfetch script, a bit slow.
+2. [**Neofetch**](https://github.com/dylanaraps/neofetch) : Bloat but have everything that you need to fetch out of your system.
+3. [**Pfetch**](https://github.com/dylanaraps/pfetch) : Lighter and Faster than Neofetch but with less feature.
 
 </details>
+
+<br>
 
 ### ❇️ Terminal multiplexers / session management
 
@@ -435,10 +473,12 @@ If I want, I just use a [job control](http://xahlee.info/linux/linux_job_control
 
 > 📢 **Honorable Mention**
 >
-> - [Tab](https://github.com/austinjones/tab-rs) : It's like [Abduco](https://www.brain-dump.org/projects/abduco) but with more features.
-> - [VTM](https://github.com/netxs-group/vtm) : A beautiful terminal multiplexer with a full floating/tiling window manager + blur...
+> - [**Tab**](https://github.com/austinjones/tab-rs) : It's like [Abduco](https://www.brain-dump.org/projects/abduco) but with more features.
+> - [**VTM**](https://github.com/netxs-group/vtm) : A beautiful terminal multiplexer with a full floating/tiling window manager + blur...
 
 </details>
+
+<br>
 
 ### ✂️ Media manipulation
 
@@ -448,6 +488,8 @@ If I want, I just use a [job control](http://xahlee.info/linux/linux_job_control
 > 📢 **Honorable Mention**
 >
 > [**Autotyler**](https://wareya.github.io/webtyler) : An autotile conversion tool for turning small/incomplete autotile tilesets into complete, fleshed-out ones.
+
+<br>
 
 ### 📥 Download tool
 
@@ -461,11 +503,15 @@ Because now I move from writing shell script to [Ruby](https://www.ruby-lang.org
 
 </details>
 
+<br>
+
 ### 📊 System monitor
 
 <sup>**list of [task managers](https://wiki.archlinux.org/title/List_of_applications#System_monitors) and [system monitors](https://wiki.archlinux.org/title/List_of_applications#System_monitors)**</sup>
 
 _#TODO_
+
+<br>
 
 ### 🎨 Color schemes manager
 
