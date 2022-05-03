@@ -41,16 +41,29 @@ other than that a windows manager can give you endless customizability freedom t
 <details>
 <summary>My old ranking</summary>
 
-_#TODO_
+[![KDE Plasma](https://img.shields.io/badge/kde%20-%231D99F3.svg?style=for-the-badge&logo=kde&logoColor=FFFFFF)](https://www.kde.org/plasma-desktop)
+- A [KDE](https://develop.kde.org/products/frameworks) base desktop environment.
+- This is the most advanced and easy to customize desktop environment.
+- It's perfect for new Linux user that looking to customizability because it can be rice to how ever you desire.
 
-|Name|Weight|Customizable|Description|
-|-|-|-|-|
-|[![KDE Plasma](https://img.shields.io/badge/kde%20-%231D99F3.svg?style=for-the-badge&logo=kde&logoColor=FFFFFF)](https://www.kde.org/plasma-desktop)|Normal|Semi advance|A [KDE](https://develop.kde.org/products/frameworks) base desktop environment, this is the most advanced and easy to customize desktop environment, it's perfect for new Linux user that looking to customizability because it can be rice to how ever you desire.|
-|[![Gnome](https://img.shields.io/badge/gnome%20-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](www.gnome.org)|Normal|Normal|A [GTK](https://www.gtk.org) base desktop environment, it's very polished and consistent in design but it's very restrictive in terms of customization and you have to commit to it's workflow.|
-|[![Pantheon](https://img.shields.io/badge/pantheon%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io)|Normal|Meh|An [Mac OS](https://www.apple.com/macos) looking desktop environment, it's very well designed.|
-|[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)|Normal|Meh|A modern desktop environment for people who addicted to blur-glossy-glass effect.|
-|[![LXDE](https://img.shields.io/badge/lxde%20-%23ED4933.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://www.lxde.org)|Very light|Advance|LXDE embodies the traditional [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability, recommend to use as a backup desktop environment along side your window manager.|
-|[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org)|Light|Advance|Like LXDE, XFCE embodies the traditional [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy), it is actually slower than KDE so it's not recommend to use it over KDE but could also be used as a backup desktop environment along side your window manager.|
+[![Gnome](https://img.shields.io/badge/gnome%20-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](www.gnome.org)
+- A [GTK](https://www.gtk.org) base desktop environment.
+- It's very polished and consistent in design but it's very restrictive in terms of customization and you have to commit to it's workflow.
+
+[![Pantheon](https://img.shields.io/badge/pantheon%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io)
+- A well designed Mac-like desktop environment.
+
+[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)
+- A modern desktop environment for people who addicted to blur-glossy-glass effect.
+
+[![LXDE](https://img.shields.io/badge/lxde%20-%23ED4933.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://www.lxde.org)
+- LXDE embodies the traditional [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability.
+- Recommend to use as a backup desktop environment along side your window manager.
+
+[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org)
+- Like LXDE, XFCE embodies the traditional [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy) but not as lightweight.
+- It is actually slower than KDE so it's not recommend to use it over KDE.
+- But could also be used as a backup desktop environment along side your window manager.
 
 </details>
 
@@ -111,36 +124,32 @@ then display those information on [`menu4all`](https://github.com/NNBnh/dots/wik
 
 > _You can add programing ligatures to any fonts with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer)._
 
-<br>
-
-### 🎨 Color scheme
-
-<sup>**[List of color schemes](https://github.com/chriskempson/base16#scheme-repositories)**</sup>
-
-_#TODO_
-
-[Da One](https://github.com/NNBnh/da-one)
-The color scheme that i design, it's have [all the features that you and me are looking for](https://github.com/NNBnh/da-one#-features)
-
 <br><br><br>
 
 ## ⚡️ Applications
 
 ### 📟 Terminal emulator
 
-_#TODO_
+<sup>**[List of terminal emulators](https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators)**</sup>
 
-|Name|[Ligatures](https://wikipedia.org/wiki/Ligature_(writing))|Graphics rendering|Weight|Customizable|Description|
-|-|-|-|-|-|-|
-|[![Kitty](https://img.shields.io/badge/kitty%20-%23784421.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty) !|Yes|[Best](https://sw.kovidgoyal.net/kitty/graphics-protocol.html)|Bloat|Easy|It has everything i need but also has a lot of bloated features that conflict with a terminal multiplexer or other tool|
-|[![WezTerm](https://img.shields.io/badge/wezterm%20-%234D49ED.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://wezfurlong.org/wezterm)|Yes|Best [*](https://sw.kovidgoyal.net/kitty/graphics-protocol.html "Kitty graphics support")|Bloat|Semi easy|Somewhat more bloat compared to Kitty|
-|[![ST](https://img.shields.io/badge/st%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](https://st.suckless.org)|[With patch](https://st.suckless.org/patches/ligatures)|[Meh](https://st.suckless.org/patches/w3m)|Very light|~~Hard~~ [Easy](https://github.com/NNBnh/superb-st#%EF%B8%8F-configuration)|It's follow [Suckless philosophy](https://suckless.org/philosophy), ~~you have to compile and add a bunch of patches to ST yourself to config which it's suck more~~, but with [ST-flexipatch](https://github.com/bakkeby/st-flexipatch) we are able to transform ST into a perfect terminal: [SuperB ST](https://github.com/NNBnh/superb-st)|
-|[![Alacritty](https://img.shields.io/badge/alacritty%20-%23FBAC00.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/alacritty/alacritty)|[No](https://github.com/alacritty/alacritty/issues/50)|Meh|Semi light|Easy|"Alacritty is the fastest terminal emulator in existence", except some [bloated features](https://github.com/alacritty/alacritty/blob/master/docs/features.md) it's very minimalistic|
-|[![URXVT](https://img.shields.io/badge/urxvt%20-%23A456BC.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wiki.archlinux.org/index.php/rxvt-unicode)|No|Meh|Light|Meh|ST beat URXVT in almost every category|
+- [**Kitty**](https://sw.kovidgoyal.net/kitty) !
+  - Kitty has everything I need but also has a lot of bloated features that conflict with a terminal multiplexer or other tool.
+  - It have [great graphics rendering](https://sw.kovidgoyal.net/kitty/graphics-protocol.html).
+- [**ST**](https://st.suckless.org)
+  - It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile and add a bunch of patches to ST yourself to config which it's suck more.
+  - But with [ST-flexipatch](https://github.com/bakkeby/st-flexipatch) we are able to transform ST into [a decent terminal](https://github.com/NNBnh/superb-st).
+  - But it's still difficult to install compare to other terminal.
+  - It's is a bit janky some time.
+- [**Alacritty**](https://github.com/alacritty/alacritty)
+  - _"Alacritty is the fastest terminal emulator in existence"_.
+  - Except some [bloated features](https://github.com/alacritty/alacritty/blob/master/docs/features.md), it's very minimal.
+  - Deal breaker: [ligatures is not supported](https://github.com/alacritty/alacritty/issues/50).
 
 <br>
 
 ### 📁 Files manager
+
+<sup>**[List of files managers](https://wiki.archlinux.org/title/List_of_applications/Utilities#File_managers)**</sup>
 
 I no longer use a dedicated files manager,
 I instead have a more minimal approach for files management through my shell (learn more on [this article](https://github.com/NNBnh/dots/wiki/files-manager)).
@@ -154,18 +163,14 @@ I instead have a more minimal approach for files management through my shell (le
 <details>
 <summary>My old ranking</summary>
 
-_#TODO_
-
-|Name|Weight|Description|
-|-|-|-|
-|[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|Light|Very customizable and follows the [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
-|[![CliFM](https://img.shields.io/badge/clifm%20-%232A2A2A.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/leo-arch/clifm)|Light|Shell-like terminal file manager, a pretty cool concept but I wish to have all of it's feature on the shell I'm using and not have to enter a new shell that only good for files management|
-|[![XPLR](https://img.shields.io/badge/xplr%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/sayanarijit/xplr)|Light|Although it's UI kind of overwhelming, it's extremely hackable and integrate well with other `cli` tools|
-|[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/jarun/nnn)|Bloat|Way faster and more customizble than Ranger with [too many features](https://github.com/jarun/nnn#features)|
-|[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
-|[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
-|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/ranger/ranger)|Bloat|Takes a lot of time to config and still dissatisfied|
-|[![VIFM](https://img.shields.io/badge/vifm%20-%2300677A.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://vifm.info/)|Bloat|Faster than Ranger but have an outdated design and again: takes a lot of time to config and still dissatisfied|
+| Name | Weight | Description |
+| --- | --- | --- |
+| [**LF**](https://github.com/gokcehan/lf) | Light | Very customizable and follows the [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want. |
+| [**XPLR**](https://github.com/sayanarijit/xplr) | Meh | Although it's UI kind of overwhelming, it's extremely hackable and integrate well with other CLI tools. |
+| [**CliFM**](https://github.com/leo-arch/clifm) | Meh | Shell-like terminal file manager, a pretty cool concept but I wish to have all of it's feature on the shell I'm using and not have to enter a new shell that only good for files management. |
+| [**NNN**](https://github.com/jarun/nnn) | Bloat | Way faster and more customizable than Ranger with [too many features](https://github.com/jarun/nnn#features). |
+| [**Ranger**](https://github.com/ranger/ranger) | Bloat | Slow and hard/limit to customize. |
+| [**VIFM**](https://vifm.info) | Bloat | Faster than Ranger but have an outdated design and again: hard/limit to customize. |
 
 </details>
 
@@ -214,24 +219,24 @@ Similar to media player, the browser can view local images acceptable.
 
 ### 🌏 Web browser
 
-_#TODO_
+<!--#TODO-->
 
 Web browser + Document viewer + Image viewer + Media player + Office suite ([OnlyOffice](http://www.onlyoffice.com)) + Image manipulation ([Photopea](https://www.photopea.com)) + Vectors design ([Figma](https://www.figma.com))
 
 |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 |-|-|-|-|-|-|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, it integrate very well will [Home manager](https://github.com/nix-community/home-manager)|
-|[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"|
-|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Meh](https://www.privacyguides.org/browsers)|Good|_UnGoogle Chromium > Brave_|
-|[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome|
+|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, it integrate very well will [Home manager](https://github.com/nix-community/home-manager).|
+|[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency".|
+|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Meh](https://www.privacyguides.org/browsers)|Good|_UnGoogle Chromium > Brave_.|
+|[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome.|
 
 > 📢 **Honorable Mention**
 >
 > |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 > |-|-|-|-|-|-|
-> |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh|It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does|
-> |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing|
-> |[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh|It's come default with the Windows 10 installation so you don't need to install Chrome, that all|
+> |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh|It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does.|
+> |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing.|
+> |[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh|It's come default with the Windows 10 installation so you don't need to install Chrome, that all.|
 
 > _Also take a look at_ [`/wg/ - /stpg/`](https://stpg.tk) _to create your own startpages._
 
@@ -241,21 +246,21 @@ Web browser + Document viewer + Image viewer + Media player + Office suite ([Onl
 
 ### 📝 Text editor
 
-_#TODO_
+<!--#TODO-->
 
 |Name|Conscience|UI|Weight|Customizable|Description|
 |-|-|-|-|-|-|
-|[![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Probably the best designed text editor that I know of. It's have a strong Ideology, more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune. Still in development|
-|[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Its ideology is very similar to Kakoune but it have a way better design. Also Helix have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features) but some time feel really bloated|
-|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular|
-|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a lot of epic GUI](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs|
-|[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a shitty GUI](https://vimhelp.org/gui.txt.html)|Light|Easy|[_Neovim > Vim_](https://neovim.io/doc/user/nvim.html#nvim-from-vim)|
-|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|GUI and a shitty TUI|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied|
-|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|GUI|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support|
-|[![VScode](https://img.shields.io/badge/vscode%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://code.visualstudio.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Bloat|Advance|[_VScodium > VScode_](https://vscodium.com/#why)|
-|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Meh|Semi advance|Booting up a bit slow, more customizable (but harder) than VScode and VScodium|
-|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|GUI|Meh|Meh|Booting up very fast, (often pop up asking you to buy license but you can use it forever, just like Winrar)|
-|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable|
+|[![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Probably the best designed text editor that I know of. It's have a strong Ideology, more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune. Still in development.|
+|[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Its ideology is very similar to Kakoune but it have a way better design. Also Helix have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features) but some time feel really bloated.|
+|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular.|
+|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a lot of epic GUI](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs.|
+|[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a shitty GUI](https://vimhelp.org/gui.txt.html)|Light|Easy|[_Neovim > Vim_](https://neovim.io/doc/user/nvim.html#nvim-from-vim).|
+|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|GUI and a shitty TUI|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied.|
+|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|GUI|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support.|
+|[![VScode](https://img.shields.io/badge/vscode%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://code.visualstudio.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Bloat|Advance|[_VScodium > VScode_](https://vscodium.com/#why).|
+|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Meh|Semi advance|Booting up a bit slow, more customizable (but harder) than VScode and VScodium.|
+|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|GUI|Meh|Meh|Booting up very fast, (often pop up asking you to buy license but you can use it forever, just like Winrar).|
+|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable.|
 
 <br>
 
@@ -268,16 +273,16 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 <details>
 <summary>My old ranking</summary>
 
-_#TODO_
+<!--#TODO-->
 
 |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
 |-|-|-|-|-|-|
-|[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|Best|Good|If someone asks me what drawing software they should use, i will recommend Krita. It is highly customizable/extensible. Krita focuses a lot on drawing but is not perfect for manipulating images|
-|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very good|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org)). It's a pretty good image manipulation|
-|[![Photopea](https://img.shields.io/badge/photopea%20-%2318A497.svg?style=for-the-badge&logo=photopea&logoColor=FFFFFF)](https://www.photopea.com)|Meh|Good|Meh|Good|Image editor but it's a web app, pretty good for a quick picture edit|
-|[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)|Meh|Good|Meh|Good|Another web app image editor, this is my first image editor that i use (other than MS paint), it used to have fewer ads than the last time i check|
-|[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|Meh|Best|Meh|Good|Best alternative to Photoshop|
-|[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Evil|Good|Meh|Good|I use (crack) Photoshop longer than any other image editor. It was heavy, laggy and crash all the time. Then i switched to Affinity Photo and my life got better|
+|[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|Best|Good|If someone asks me what drawing software they should use, i will recommend Krita. It is highly customizable/extensible. Krita focuses a lot on drawing but is not perfect for manipulating images.|
+|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very good|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org)). It's a pretty good image manipulation.|
+|[![Photopea](https://img.shields.io/badge/photopea%20-%2318A497.svg?style=for-the-badge&logo=photopea&logoColor=FFFFFF)](https://www.photopea.com)|Meh|Good|Meh|Good|Image editor but it's a web app, pretty good for a quick picture edit.|
+|[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)|Meh|Good|Meh|Good|Another web app image editor, this is my first image editor that i use (other than MS paint), it used to have fewer ads than the last time i check.|
+|[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|Meh|Best|Meh|Good|Best alternative to Photoshop.|
+|[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Evil|Good|Meh|Good|I use (crack) Photoshop longer than any other image editor. It was heavy, laggy and crash all the time. Then i switched to Affinity Photo and my life got better.|
 
 > 📢 **Honorable Mention**
 >
@@ -303,20 +308,22 @@ _#TODO_
 
 ### 🎮 Game engine
 
-_#TODO_
+<!--#TODO-->
 
 |Name|Conscience|2D|3D|Weight|Description|
 |-|-|-|-|-|-|
-|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Semi meh|Very light|Godot is the fastest growing game engine. It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game. Godot is also free so give it a try first|
-|[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)|Meh|Good|Very meh|Light|GameMaker 2D is alright, just don't think about making a 3D game with it|
-|[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game|
-|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version|
+|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Semi meh|Very light|Godot is the fastest growing game engine. It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game. Godot is also free so give it a try first.|
+|[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)|Meh|Good|Very meh|Light|GameMaker 2D is alright, just don't think about making a 3D game with it.|
+|[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game.|
+|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version.|
 
 > 📢 **Honorable Mention**
 >
+> <sup>**[List of fantasy consoles](https://paladin-t.github.io/fantasy)**</sup>
+>
 > [**TIC-80**](https://tic80.com)
 > - A great alternative to [PICO-8](https://www.lexaloffle.com/pico-8.php) that [FOSS](https://wikipedia.org/wiki/Free_and_open-source_software).
-> - Probably the best [fantasy consoles](https://wikipedia.org/wiki/Fantasy_video_game_console) because:
+> - Probably the best [fantasy console](https://wikipedia.org/wiki/Fantasy_video_game_console) because:
 >   - It come with sprites, maps, SFX and music editor.
 >   - It's support a bunch of languages (Lua, Ruby, ...).
 >   - It have a perfect amount of freedom.
@@ -487,14 +494,6 @@ Because now I move from writing shell script to [Ruby](https://www.ruby-lang.org
 > _Also check out [Awesome console services](https://github.com/chubin/awesome-console-services)!_
 
 </details>
-
-<br>
-
-### 📊 System monitor
-
-<sup>**list of [task managers](https://wiki.archlinux.org/title/List_of_applications#System_monitors) and [system monitors](https://wiki.archlinux.org/title/List_of_applications#System_monitors)**</sup>
-
-_#TODO_
 
 <br>
 
