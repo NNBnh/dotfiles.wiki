@@ -223,20 +223,34 @@ Similar to media player, the browser can view local images acceptable.
 
 Web browser + Document viewer + Image viewer + Media player + Office suite ([OnlyOffice](http://www.onlyoffice.com)) + Image manipulation ([Photopea](https://www.photopea.com)) + Vectors design ([Figma](https://www.figma.com))
 
-|Name|Conscience|Customizable|Privacy|Privacy by default|Description|
-|-|-|-|-|-|-|
-|[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, it integrate very well will [Home manager](https://github.com/nix-community/home-manager).|
-|[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency".|
-|[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Meh](https://www.privacyguides.org/browsers)|Good|_UnGoogle Chromium > Brave_.|
-|[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome.|
+[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !
+- [Easy](https://color.firefox.com) and [advance with user-defined CSS](https://www.reddit.com/r/firefox/wiki/userchrome) _#TODO_
+- [Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations) _#TODO_
+- It's the only not Chromium based browser on this list. _#TODO_
+- It integrate very well will [Home manager](https://github.com/nix-community/home-manager).
+
+[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)
+- _"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"._
+- _#TODO_
+
+[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)
+- _UnGoogle Chromium > Brave_.
+- _#TODO_
+
+[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)
+- If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome.
+- _#TODO_
 
 > 📢 **Honorable Mention**
 >
-> |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
-> |-|-|-|-|-|-|
-> |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh|It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does.|
-> |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing.|
-> |[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh|It's come default with the Windows 10 installation so you don't need to install Chrome, that all.|
+> [![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)
+> - It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does.
+>
+> [![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)
+> - It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's user-defined CSS](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing.
+>
+> [![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)
+> - If you are a Windows user, it's pre-installed so you don't need to install Chrome, that all.
 
 > _Also take a look at_ [`/wg/ - /stpg/`](https://stpg.tk) _to create your own startpages._
 
@@ -371,10 +385,10 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 > 📢 **Honorable Mention**
 >
 > [![Hilbish](https://img.shields.io/badge/hilbish%20-%23EC72BC.svg?style=for-the-badge&logo=lua&logoColor=FFFFFF)](https://github.com/Rosettea/Hilbish)
-> - Basicly using [Lua](https://www.lua.org) as shell, still `WIP` and unusable.
+> - Basicly using [Lua](https://www.lua.org) as shell, still WIP and unusable.
 >
 > [![Nushell](https://img.shields.io/badge/nushell%20-%23389D70.svg?style=for-the-badge&logo=accenture&logoColor=FFFFFF)](https://www.nushell.sh)
-> - It's an alternative to Powershell, still `WIP` and unusable.
+> - It's an alternative to Powershell, still WIP and unusable.
 
 <br>
 
