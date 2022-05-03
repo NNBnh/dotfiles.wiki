@@ -66,30 +66,7 @@ I used to use an advanced tiling WM but after I read [this post](http://xahlee.i
 - Tiling 3-4 windows on the screen make everything cramped, the only advantage of this is to easily interact things between windows with a mouse which contradict with my keyboard focus workflow.
 - The most complex tiling that I ever done is tiling the text editor and the document side to side, and even then I rarely rarely do so.
 
-<details>
-<summary>My old ranking</summary>
-
 _#TODO_
-
-> _The less widgets (bar, menu) the windows manager have, the lighter and better it is._
->
-> _(this has been explained in [Windows manager's jobs](https://github.com/NNBnh/dots/wiki/wm-job))._
-
-|Name|[Structure](https://github.com/NNBnh/dots/wiki/structure)|[Bar](https://wikipedia.org/wiki/Taskbar)|[Menu](https://wikipedia.org/wiki/Menu_(computing))|[Window decoration](https://wikipedia.org/wiki/Window_(computing)#Window_decoration)|Difficulty|Config method|Description|
-|-|-|-|-|-|-|-|-|
-|[![Qtile](https://img.shields.io/badge/qtile%20-%233776AB.svg?style=for-the-badge&logo=quicktime&logoColor=FFFFFF)](http://www.qtile.org) !|Tree|Yes|No|Border|Easy|[Python](https://www.python.org)|With [Plasma](https://github.com/numirias/qtile-plasma) it can be use tree-base tiling system like I3 and Sway but because Qtile is [Python-base](https://www.python.org), it's way more hackable|
-|[![Sway](https://img.shields.io/badge/sway%20-%23FF4040.svg?style=for-the-badge&logo=gumtree&logoColor=FFFFFF)](http://swaywm.org) [![i3-gaps](https://img.shields.io/badge/i3--gaps%20-%232B7DBC.svg?style=for-the-badge&logo=wire&logoColor=FFFFFF)](https://github.com/Airblader/i3)|Tree|Yes|No|Tabsbar|Easy|[Plain text](https://wikipedia.org/wiki/Plain_text) and script|It's a bit more bloat (Bar include), other than that this is two of the best windows manager because it's using tree-base tiling system, this allows for more flexible layouts than the list-based approach used by other windows manager|
-|[![HerbstluftWM](https://img.shields.io/badge/herbstluftwm%20-%238F5902.svg?style=for-the-badge&logo=analogue&logoColor=FFFFFF)](https://herbstluftwm.org)|Tree|No|No|Border|Normal|Script|A blend between I3 (Tree tiling structure) and Xmonad (dynamic)|
-|[![BSPWM](https://img.shields.io/badge/bspwm%20-%232F2F2F.svg?style=for-the-badge&logo=tiktok&logoColor=FFFFFF)](https://github.com/baskerville/bspwm)|Binary tree|No|No|Border|Normal|Script|My first windows manager, very minimalistic but it's using **binary** tree tiling system which is confusing|
-|[![SpectrWM](https://img.shields.io/badge/spectrwm%20-%23CD0000.svg?style=for-the-badge&logo=the-spriters-resource&logoColor=FFFFFF)](https://github.com/conformal/spectrwm)|Dynamic list|Yes|Yes|Border|Easy|[Plain text](https://wikipedia.org/wiki/Plain_text)|Xmonad but better|
-|[![Xmonad](https://img.shields.io/badge/xmonad%20-%235D4F85.svg?style=for-the-badge&logo=haskell&logoColor=FFFFFF)](https://xmonad.org)|Dynamic list|Yes|Yes|Border|Easy|[Haskell](https://www.haskell.org)|A dynamic windows manager but lighter and way easier to config than Awesome WM|
-|[![Awesome WM](https://img.shields.io/badge/awesomewm%20-%23535D6C.svg?style=for-the-badge&logo=awesomewm&logoColor=FFFFFF)](https://awesomewm.org)|Dynamic list|Yes|Yes|Advance|Hard|[Lua](https://www.lua.org)|It's have a powerful widget system that can be any UI elements from taskbar to menu, dashboard, lockscreen..., its takes a lot of time to config and you have to learn [Awesome API](https://awesomewm.org/apidoc/index.html)|
-|[![FVWM](https://img.shields.io/badge/fvwm%20-%23003C3C.svg?style=for-the-badge&logo=microsoft&logoColor=FFFFFF)](https://www.fvwm.org)|Stacking|Yes|Yes|Advance|Hard|[Plain text](https://wikipedia.org/wiki/Plain_text)|Awesome WM without widgets|
-|[![Fluxbox](https://img.shields.io/badge/fluxbox%20-%23687859.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://fluxbox.org)|Stacking|Yes|Yes|Tabsbar|Easy|[Init](https://wikipedia.org/wiki/Init)|Openbox but a bit more advance|
-|[![Openbox](https://img.shields.io/badge/openbox%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](http://openbox.org)|Stacking|Yes|Yes|Titlebar|Easy|[Plain text](https://wikipedia.org/wiki/Plain_text) and [GUI](https://wiki.archlinux.org/index.php/Openbox#GUI_configuration)|User friendly, it's window decoration isn't as good as other|
-|[![DWM](https://img.shields.io/badge/dwm%20-%231177AA.svg?style=for-the-badge&logo=suckless&logoColor=FFFFFF)](http://dwm.suckless.org)|Dynamic list|Yes|No|Border|Normal|Batch, compile [C](https://www.iso.org/standard/74528.html)|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile DWM yourself to config which it's suck more, just use Awesome WM which it's _secretly_ a fork of DWM|
-
-</details>
 
 <br>
 
@@ -140,8 +117,6 @@ then display those information on [`menu4all`](https://github.com/NNBnh/dots/wik
 
 <sup>**[List of color schemes](https://github.com/chriskempson/base16#scheme-repositories)**</sup>
 
-> _I rank these color scheme only by it's color and not by it's availability because i use [Base16 theme architecture](http://www.chriskempson.com/projects/base16)._
-
 _#TODO_
 
 [Da One](https://github.com/NNBnh/da-one)
@@ -181,24 +156,16 @@ I instead have a more minimal approach for files management through my shell (le
 
 _#TODO_
 
-|Name|UI|Weight|Description|
-|-|-|-|-|
-|[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|TUI|Light|Very customizable and follows the [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
-|[![Nemo](https://img.shields.io/badge/nemo%20-%2387CF3E.svg?style=for-the-badge&logo=linux-mint&logoColor=FFFFFF)](https://github.com/linuxmint/nemo)|GUI (Cinnamon)|Less meh|It has everything a backup files manager should have|
-|[![XPLR](https://img.shields.io/badge/xplr%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/sayanarijit/xplr)|TUI|Light|Although it's UI kind of overwhelming, it's extremely hackable and integrate well with other `cli` tools|
-|[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/jarun/nnn)|TUI|Bloat|Way faster and more customizble than Ranger with [too many features](https://github.com/jarun/nnn#features)|
-|[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|TUI|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
-|[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|TUI|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
-|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/ranger/ranger)|TUI|Bloat|Takes a lot of time to config and still dissatisfied|
-|[![VIFM](https://img.shields.io/badge/vifm%20-%2300677A.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://vifm.info/)|TUI|Bloat|Faster than Ranger but have an outdated design and again: takes a lot of time to config and still dissatisfied|
-|[![Thunar](https://img.shields.io/badge/thunar%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://docs.xfce.org/xfce/thunar/start)|GUI (XFCE)|Meh|Not as clean and functional as Nemo, dosen't even have undo|
-
-> 📢 **Honorable Mention**
->
-> |Name|UI|Weight|Description|
-> |-|-|-|-|
-> |[![Files](https://img.shields.io/badge/files%20-%23FFFFFF.svg?style=for-the-badge&logo=windows&logoColor=333333)](https://github.com/files-community/Files)|GUI|Meh|"An enthusiast take on what a modern file explorer should be", it's only run on Windows but it's a good alternative to _file explorer_|
-> |[![CliFM](https://img.shields.io/badge/clifm%20-%232A2A2A.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/leo-arch/clifm)|Semi CLI|Light|Shell-like terminal file manager, a pretty cool concept but I wish to have all of it's feature on the shell I'm using and not have to enter a new shell that only good for files management|
+|Name|Weight|Description|
+|-|-|-|
+|[![LF](https://img.shields.io/badge/lf%20-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=FFFFFF)](https://github.com/gokcehan/lf)|Light|Very customizable and follows the [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy), You have to write the script for whatever functionality you want|
+|[![CliFM](https://img.shields.io/badge/clifm%20-%232A2A2A.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/leo-arch/clifm)|Light|Shell-like terminal file manager, a pretty cool concept but I wish to have all of it's feature on the shell I'm using and not have to enter a new shell that only good for files management|
+|[![XPLR](https://img.shields.io/badge/xplr%20-%23000000.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/sayanarijit/xplr)|Light|Although it's UI kind of overwhelming, it's extremely hackable and integrate well with other `cli` tools|
+|[![NNN](https://img.shields.io/badge/nnn%20-%232E3436.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://github.com/jarun/nnn)|Bloat|Way faster and more customizble than Ranger with [too many features](https://github.com/jarun/nnn#features)|
+|[![SHFM](https://img.shields.io/badge/shfm%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/shfm)|Very light|Writen in [pure sh](https://github.com/dylanaraps/pure-sh-bible), not very customizable|
+|[![FFF](https://img.shields.io/badge/fff%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://github.com/dylanaraps/fff)|Very light|Writen in [pure bash](https://github.com/dylanaraps/pure-bash-bible), not very customizable|
+|[![Ranger](https://img.shields.io/badge/ranger%20-%23DF661C.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://github.com/ranger/ranger)|Bloat|Takes a lot of time to config and still dissatisfied|
+|[![VIFM](https://img.shields.io/badge/vifm%20-%2300677A.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://vifm.info/)|Bloat|Faster than Ranger but have an outdated design and again: takes a lot of time to config and still dissatisfied|
 
 </details>
 
@@ -206,17 +173,13 @@ _#TODO_
 
 ### 🎞️ Media player
 
-_#TODO_
-
 I realized that the browser can play media pretty well, it's fit for my need, I no longer need a dedicated media player.
 
 <details>
 <summary>My old ranking</summary>
 
-|Name|Weight|Description|
-|-|-|-|
-|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io)|Light|It's play music and video, that is all i need|
-|[![VLC](https://img.shields.io/badge/vlc%20-%23FF8800.svg?style=for-the-badge&logo=vlc-media-player&logoColor=FFFFFF)](https://www.videolan.org/vlc)|Bloat|Customizable and have a lot of features but the default clutter|
+- [**MPV**](https://mpv.io) : Extremely lightweight/minimal but still powerful.
+- [**VLC**](https://www.videolan.org/vlc) : Pretty customizable and features bloat but have clutter UI/UX.
 
 </details>
 
@@ -224,26 +187,26 @@ I realized that the browser can play media pretty well, it's fit for my need, I 
 
 ### 🖼️ Image viewer
 
-_#TODO_
-
 Similar to media player, the browser can view local images acceptable.
 
 <details>
 <summary>My old ranking</summary>
 
-|Name|Weight|Customizable|Description|
-|-|-|-|-|
-|[![MPV](https://img.shields.io/badge/mpv%20-%23520053.svg?style=for-the-badge&logo=youtube&logoColor=FFFFFF)](https://mpv.io)|Less meh|Most advance|MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer|
-|[![IMV](https://img.shields.io/badge/imv%20-%23000000.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/eXeC64/imv) |Light|Easy|Very customizable and minimalistic, it also supports Wayland natively|
-|[![Qview](https://img.shields.io/badge/qview%20-%23E75D5B.svg?style=for-the-badge&logo=qt&logoColor=FFFFFF)](https://interversehq.com/qview)|Light|Meh|Minimum and clean like IMV but have little to no customizability, it's can also run on Windows|
-|[![SXIV](https://img.shields.io/badge/sxiv%20-%23222222.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://github.com/muennich/sxiv)|Light|Hard|It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more|
-|[![FEH](https://img.shields.io/badge/feh%20-%23CA022E.svg?style=for-the-badge&logo=linux&logoColor=FFFFFF)](https://feh.finalrewind.org)|Meh|Meh|Meh|
+| Name | Weight | Customizable | Description |
+| --- | --- | --- | --- |
+| [**MPV**](https://mpv.io) | Light | Most advance | MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer. |
+| [**IMV**](https://github.com/eXeC64/imv) | Light | Easy | Very customizable and minimalistic, it also supports Wayland natively. |
+| [**Qview**](https://interversehq.com/qview) | Light | Meh | Minimal and clean like IMV but have little to no customizability. It's can also run on Windows. |
+| [**SXIV**](https://github.com/muennich/sxiv) | Light | Hard | It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more. |
+| [**FEH**](https://feh.finalrewind.org) | Meh | Meh | Meh. |
+
+> _If you only use MPV as image viewer then it's pretty bloat, but if you already used it as a media player then it's definitely lighter than having a dedicated image viewer._
 
 > 📢 **Honorable Mention**
 >
-> |Name|Weight|Customizable|Description|
-> |-|-|-|-|
-> |[![Image Glass](https://img.shields.io/badge/image_glass%20-%233C58AD.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://imageglass.org)|Meh|Advance|It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat|
+> | Name | Weight | Customizable | Description |
+> | --- | --- | --- | --- |
+> | [**Image Glass**](https://imageglass.org) | Meh | Advance | It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat. |
 
 </details>
 
