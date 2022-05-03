@@ -2,12 +2,6 @@
 <p align="center"><i>Why ~ ?</i></p>
 <p align="center"><a href="https://www.youtube.com/watch?v=F5GjEwI8wEA"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/281/thinking-face_1f914.png"></a></p>
 
-|Name|Aesthetic|Ligatures|Description|
-
-1. [**Iosevka**](https://typeof.net/Iosevka) ! by [Belleve](https://github.com/be5invis): _Iosevka Curly_ is my favorite. You can add more ligatures with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer). Iosevka also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): "a CJK programming font based on Iosevka and Source Han Sans" for Chinese and Japanese support. Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, i've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono).
-2. [**JetBrains Mono**](https://www.jetbrains.com/lp/mono) from [JetBrains](https://www.jetbrains.com) : .
-3. [**FiraCode**](https://github.com/tonsky/FiraCode) : The base font ([Fira mono](https://mozilla.github.io/Fira)) is made by [Mozilla](https://www.mozilla.org), the ligatures variant (Fira code) is made by [Nikita Prokopov](https://github.com/tonsky), highly recommended if you are a coder and you only care about ligatures.
-
 ## 💡 About
 
 People may ask:
@@ -30,13 +24,7 @@ _#TODO_
 [![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org)
 [![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)
 
-> _If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434):_
->
-> ```sh
-> sudo ntfsfix /dev/sda?
-> ```
->
-> _Where_ "`?`" _is the NTFS volume's number._
+> _If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434).
 
 <br>
 
@@ -116,21 +104,15 @@ then display those information on [`menu4all`](https://github.com/NNBnh/dots/wik
 <details>
 <summary>My old ranking</summary>
 
-_#TODO_
-
-|Name|Description|
-|-|-|
-|[![Terminal](https://img.shields.io/badge/terminal%20-%23000000.svg?style=for-the-badge&logo=windows-terminal&logoColor=FFFFFF)](https://sw.kovidgoyal.net/kitty/kittens/panel/?highlight=panel#command-line-interface)|In theory, you could do some WM magic to create a 1 line height terminal as a bar then create a script that loop continuously to fetch information, or use [Kitty terminal](https://sw.kovidgoyal.net/kitty/kittens/panel/?highlight=panel#command-line-interface)|
-|[![Lemonbar](https://img.shields.io/badge/lemonbar%20-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=333333)](https://github.com/LemonBoy/bar)|Most lightweight bar, no function built-in, you write and theme your bar with just a script|
-|[![Waybar](https://img.shields.io/badge/waybar%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://github.com/Alexays/Waybar)|It's use css to style so the customizability are endless|
-|[![Polybar](https://img.shields.io/badge/polybar%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=FFFFFF)](https://polybar.github.io)|Very customizable but not as good as Waybar|
-|[![Tint2](https://img.shields.io/badge/tint2%20-%23A7A66B.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://wiki.archlinux.org/title/Tint2)|Although it's a bit limit, it's very easy to config, maybe that it's all you need|
+- [**Terminal**](https://sw.kovidgoyal.net/kitty/kittens/panel/?highlight=panel#command-line-interface) : In theory, you could do some WM magic to create a 1 line height terminal as a bar then create a script that loop continuously to fetch information, or use [Kitty terminal](https://sw.kovidgoyal.net/kitty/kittens/panel/?highlight=panel#command-line-interface).
+- [**Lemonbar**](https://github.com/LemonBoy/bar) : Most lightweight bar, no function built-in, you write and theme your bar with just a script.
+- [**Waybar**](https://github.com/Alexays/Waybar) : It's use css to style so the customizability are endless.
+- [**Polybar**](https://polybar.github.io) : Very customizable but not as good as Waybar.
+- [**Tint2**](https://wiki.archlinux.org/title/Tint2) : Although it's a bit limit, it's very easy to config, maybe that it's all you need.
 
 > 📢 **Honorable Mention**
 >
-> |Name|Description|
-> |-|-|
-> |[![Winbar](https://img.shields.io/badge/winbar%20-%23333333.svg?style=for-the-badge&logo=windows&logoColor=FFFFFF)](https://github.com/jmanc3/winbar)|If you miss Windows taskbar, give this a try|
+> [**Winbar**](https://github.com/jmanc3/winbar) : If you miss Windows taskbar, give this a try.
 
 </details>
 
@@ -138,33 +120,32 @@ _#TODO_
 
 ### 🔤 Font
 
-_#TODO_
+- [**Iosevka**](https://typeof.net/Iosevka) ! by [Belleve](https://github.com/be5invis):
+  - It have a bunch of stylistic to choose from.
+  - Iosevka is narrower than other fonts. If you're like me and want it to have a similar width as other fonts, use the extended variant.
+  - It's also have it pair with [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic): _"a CJK programming font based on Iosevka and Source Han Sans"_ for Chinese and Japanese support.
+  - Iosevka is [customizable](https://typeof.net/Iosevka/customizer) meaning you can create your own fonts with it, I've created and used my own Iosevka-base font call [Bmono](https://github.com/NNBnh/bmono).
+- [**JetBrains Mono**](https://www.jetbrains.com/lp/mono) from [JetBrains](https://www.jetbrains.com):
+  - It's a pretty well designed font but I still prefer Iosevka more.
+- [**Fira Code**](https://github.com/tonsky/FiraCode) by [Nikita Prokopov](https://github.com/tonsky):
+  - It's [Fira Mono](https://mozilla.github.io/Fira) is made by [Mozilla](https://www.mozilla.org) but with ligatures.
+  - Because of this, it's typography (IMO) doesn't feel as clean and professional as above fonts.
+  - But it have the best set of programing ligatures.
 
-
+> _You can add programing ligatures to any fonts with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer)._
 
 <br>
 
 ### 🎨 Color scheme
 
-_#TODO_
+<sup>**[List of color schemes](https://github.com/chriskempson/base16#scheme-repositories)**</sup>
 
 > _I rank these color scheme only by it's color and not by it's availability because i use [Base16 theme architecture](http://www.chriskempson.com/projects/base16)._
->
-> _Paid color schemes are not included._
 
-|Name|Temperature|Description|
-|-|-|-|
-|[![Da One](https://img.shields.io/badge/da_one%20-%235890F8.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://github.com/NNBnh/da-one) !|Both|The color scheme that i design, it's have [all the features that you and me are looking for](https://github.com/NNBnh/da-one#-features)|
-|[![One](https://img.shields.io/badge/one%20-%2361AFF0.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://github.com/atom/atom/tree/master/packages/one-dark-syntax)|Cool|Originally came from [Atom](https://atom.io), the color vibrant like neon lights|
-|[![Ayu](https://img.shields.io/badge/ayu%20-%2339BAE6.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://github.com/ayu-theme/ayu-colors)|Cool|A great blend between Gruvbox (harmony) and One (vibrant)|
-|[![Base16](https://img.shields.io/badge/base16%20-%23F7CA88.svg?style=for-the-badge&logo=krita&logoColor=333333)](https://github.com/chriskempson/base16-default-schemes)|Both|The Base16 Default Schemes made by [Chris Kempson](https://github.com/chriskempson) (the author that previously made [Tomorrow color scheme](https://github.com/chriskempson/tomorrow-theme)), a surprisingly good color scheme, also a great blend between harmony and vibrant|
-|[![Nord](https://img.shields.io/badge/nord%20-%235E81AC.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://www.nordtheme.com)|Cool|Made by [Arctic Ice Studio](https://github.com/arcticicestudio): "An arctic, north-bluish color palette. Created for the clean and uncluttered design pattern to achieve a optimal focus and readability for code syntax highlighting and UI components." It's like Gruvbox if it's a cool color schemes|
-|[![Gruvbox](https://img.shields.io/badge/gruvbox%20-%233C3836.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://github.com/morhetz/gruvbox)|Warm|Made by [Pavel Pertsev](https://github.com/morhetz): "Designed as a bright theme with pastel 'retro groove' colors and light/dark mode switching in the way of solarized. The main focus when developing Gruvbox is to keep colors easily distinguishable, contrast enough and still pleasant for the eyes."|
-|[![Material](https://img.shields.io/badge/material%20-%2389DDFF.svg?style=for-the-badge&logo=visual-studio-code&logoColor=333333)](https://material-theme.site)|Both|made by [Mattia Astorino](https://github.com/equinusocio), it was created using [Material Design](https://design.google), it's look very marketable, the hue are too bright for my own taste|
-|[![Dracula](https://img.shields.io/badge/dracula%20-%23BD93f9.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://draculatheme.com)|Cool|Made by [Zeno Rocha](https://zenorocha.com), it's a purple-ly color scheme that look nice and _sweet_ but too neon bright for my own taste, the story behind this color scheme is also very interesting|
-|[![Srcery](https://img.shields.io/badge/srcery%20-%2398BC37.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://srcery-colors.github.io)|Warm|Made by the [Srcery team](https://github.com/srcery-colors), an alternative to Gruvbox, with colors that pop out and more vibrant than Gruvbox|
-|[![Solarized](https://img.shields.io/badge/solarized%20-%23528DA2.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://ethanschoonover.com/solarized)|Both|Made by [Ethan Schoonover](https://ethanschoonover.com), he designed this colorscheme with both precise CIELAB lightness relationships and a refined set of hues based on fixed color wheel relationships. It has been tested extensively in real world use on color calibrated displays and in a variety of lighting conditions... and it available/pre-installed everywhere. But i never find it nice|
-|[![Monokai](https://img.shields.io/badge/monokai%20-%23F92672.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://monokai.pro)|Warm|Made by [Monokai](https://monokai.nl), Monokai (not pro) is my first color scheme that i use, the background color is not dark enough, and the color scheme isn't fit well with the terminal|
+_#TODO_
+
+[Da One](https://github.com/NNBnh/da-one)
+The color scheme that i design, it's have [all the features that you and me are looking for](https://github.com/NNBnh/da-one#-features)
 
 <br><br><br>
 
@@ -186,19 +167,19 @@ _#TODO_
 
 ### 📁 Files manager
 
-_#TODO_
-
 I no longer use a dedicated files manager,
 I instead have a more minimal approach for files management through my shell (learn more on [this article](https://github.com/NNBnh/dots/wiki/files-manager)).
 
 > 📢 **Honorable Mention**
 >
-> [**RPG CLI**](https://github.com/facundoolano/rpg-cli) : _"Your filesystem as a dungeon!"_
->
-> It's command-line interface can be used as a `cd` replacement where you randomly encounter enemies as you change directories.
+> [**RPG CLI**](https://github.com/facundoolano/rpg-cli)
+> - _"Your filesystem as a dungeon!"_
+> - It's command-line interface can be used as a `cd` replacement where you randomly encounter enemies as you change directories.
 
 <details>
 <summary>My old ranking</summary>
+
+_#TODO_
 
 |Name|UI|Weight|Description|
 |-|-|-|-|
@@ -279,7 +260,6 @@ Web browser + Document viewer + Image viewer + Media player + Office suite ([Onl
 |[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|[Easy](https://color.firefox.com) and [advance with `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome)|[Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations)|Meh|It's the only not chromium based browser on this list, it integrate very well will [Home manager](https://github.com/nix-community/home-manager)|
 |[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Good](https://www.youtube.com/watch?v=mHHtAksRlNg)|Best|"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"|
 |[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|[Meh](https://www.privacyguides.org/browsers)|Good|_UnGoogle Chromium > Brave_|
-|[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing|
 |[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)|Evil|Meh|Bad|Bad|If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome|
 
 > 📢 **Honorable Mention**
@@ -287,6 +267,7 @@ Web browser + Document viewer + Image viewer + Media player + Office suite ([Onl
 > |Name|Conscience|Customizable|Privacy|Privacy by default|Description|
 > |-|-|-|-|-|-|
 > |[![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)|Meh|Meh|Meh|Meh|It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does|
+> |[![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)|Meh|Good|Meh|Meh|It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's `user-defined CSS`](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing|
 > |[![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)|Evil|Meh|Meh|Meh|It's come default with the Windows 10 installation so you don't need to install Chrome, that all|
 
 > _Also take a look at_ [`/wg/ - /stpg/`](https://stpg.tk) _to create your own startpages._
@@ -317,14 +298,14 @@ _#TODO_
 
 ### 🖌️ Image editor
 
-_#TODO_
-
 I no longer use a dedicated image editor,
 I now draw illustrator and pixel art on Blender to fit my 3D modeling workflow.
 I rarely need to manipulate image, but if I do, I will use [Photopea](https://www.photopea.com).
 
 <details>
 <summary>My old ranking</summary>
+
+_#TODO_
 
 |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
 |-|-|-|-|-|-|
@@ -370,9 +351,12 @@ _#TODO_
 
 > 📢 **Honorable Mention**
 >
-> |Name|Conscience|2D|3D|Weight|Description|
-> |-|-|-|-|-|-|
-> |[![TIC-80](https://img.shields.io/badge/tic--80%20-%2341A6F6.svg?style=for-the-badge&logo=retroarch&logoColor=FFFFFF)](https://tic80.com/) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very light|Probably the best [fantasy consoles](https://wikipedia.org/wiki/Fantasy_video_game_console), it's support a bunch of languages (Lua, Ruby, ...), everything you need is built-in and with enough freedom|
+> [**TIC-80**](https://tic80.com)
+> - A great alternative to [PICO-8](https://www.lexaloffle.com/pico-8.php) that [FOSS](https://wikipedia.org/wiki/Free_and_open-source_software).
+> - Probably the best [fantasy consoles](https://wikipedia.org/wiki/Fantasy_video_game_console) because:
+>   - It come with sprites, maps, SFX and music editor.
+>   - It's support a bunch of languages (Lua, Ruby, ...).
+>   - It have a perfect amount of freedom.
 
 <br><br><br>
 
@@ -447,7 +431,7 @@ _#TODO_
 [![Shell](https://img.shields.io/badge/shell%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wikipedia.org/wiki/POSIX)
 - Any [`POSIX` compliance](https://wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts (e.g: [Dash](http://gondor.apana.org.au/~herbert/dash)), this mean the products can be easily install and run on any `*NIX` OS without much dependencies.
 - The language is quite easy to write small CLI utilities but if the product has more than 50 lines of code it will be really frustrating to maintain, for that reason I now switch to some more main stream scripting language.
-- (But if you still want to write shell script I highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck)).
+  > _But if you still want to write shell script I highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck)._
 
 [![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)
 - Although it's better than Bash, Perl is less portable than Bash and have many [Criticism](https://wikipedia.org/wiki/Perl#Criticism).
@@ -468,11 +452,16 @@ I realized that I don't need a bloat prompt, most of the information it's show a
 <details>
 <summary>My old ranking</summary>
 
-|Name|Shell|Description|
-|-|-|-|
-|[![Starship](https://img.shields.io/badge/starship%20-%23DD0B78.svg?style=for-the-badge&logo=starship&logoColor=FFFFFF)](https://github.com/romkatv/powerlevel10k)|Cross shell|Written in Rust so it's lightning fast, also [pretty customizable](https://github.com/starship/starship/discussions/1107).|
-|[![Spaceship](https://img.shields.io/badge/spaceship%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://spaceship-prompt.sh)|Zsh|Not as great as Starship.|
-|[![Powerlevel10k](https://img.shields.io/badge/powerlevel10k%20-%237ED1FF.svg?style=for-the-badge&logo=gnu-bash&logoColor=333333)](https://starship.rs)|Zsh|Bloat, take some time to config.|
+- [**Starship**](https://starship.rs)
+  - One of the few cross shell prompt.
+  - Inspired by [Spaceship](https://spaceship-prompt.sh).
+  - It's written in Rust so it's lightning fast.
+  - Also [pretty customizable](https://github.com/starship/starship/discussions/1107).
+- [**Powerlevel10k**](https://github.com/romkatv/powerlevel10k)
+  - Zsh only.
+  - It have a [configuration wizard](https://github.com/romkatv/powerlevel10k#configuration-wizard) to generate a config based on your preferences.
+  - Have too much features (bloat).
+  - Quite overwhelming to customizable.
 
 </details>
 
@@ -489,9 +478,9 @@ I have realized that I didn't actually need a dedicated tool to get my system in
 <details>
 <summary>My old ranking</summary>
 
-1. [**Bfetch**](https://github.com/NNBnh/bfetch) : This is just a framework to display your own sysfetch script, a bit slow.
-2. [**Neofetch**](https://github.com/dylanaraps/neofetch) : Bloat but have everything that you need to fetch out of your system.
-3. [**Pfetch**](https://github.com/dylanaraps/pfetch) : Lighter and Faster than Neofetch but with less feature.
+- [**Bfetch**](https://github.com/NNBnh/bfetch) : This is just a framework to display your own sysfetch script, a bit slow.
+- [**Neofetch**](https://github.com/dylanaraps/neofetch) : Bloat but have everything that you need to fetch out of your system.
+- [**Pfetch**](https://github.com/dylanaraps/pfetch) : Lighter and Faster than Neofetch but with less feature.
 
 </details>
 
@@ -515,8 +504,8 @@ If I want, I just use a [job control](http://xahlee.info/linux/linux_job_control
 
 ### ✂️ Media manipulation
 
-1. [**FFmpeg**](https://ffmpeg.org) : Can manipulate image/video/audio and convert between them. Although for image it isn't as advance as ImageMagick, it can do anything that I need.
-2. [**ImageMagick**](https://imagemagick.org) : Very powerful but can only manipulate image.
+- [**FFmpeg**](https://ffmpeg.org) : Can manipulate image/video/audio and convert between them. Although for image it isn't as advance as ImageMagick, it can do anything that I need.
+- [**ImageMagick**](https://imagemagick.org) : Very powerful but can only manipulate image.
 
 > 📢 **Honorable Mention**
 >
@@ -558,9 +547,9 @@ I don't need a color schemes manager anymore. I realize that:
 <details>
 <summary>My old ranking</summary>
 
-1. [**Flavours**](https://github.com/misterio77/flavours) : A manager/builder for [Base16](http://www.chriskempson.com/projects/base16): the biggest color scheme ecosystem, but can only set 8 terminal's colors.
-2. [**Wpgtk**](https://github.com/deviantfero/wpgtk) : Pywal with some more feature and can set 16 terminal's colors.
-3. [**Pywal**](https://github.com/dylanaraps/pywal) : A pretty good schemes manager has supported [a decent amount of software](https://github.com/dylanaraps/pywal/wiki/Customization#table-of-contents), but can only set 8 terminal's colors.
-4. [**BUI**](https://github.com/superb-ui/bui) : It's was created for my personal uses, at that point i thought that config with environment variables would be a good idea... It's not, please don't use this, it's very janky.
+- [**Flavours**](https://github.com/misterio77/flavours) : A manager/builder for [Base16](http://www.chriskempson.com/projects/base16): the biggest color scheme ecosystem, but can only set 8 terminal's colors.
+- [**Wpgtk**](https://github.com/deviantfero/wpgtk) : Pywal with some more feature and can set 16 terminal's colors.
+- [**Pywal**](https://github.com/dylanaraps/pywal) : A pretty good schemes manager has supported [a decent amount of software](https://github.com/dylanaraps/pywal/wiki/Customization#table-of-contents), but can only set 8 terminal's colors.
+- [**BUI**](https://github.com/superb-ui/bui) : It's was created for my personal uses, at that point i thought that config with environment variables would be a good idea... It's not, please don't use this, it's very janky.
 
 </details>
