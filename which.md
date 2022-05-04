@@ -219,27 +219,31 @@ Similar to media player, the browser can view local images acceptable.
 
 ### 🌏 Web browser
 
-<!--#TODO-->
-
-Web browser + Document viewer + Image viewer + Media player + Office suite ([OnlyOffice](http://www.onlyoffice.com)) + Image manipulation ([Photopea](https://www.photopea.com)) + Vectors design ([Figma](https://www.figma.com))
+> Web browser plus:
+> - Document viewer
+> - Image viewer
+> - Media player
+> - Office suite ([OnlyOffice](http://www.onlyoffice.com))
+> - Image manipulation ([Photopea](https://www.photopea.com))
+> - Vectors design ([Figma](https://www.figma.com))
 
 [![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !
-- [Easy](https://color.firefox.com) and [advance with user-defined CSS](https://www.reddit.com/r/firefox/wiki/userchrome) _#TODO_
-- [Best](https://www.privacyguides.org/browsers/#desktop-only-recommendations) _#TODO_
-- It's the only not Chromium based browser on this list. _#TODO_
+- [It's the best privacy desktop browser](https://www.privacyguides.org/browsers/#desktop-only-recommendations) but you have to hardening it.
+- It's not Chromium-based.
 - It integrate very well will [Home manager](https://github.com/nix-community/home-manager).
+- Customizing is [easy](https://color.firefox.com) and [advance with user-defined CSS](https://www.reddit.com/r/firefox/wiki/userchrome).
 
 [![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)
-- _"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"._
-- _#TODO_
+- _"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"_
+- It's the best privacy Chromium-based desktop browser that come with great privacy setting out of the box.
+- These is some debates about UG Chromium privacy and [why is not be added to Privacy Guides](https://github.com/privacytools/privacytools.io/issues/1973).
 
 [![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)
+- [It's no longer be recommended on Privacy Guides](https://github.com/privacytools/privacytools.io/pull/1169).
 - _UnGoogle Chromium > Brave_.
-- _#TODO_
 
 [![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)
 - If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome.
-- _#TODO_
 
 > 📢 **Honorable Mention**
 >
@@ -247,12 +251,13 @@ Web browser + Document viewer + Image viewer + Media player + Office suite ([Onl
 > - It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does.
 >
 > [![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)
-> - It's have a ton of customizable options but it's still doesn't satisfy my need, i found [Firefox's user-defined CSS](https://www.reddit.com/r/firefox/wiki/userchrome) way more appealing.
+> - Ultra bloat browser.
+> - It's have a ton of customizable options but most of them doesn't satisfy my need, I found Firefox's customizability to be much more appealing.
 >
 > [![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)
 > - If you are a Windows user, it's pre-installed so you don't need to install Chrome, that all.
 
-> _Also take a look at_ [`/wg/ - /stpg/`](https://stpg.tk) _to create your own startpages._
+> _Also take a look at [/wg/ - /stpg/](https://stpg.tk) to create your own startpages._
 
 <br><br><br>
 
@@ -322,14 +327,21 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 ### 🎮 Game engine
 
-<!--#TODO-->
+[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) !
+- Godot is the fastest growing game engine.
+- It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game.
+- Godot is also [FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) and very light (less than 50MB) so give it a try first.
 
-|Name|Conscience|2D|3D|Weight|Description|
-|-|-|-|-|-|-|
-|[![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Semi meh|Very light|Godot is the fastest growing game engine. It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game. Godot is also free so give it a try first.|
-|[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)|Meh|Good|Very meh|Light|GameMaker 2D is alright, just don't think about making a 3D game with it.|
-|[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)|Meh|Meh|Good|Bloat|A very good choice if you want to make a AAA-like 3D game.|
-|[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)|Semi evil|Meh|Good|Bloat|It's the most popular game engine, you can find a lot of tutorials and asset ... you can make a shitty game without touching a single line of code (don't). The drawback is that Unity is very heavy and ten to crash, it also **doesn't have dark mode** if you use the free version.|
+[![GameMaker](https://img.shields.io/badge/gamemaker%20-%238CD248.svg?style=for-the-badge&logo=nintendo-gamecube&logoColor=FFFFFF)](https://www.yoyogames.com)
+- GameMaker 2D is alright, just don't think about making a 3D game with it.
+
+[![Unreal Engine](https://img.shields.io/badge/unreal_engine%20-%23313131.svg?style=for-the-badge&logo=unreal-engine&logoColor=FFFFFF)](https://www.unrealengine.com)
+- A very good choice if you want to make a AAA-like 3D game.
+
+[![Unity](https://img.shields.io/badge/unity%20-%23000000.svg?style=for-the-badge&logo=unity&logoColor=FFFFFF)](https://unity.com)
+- It's the most popular game engine, you can find a lot of tutorials and asset...
+- You can make a shitty game without touching a single line of code (don't).
+- The drawback is that Unity is very heavy and ten to crash.
 
 > 📢 **Honorable Mention**
 >
