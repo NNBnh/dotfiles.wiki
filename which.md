@@ -17,14 +17,30 @@ The lists have been sorted by most recommended to the least.
 
 ### 💾 Operating system
 
-<sup>**[Distro Chooser](https://distrochooser.de)**</sup>
+<sup>**[Distro Chooser](https://distrochooser.de) and [Distro Watch](https://distrowatch.com/dwres.php?resource=major)**</sup>
+
+Out of the three main Desktop OS, I choose [Linux](https://en.wikipedia.org/wiki/Linux) over Windows and MacOS because:
+- It is fast, lightweight.
+- It is [FOSS](https://wikipedia.org/wiki/Free_and_open-source_software).
+- [It's the most privacy desktop OS](https://www.privacyguides.org/linux-desktop/overview).
+- And most importantly it's customizability is endless.
+
+Okay, next let's choose a [Linux distribution](https://wikipedia.org/wiki/Linux_distribution):
+- I need a distro with rolling release so distros like [Debian](https://www.debian.org) won't fit me.
+- I want a minimal/barebone distro so I can rice from the ground up, somethings like [Manjaro](https://manjaro.org) are too bloat for me.
+- I also want a distro that have large packages repository, even Distros like [Void Linux](https://voidlinux.org) is not not enough. 
+- This leave us with two options:
 
 _#TODO_
 
-[![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org)
-[![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org)
+| [![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org) | [![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org) |
+| --- | --- |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
-> _If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434).
+> _If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434)._
 
 <br>
 
@@ -141,7 +157,7 @@ then display those information on [`menu4all`](https://github.com/NNBnh/dots/wik
   - But it's still difficult to install compare to other terminal.
   - It's is a bit janky some time.
 - [**Alacritty**](https://github.com/alacritty/alacritty)
-  - _"Alacritty is the fastest terminal emulator in existence"_.
+  - _"Alacritty is the fastest terminal emulator in existence"
   - Except some [bloated features](https://github.com/alacritty/alacritty/blob/master/docs/features.md), it's very minimal.
   - Deal breaker: [ligatures is not supported](https://github.com/alacritty/alacritty/issues/50).
 
@@ -257,7 +273,7 @@ Similar to media player, the browser can view local images acceptable.
 > [![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)
 > - If you are a Windows user, it's pre-installed so you don't need to install Chrome, that all.
 
-> _Also take a look at [/wg/ - /stpg/](https://stpg.tk) to create your own startpages._
+> _Also take a look at [/wg/ - /stpg/](https://stpg.tk) if you want create your own startpages._
 
 <br><br><br>
 
@@ -292,22 +308,33 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 <details>
 <summary>My old ranking</summary>
 
-<!--#TODO-->
+[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)
+- It's the best [FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) drawing software.
+- Krita focuses a lot on drawing but is not super great for manipulating images.
 
-|Name|Conscience|Manipulate|Drawing|Pixel art|Description|
-|-|-|-|-|-|-|
-|[![Krita](https://img.shields.io/badge/krita%20-%233BABFF.svg?style=for-the-badge&logo=krita&logoColor=FFFFFF)](https://krita.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Meh|Best|Good|If someone asks me what drawing software they should use, i will recommend Krita. It is highly customizable/extensible. Krita focuses a lot on drawing but is not perfect for manipulating images.|
-|[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|Good|Meh|Very good|GIMP is perfect as an advanced pixel art drawing software (have more features than [Aseprite](https://www.aseprite.org)). It's a pretty good image manipulation.|
-|[![Photopea](https://img.shields.io/badge/photopea%20-%2318A497.svg?style=for-the-badge&logo=photopea&logoColor=FFFFFF)](https://www.photopea.com)|Meh|Good|Meh|Good|Image editor but it's a web app, pretty good for a quick picture edit.|
-|[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)|Meh|Good|Meh|Good|Another web app image editor, this is my first image editor that i use (other than MS paint), it used to have fewer ads than the last time i check.|
-|[![Affinity Photo](https://img.shields.io/badge/affinity_photo%20-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=FFFFFF)](https://affinity.serif.com/en-gb/photo)|Meh|Best|Meh|Good|Best alternative to Photoshop.|
-|[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)|Evil|Good|Meh|Good|I use (crack) Photoshop longer than any other image editor. It was heavy, laggy and crash all the time. Then i switched to Affinity Photo and my life got better.|
+[![GIMP](https://img.shields.io/badge/gimp%20-%235C5543.svg?style=for-the-badge&logo=gimp&logoColor=FFFFFF)](https://www.gimp.org)
+- Also [FOSS](https://wikipedia.org/wiki/Free_and_open-source_software).
+- It's a pretty good image manipulation.
+- Have some janky UX.
+- It integrate well with GTK environment and theme.
+
+[![Photopea](https://img.shields.io/badge/photopea%20-%2318A497.svg?style=for-the-badge&logo=photopea&logoColor=FFFFFF)](https://www.photopea.com)
+- Image editor but it's a web app, pretty good for a quick picture edit.
+
+[![Pixlr](https://img.shields.io/badge/pixlr%20-%23166969.svg?style=for-the-badge&logo=canonical&logoColor=FFFFFF)](https://pixlr.com/e)
+- Another web app image editor, this is my first image editor that I use (other than MS paint)
+- It used to have fewer ads than the last time I check.
+
+[![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)
+- It was heavy, laggy and crash all the time.
+- Then I switched away from Adobe's products my life's quality improve.
+  > _If you looking for Photoshop alternative and don't like above tools, check out [Affinity Photo](https://affinity.serif.com/en-gb/photo)._
 
 > 📢 **Honorable Mention**
 >
-> |Name|Conscience|Manipulate|Drawing|Pixel art|Description|
-> |-|-|-|-|-|-|
-> |[![Aseprite](https://img.shields.io/badge/aseprite%20-%237D929E.svg?style=for-the-badge&logo=aseprite&logoColor=FFFFFF)](https://www.aseprite.org)|[OSS](https://wikipedia.org/wiki/Open-source_software)|Meh|Meh|Best|Pixel art focus drawing tool|
+> [![Aseprite](https://img.shields.io/badge/aseprite%20-%237D929E.svg?style=for-the-badge&logo=aseprite&logoColor=FFFFFF)](https://www.aseprite.org)
+> - Not _free_ but [OSS](https://wikipedia.org/wiki/Open-source_software).
+> - It's the best pixel-art focus drawing tool.
 
 </details>
 
@@ -315,8 +342,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 ### 🎥 Graphic editor
 
-|[![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org)|Motion graphics + 3D modeling + Drawing + Video editor|
-|-|-|
+| [![Blender](https://img.shields.io/badge/blender%20-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=FFFFFF)](https://www.blender.org) | Motion graphics + 3D modeling + Drawing + Video editor |
+| --- | --- |
 
 - Blender can create 3D motion graphics and 2D animation
 - It's a great 3D modeling tool for creating game asset
