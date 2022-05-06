@@ -28,7 +28,7 @@ Out of the three main Desktop OS, I choose [Linux](https://en.wikipedia.org/wiki
 Okay, next let's choose a [Linux distribution](https://wikipedia.org/wiki/Linux_distribution):
 - I need a distro with rolling release so distros like [Debian](https://www.debian.org) won't fit me.
 - I want a minimal/barebone distro so I can rice from the ground up, somethings like [Manjaro](https://manjaro.org) are too bloat for me.
-- I also want a distro that have large packages repository, even Distros like [Void Linux](https://voidlinux.org) is not not enough. 
+- I also want a distro that have large packages repository, even Distros like [Void Linux](https://voidlinux.org) is not enough. 
 - This leave us with two options:
 
 _#TODO_
@@ -157,7 +157,7 @@ then display those information on [`menu4all`](https://github.com/NNBnh/dots/wik
   - But it's still difficult to install compare to other terminal.
   - It's is a bit janky some time.
 - [**Alacritty**](https://github.com/alacritty/alacritty)
-  - _"Alacritty is the fastest terminal emulator in existence"
+  - _"Alacritty is the fastest terminal emulator in existence"_
   - Except some [bloated features](https://github.com/alacritty/alacritty/blob/master/docs/features.md), it's very minimal.
   - Deal breaker: [ligatures is not supported](https://github.com/alacritty/alacritty/issues/50).
 
