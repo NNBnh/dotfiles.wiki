@@ -281,21 +281,35 @@ Similar to media player, the browser can view local images acceptable.
 
 ### 📝 Text editor
 
-<!--#TODO-->
+[![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !
+- Probably the best designed text editor that I know of.
+- It's have a strong Ideology, more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune.
+- Still in development.
 
-|Name|Conscience|UI|Weight|Customizable|Description|
-|-|-|-|-|-|-|
-|[![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Probably the best designed text editor that I know of. It's have a strong Ideology, more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune. Still in development.|
-|[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Its ideology is very similar to Kakoune but it have a way better design. Also Helix have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features) but some time feel really bloated.|
-|[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI|Minimalism|Very easy|Have even better default and easier to config than Emacs and Neovim. It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible and have a potential to be the best TUI text editor if it's more popular.|
-|[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a lot of epic GUI](https://github.com/neovim/neovim/wiki/Related-projects#gui)|Light|Easy|"Vim-fork focused on extensibility and usability", Have better default and easier to config than Emacs.|
-|[![Vim](https://img.shields.io/badge/vim%20-%23019733.svg?style=for-the-badge&logo=vim&logoColor=FFFFFF)](https://www.vim.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|TUI and [a shitty GUI](https://vimhelp.org/gui.txt.html)|Light|Easy|[_Neovim > Vim_](https://neovim.io/doc/user/nvim.html#nvim-from-vim).|
-|[![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|GUI and a shitty TUI|Bloat|Most advance|Extremely customizable but takes a lot of time to config and still dissatisfied.|
-|[![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (tamed evil)|GUI|Bloat|Advance|"Free/Libre Open Source Software Binaries of VSCode", it's have the best [LPS](https://langserver.org) support.|
-|[![VScode](https://img.shields.io/badge/vscode%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://code.visualstudio.com)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Bloat|Advance|[_VScodium > VScode_](https://vscodium.com/#why).|
-|[![Atom](https://img.shields.io/badge/atom%20-%2366595C.svg?style=for-the-badge&logo=atom&logoColor=FFFFFF)](https://atom.io)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software) (semi evil)|GUI|Meh|Semi advance|Booting up a bit slow, more customizable (but harder) than VScode and VScodium.|
-|[![Sublime](https://img.shields.io/badge/sublime%20-%23FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://www.sublimetext.com)|Meh|GUI|Meh|Meh|Booting up very fast, (often pop up asking you to buy license but you can use it forever, just like Winrar).|
-|[![Notepad++](https://img.shields.io/badge/notepad++%20-%2390E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=333333)](https://notepad-plus-plus.org)|[FOSS](https://wikipedia.org/wiki/Free_and_open-source_software)|GUI|Light|Nope|A text editor that Windows should have by default, very lacking in features and customizable.|
+[![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com)
+- Its ideology is very similar to Kakoune but it have a way better design.
+- Helix also have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features) but some time feel really bloated.
+
+[![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)
+- Have even better default and easier to config than Emacs and Neovim.
+- It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible.
+
+[![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)
+- _"[Vim](https://www.vim.org)-fork focused on extensibility and usability"_
+- Have better default and easier to config than Emacs.
+
+> 📢 **Honorable Mention**
+>
+> [![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)
+> - GUI and a shitty TUI _#TODO_
+> - Bloat _#TODO_
+> - Extremely customizable but takes a lot of time to config and still dissatisfied.
+>
+> [![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)
+> - "Free/Libre Open Source Software Binaries of VSCode"
+> - It's have the best [LPS](https://langserver.org) support.
+> - GUI _#TODO_
+> - Bloat _#TODO_
 
 <br>
 
@@ -439,6 +453,7 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 - Because of the significant similarity to shell script, it's the best alternative to shell script.
 - It's take the convenient design of Python and improve upon it, no more [off-side rule](http://xahlee.info/comp/python_syntax_design_indentation_vs_nesting.html) or [list comprehension](http://xahlee.info/comp/list_comprehension.html).
 - Ruby give user more options but still extremely consistent at the same time.
+- If I want, I can quickly switch my project to [Crystal](https://crystal-lang.org) (a language that have ~90% syntax to Ruby) for the product's speed and size...
 
 [![Lua](https://img.shields.io/badge/lua%20-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=FFFFFF)](https://www.lua.org)
 - _"Lua is the most underrated programing language"_
