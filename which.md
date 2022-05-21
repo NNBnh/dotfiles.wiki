@@ -29,15 +29,12 @@ Okay, next let's choose a [Linux distribution](https://wikipedia.org/wiki/Linux_
 - I need a distro with rolling release so distros like [Debian](https://www.debian.org) won't fit me.
 - I want a minimal/barebone distro so I can rice from the ground up, somethings like [Manjaro](https://manjaro.org) are too bloat for me.
 - I also want a distro that have large packages repository, even Distros like [Void Linux](https://voidlinux.org) is not enough. 
-- This leave us with two options:
+- This leave me with two options:
 
 _#TODO_
 
 | [![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org) | [![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org) |
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
 |  |  |
 
 > _If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434)._
@@ -283,33 +280,38 @@ Similar to media player, the browser can view local images acceptable.
 
 [![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !
 - Probably the best designed text editor that I know of.
-- It's have a strong Ideology, more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune.
-- Still in development.
+- It's building up upon Kakoune's philosophy (object followed by verb, multiple selections ...) but:
+- It's use caret style cursors (cursors can move past last line character and text is always inserted to it's left).
+- It's doesn't having any feature that could instead be implemented by integrating an external tool.
+- It's more minimal than Neovim and Helix but still have enough features (like LSP support) out of the box unlike Kakoune.
 
 [![Helix](https://img.shields.io/badge/helix%20-%23502E66.svg?style=for-the-badge&logo=sublime-text&logoColor=FFFFFF)](https://helix-editor.com)
-- Its ideology is very similar to Kakoune but it have a way better design.
-- Helix also have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features) but some time feel really bloated.
+- It's ideology is very similar to Kakoune (object followed by verb, multiple selections ...) but have a bunch of [built-ins goodies](https://github.com/helix-editor/helix#features).
+- But it's some time feel really bloated.
 
 [![Kakoune](https://img.shields.io/badge/kakoune%20-%23F9765A.svg?style=for-the-badge&logo=kodi&logoColor=FFFFFF)](https://kakoune.org)
-- Have even better default and easier to config than Emacs and Neovim.
-- It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind, Kakoune is extremely minimalistic, flexible.
+- Kakoune is extremely minimalistic, flexible.
+- It have better default and easier to config than Emacs and Neovim.
+- It's build from the ground up with a [philosophy](http://kakoune.org/why-kakoune/why-kakoune.html) in mind (object followed by verb, multiple selections).
 
 [![Neovim](https://img.shields.io/badge/neovim%20-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=FFFFFF)](https://neovim.io)
 - _"[Vim](https://www.vim.org)-fork focused on extensibility and usability"_
-- Have better default and easier to config than Emacs.
+- It have a gigantic ecosystem of plugins and tools integration (just behind VSCode).
+- But it's keymaps design doesn't age well.
 
 > 📢 **Honorable Mention**
 >
-> [![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)
-> - GUI and a shitty TUI _#TODO_
-> - Bloat _#TODO_
-> - Extremely customizable but takes a lot of time to config and still dissatisfied.
->
 > [![VScodium](https://img.shields.io/badge/vscodium%20-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=FFFFFF)](https://vscodium.com)
-> - "Free/Libre Open Source Software Binaries of VSCode"
-> - It's have the best [LPS](https://langserver.org) support.
-> - GUI _#TODO_
-> - Bloat _#TODO_
+> - _"Free/Libre Open Source Software Binaries of [VSCode](https://code.visualstudio.com)"_
+> - And VSCode is the most popular code editor, so you can easily join in it large ecosystem of plugins.
+> - It's have the best LPS support.
+> - It's have everything you need but not too bloat.
+> - Probably the GUI editor that come with the best default setting.
+>
+> [![Emacs](https://img.shields.io/badge/emacs%20-%237F5AB6.svg?style=for-the-badge&logo=gnu-emacs&logoColor=FFFFFF)](https://www.gnu.org/software/emacs)
+> - It's a GUI editor (but can be use as a shitty TUI editor).
+> - It's humongously bloat, It's not just IDE level of bloat, it's OS level of bloat!
+> - Extremely customizable but takes a lot of time to config and for me it's still dissatisfied.
 
 <br>
 
