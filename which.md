@@ -84,7 +84,7 @@ other than that a windows manager can give you endless customizability freedom t
 
 ### 🪟 Windows manager
 
-<sup>**[List of windows managers](https://wiki.archlinux.org/title/Window_manager#List_of_window_managers)**</sup>
+<sup>**[List of windows managers](https://wiki.archlinux.org/title/Window_manager#List_of_window_managers) and [Comparison of window managers](https://en.wikipedia.org/wiki/Comparison_of_X_window_managers)**</sup>
 
 I used to use an advanced tiling WM but after I read [this post](http://xahlee.info/linux/why_tiling_window_manager_sucks.html), I switching to using a floating WM. When I first reading the post, I hate it, I think it is stupid, he just using the wrong way... But then I realize that my workflow rarely need tiling windows in a complex way to begin with:
 - When I'm using GUI app with my [pointer device](https://github.com/NNBnh/dots/wiki/keyboard#%EF%B8%8F-pointer-device), I always full screen the apps.
