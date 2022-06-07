@@ -92,7 +92,12 @@ I used to use an advanced tiling WM but after I read [this post](http://xahlee.i
 - Tiling 3-4 windows on the screen make everything cramped, the only advantage of this is to easily interact things between windows with a mouse which contradict with my keyboard focus workflow.
 - The most complex tiling that I ever done is tiling the text editor and the document side to side, and even then I rarely rarely do so.
 
-_#TODO_
+And the WM that I'm currently using is:
+
+- [**HerbstLuftWM**](https://herbstluftwm.org) !
+  - Yes, HerbstLuftWM is technically a "manual tiling window manager" but unlike BSPWM, I3, ... you could easily turn it into a float 'n' fullscreen WM with [3 LOC](https://github.com/NNBnh/dotfiles/blob/v3.3.0/home.nix#L60-L62).
+  - It's mature and stable unlike other minimal floating WM (e.g: BerryWM).
+  - It's very minimal and compliant with _most_ of the things I wrote on [Windows manager's jobs](https://github.com/NNBnh/dotfiles/wiki/wm-job).
 
 <br>
 
