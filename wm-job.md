@@ -18,7 +18,7 @@ Almost nothing should have it own config language:
 
 ## ⌨️ Hotkeys
 
-The same go for keyboard shortcuts, hotkey daemons exist! ([SXHKD](https://github.com/baskerville/sxhkd), [KMonad](https://github.com/kmonad/kmonad)). The only exception are to config mouse buttons (with mod keys) to focus, move and resize windows...
+The same go for keyboard shortcuts, hotkey daemons exist! ([SXHKD](https://github.com/baskerville/sxhkd), [Kanata](https://github.com/jtroo/kanata), [KMonad](https://github.com/kmonad/kmonad)). The only exception are to config mouse buttons (with mod keys) to focus, move and resize windows...
 
 ## 🖼️ Wallpaper
 
