@@ -25,23 +25,15 @@ Out of the three main Desktop OS, I choose [Linux](https://en.wikipedia.org/wiki
 - [It's the most privacy desktop OS](https://www.privacyguides.org/linux-desktop/overview).
 - And most importantly it's customizability is endless.
 
-Okay, next let's choose a [Linux distribution](https://wikipedia.org/wiki/Linux_distribution):
-- I need a distro with rolling release so distros like [Debian](https://www.debian.org) won't fit me.
-- I want a minimal/barebone distro so I can rice from the ground up, somethings like [Manjaro](https://manjaro.org) are too bloat for me.
-- I also want a distro that have large packages repository, even Distros like [Void Linux](https://voidlinux.org) is not enough. 
-- This leave me with two options:
-
 _#TODO_
 
-| [![Nix OS](https://img.shields.io/badge/nixos%20-%235277C3.svg?style=for-the-badge&logo=nixos&logoColor=FFFFFF)](https://nixos.org) | [![Arch Linux](https://img.shields.io/badge/arch_linux%20-%231793D1.svg?style=for-the-badge&logo=arch-linux&logoColor=FFFFFF)](https://www.archlinux.org) |
-| --- | --- |
-|  |  |
-
-> _If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434)._
+> **Note** If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434).
 
 <br>
 
 ### 🏞️ Desktop environment
+
+#TODO
 
 <sup>**[List of desktop environments](https://wiki.archlinux.org/title/Desktop_environment#List_of_desktop_environments)**</sup>
 
@@ -49,7 +41,7 @@ Desktop environment are bloat and I now only use windows manager.
 Using just windows manager is hard and take time to config and get used to,
 other than that a windows manager can give you endless customizability freedom to build your lightning fast workflow.
 
-> _Want to ditch the DE but feel missing the config app? Check out how to do [Setting from CLI](https://github.com/NNBnh/dots/wiki/setting)._
+> Want to ditch the DE but feel missing the config app? Check out how to do [Setting from CLI](https://github.com/NNBnh/dots/wiki/setting).
 
 <details>
 <summary>My old ranking</summary>
@@ -84,6 +76,8 @@ other than that a windows manager can give you endless customizability freedom t
 
 ### 🪟 Windows manager
 
+#REMOVE
+
 <sup>**[List of windows managers](https://wiki.archlinux.org/title/Window_manager#List_of_window_managers) and [Comparison of window managers](https://en.wikipedia.org/wiki/Comparison_of_X_window_managers)**</sup>
 
 I used to use an advanced tiling WM but after I read [this post](http://xahlee.info/linux/why_tiling_window_manager_sucks.html), I switching to using a floating WM. When I first reading the post, I hate it, I think it is stupid, he just using the wrong way... But then I realize that my workflow rarely need tiling windows in a complex way to begin with:
@@ -102,6 +96,8 @@ And the WM that I'm currently using is:
 <br>
 
 ### ➖ Bar
+
+#REMOVE
 
 <sup>**[List of bars](https://wiki.archlinux.org/title/List_of_applications#Taskbars)**</sup>
 
@@ -140,13 +136,15 @@ then display those information on [`menu4all`](https://github.com/NNBnh/dots/wik
   - Because of this, it's typography (IMO) doesn't feel as clean and professional as above fonts.
   - But it have the best set of programing ligatures.
 
-> _You can add programing ligatures to any fonts with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer)._
+> **Note** You can add programing ligatures to any fonts with [Ligaturizer](https://github.com/ToxicFrog/Ligaturizer).
 
 <br><br><br>
 
 ## ⚡️ Applications
 
 ### 📟 Terminal emulator
+
+#TODO
 
 <sup>**[List of terminal emulators](https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators)**</sup>
 
@@ -196,6 +194,8 @@ I instead have a more minimal approach for files management through my shell (le
 
 ### 🎞️ Media player
 
+#REMOVE
+
 I realized that the browser can play media pretty well, it's fit for my need, I no longer need a dedicated media player.
 
 <details>
@@ -210,6 +210,8 @@ I realized that the browser can play media pretty well, it's fit for my need, I 
 
 ### 🖼️ Image viewer
 
+#REMOVE
+
 Similar to media player, the browser can view local images acceptable.
 
 <details>
@@ -223,7 +225,7 @@ Similar to media player, the browser can view local images acceptable.
 | [**SXIV**](https://github.com/muennich/sxiv) | Light | Hard | It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more. |
 | [**FEH**](https://feh.finalrewind.org) | Meh | Meh | Meh. |
 
-> _If you only use MPV as image viewer then it's pretty bloat, but if you already used it as a media player then it's definitely lighter than having a dedicated image viewer._
+> **Note** If you only use MPV as image viewer then it's pretty bloat, but if you already used it as a media player then it's definitely lighter than having a dedicated image viewer.
 
 > 📢 **Honorable Mention**
 >
@@ -238,9 +240,6 @@ Similar to media player, the browser can view local images acceptable.
 ### 🌏 Web browser
 
 > Web browser plus:
-> - Document viewer
-> - Image viewer
-> - Media player
 > - Office suite ([OnlyOffice](http://www.onlyoffice.com))
 > - Image manipulation ([Photopea](https://www.photopea.com))
 > - Vectors design ([Figma](https://www.figma.com))
@@ -275,13 +274,15 @@ Similar to media player, the browser can view local images acceptable.
 > [![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)
 > - If you are a Windows user, it's pre-installed so you don't need to install Chrome, that all.
 
-> _Also take a look at [/wg/ - /stpg/](https://stpg.tk) if you want create your own startpages._
+> Also take a look at [/wg/ - /stpg/](https://stpg.tk) if you want create your own startpages.
 
 <br><br><br>
 
 ## 👓 Productivity
 
 ### 📝 Text editor
+
+#TODO
 
 [![Pepper](https://img.shields.io/badge/pepper%20-%233C3836.svg?style=for-the-badge&logo=rust&logoColor=FFFFFF)](https://github.com/vamolessa/pepper) !
 - Probably the best designed text editor that I know of.
@@ -349,7 +350,7 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 [![Photoshop](https://img.shields.io/badge/photoshop%20-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=FFFFFF)](https://alternativeto.net/software/adobe-photoshop)
 - It was heavy, laggy and crash all the time.
 - Then I switched away from Adobe's products my life's quality improve.
-  > _If you looking for Photoshop alternative and don't like above tools, check out [Affinity Photo](https://affinity.serif.com/en-gb/photo)._
+  > If you looking for Photoshop alternative and don't like above tools, check out [Affinity Photo](https://affinity.serif.com/en-gb/photo).
 
 > 📢 **Honorable Mention**
 >
@@ -374,6 +375,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 <br>
 
 ### 🎮 Game engine
+
+#TODO
 
 [![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) !
 - Godot is the fastest growing game engine.
@@ -408,11 +411,13 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 ### 🐚 Interactive shell
 
+#TODO
+
 <sup>**[List of shell](https://wiki.archlinux.org/title/Command-line_shell#List_of_shells) and [Alternative Shells](https://github.com/oilshell/oil/wiki/Alternative-Shells)**</sup>
 
-> _I rank these shells only by it's interactive usage and some light shell scripting._
+> **Note** I rank these shells only by it's interactive usage and some light shell scripting.
 
-> _This list dosen't include specs comparison. For that, take a look at [Comparison of command shells](https://wikipedia.org/wiki/Comparison_of_command_shells)._
+> **Note** This list doesn't include specs comparison. For that, take a look at [Comparison of command shells](https://wikipedia.org/wiki/Comparison_of_command_shells).
 
 [![Xonsh](https://img.shields.io/badge/xonsh%20-%233776AB.svg?style=for-the-badge&logo=python&logoColor=FFFFFF)](https://xon.sh) !
 - Basically [Python](https://www.python.org) (yes, the real interactive Python) with better shell integration.
@@ -476,7 +481,7 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 [![Shell](https://img.shields.io/badge/shell%20-%23000000.svg?style=for-the-badge&logo=gnu-bash&logoColor=FFFFFF)](https://wikipedia.org/wiki/POSIX)
 - Any [`POSIX` compliance](https://wikipedia.org/wiki/POSIX) shell that encouraging users write portable shell scripts (e.g: [Dash](http://gondor.apana.org.au/~herbert/dash)), this mean the products can be easily install and run on any `*NIX` OS without much dependencies.
 - The language is quite easy to write small CLI utilities but if the product has more than 50 lines of code it will be really frustrating to maintain, for that reason I now switch to some more main stream scripting language.
-  > _But if you still want to write shell script I highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck)._
+  > But if you still want to write shell script I highly recommend you to use [shellharden](https://github.com/anordal/shellharden) or [shellcheck](https://github.com/koalaman/shellcheck).
 
 [![Perl](https://img.shields.io/badge/perl%20-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=FFFFFF)](https://www.perl.org)
 - Although it's better than Bash, Perl is less portable than Bash and have many [Criticism](https://wikipedia.org/wiki/Perl#Criticism).
@@ -510,7 +515,7 @@ I realized that I don't need a bloat prompt, most of the information it's show a
 
 </details>
 
-> _If you looking for a way to write your own prompt with language other than the shell you are using, check out [DIYship](https://github.com/info-mono/diyship)._
+> If you looking for a way to write your own prompt with language other than the shell you are using, check out [DIYship](https://github.com/info-mono/diyship).
 
 <br>
 
@@ -518,7 +523,7 @@ I realized that I don't need a bloat prompt, most of the information it's show a
 
 <sup>**[List of fetch tools](https://github.com/beucismis/awesome-fetch)**</sup>
 
-I have realized that I didn't actually need a dedicated tool to get my system information. I only need it to show flex my rice on Reddit, so I just write a new fetch script and `cat` it when taking screenshot for my rice.
+I have realized that I didn't actually need a dedicated tool to get my system information. I only need it to show flex my rice on Reddit, so I just write a new fetch script and use it when taking screenshot for my rice.
 
 <details>
 <summary>My old ranking</summary>
@@ -532,6 +537,8 @@ I have realized that I didn't actually need a dedicated tool to get my system in
 <br>
 
 ### ❇️ Terminal multiplexers / session management
+
+#REMOVE
 
 <sup>**[List of terminal multiplexers](https://wiki.archlinux.org/title/List_of_applications#Terminal_multiplexers)**</sup>
 
@@ -549,16 +556,21 @@ If I want, I just use a [job control](http://xahlee.info/linux/linux_job_control
 
 ### ✂️ Media manipulation
 
+#REMOVE
+
 - [**FFmpeg**](https://ffmpeg.org) : Can manipulate image/video/audio and convert between them. Although for image it isn't as advance as ImageMagick, it can do anything that I need.
 - [**ImageMagick**](https://imagemagick.org) : Very powerful but can only manipulate image.
 
 > 📢 **Honorable Mention**
 >
 > [**Autotyler**](https://wareya.github.io/webtyler) : An autotile conversion tool for turning small/incomplete autotile tilesets into complete, fleshed-out ones.
+> [**Gifski**](https://gif.ski) : Gifski converts video frames to GIF animations using pngquant's fancy features for efficient cross-frame palettes and temporal dithering. It produces animated GIFs that use thousands of colors per frame.
 
 <br>
 
 ### 📥 Download tool
+
+#REMOVE
 
 Because now I move from writing shell script to [Ruby](https://www.ruby-lang.org), i use [`net/http`](https://jhawthorn.github.io/curl-to-ruby) and don't often need a download tool. But when i do, i would use [Curl](https://curl.haxx.se).
 
@@ -566,7 +578,7 @@ Because now I move from writing shell script to [Ruby](https://www.ruby-lang.org
 >
 > A: Just look at this [Download tool's comparison table](https://curl.se/docs/comparison-table.html).
 
-> _Also check out [Awesome console services](https://github.com/chubin/awesome-console-services)!_
+> Also check out [Awesome console services](https://github.com/chubin/awesome-console-services)!
 
 </details>
 
