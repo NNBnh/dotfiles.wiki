@@ -53,3 +53,4 @@ There are various approaches to managing your dotfiles, one of them are [Home ma
 - [**AwesomeShell**](https://github.com/Mofiqul/awesome-shell) by [Mofiqul](https://github.com/Mofiqul)
 - [**GNU Wibu**](https://github.com/nekonako/dotfiles) by [Nekonako](https://github.com/nekonako)
 - [**Hotfiles**](https://github.com/Syndrizzle/hotfiles) by [Sahil Nihalani](https://github.com/Syndrizzle)
+- [**Yoru**](https://github.com/rxyhn/yoru) by [Rayhan Pratama](https://github.com/rxyhn)
