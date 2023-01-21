@@ -556,21 +556,17 @@ If I want, I just use a [job control](http://xahlee.info/linux/linux_job_control
 
 ### ✂️ Media manipulation
 
-#REMOVE
-
 - [**FFmpeg**](https://ffmpeg.org) : Can manipulate image/video/audio and convert between them. Although for image it isn't as advance as ImageMagick, it can do anything that I need.
 - [**ImageMagick**](https://imagemagick.org) : Very powerful but can only manipulate image.
 
 > 📢 **Honorable Mention**
 >
-> [**Autotyler**](https://wareya.github.io/webtyler) : An autotile conversion tool for turning small/incomplete autotile tilesets into complete, fleshed-out ones.
-> [**Gifski**](https://gif.ski) : Gifski converts video frames to GIF animations using pngquant's fancy features for efficient cross-frame palettes and temporal dithering. It produces animated GIFs that use thousands of colors per frame.
+> - [**Autotyler**](https://wareya.github.io/webtyler) : An autotile conversion tool for turning small/incomplete autotile tilesets into complete, fleshed-out ones.
+> - [**Gifski**](https://gif.ski) : Gifski converts video frames to GIF animations using pngquant's fancy features for efficient cross-frame palettes and temporal dithering. It produces animated GIFs that use thousands of colors per frame.
 
 <br>
 
 ### 📥 Download tool
-
-#REMOVE
 
 Because now I move from writing shell script to [Ruby](https://www.ruby-lang.org), i use [`net/http`](https://jhawthorn.github.io/curl-to-ruby) and don't often need a download tool. But when i do, i would use [Curl](https://curl.haxx.se).
 
