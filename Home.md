@@ -54,3 +54,4 @@ There are various approaches to managing your dotfiles, one of them are [Home ma
 - [**GNU Wibu**](https://github.com/nekonako/dotfiles) by [Nekonako](https://github.com/nekonako)
 - [**Hotfiles**](https://github.com/Syndrizzle/hotfiles) by [Sahil Nihalani](https://github.com/Syndrizzle)
 - [**Yoru**](https://github.com/rxyhn/yoru) by [Rayhan Pratama](https://github.com/rxyhn)
+- [**Pratik Pingale's dotfiles**](https://github.com/PROxZIMA/.dotfiles) by [Pratik Pingale](https://github.com/PROxZIMA/.dotfiles)
