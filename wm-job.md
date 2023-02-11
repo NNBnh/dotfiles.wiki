@@ -1,1 +1,1 @@
-# [This article has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/4)
+# [This article has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/5)
