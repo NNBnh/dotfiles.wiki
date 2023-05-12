@@ -1,6 +1,5 @@
 <h1 align="center"><code>Đotfiles</code> <code>Wiki</code></h1>
 <p align="center">The most ambitious OS rice guide</p>
-<p align="center"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/282/closed-book_1f4d5.png"></p>
 
 ## 🐧 Linux
 
