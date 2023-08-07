@@ -194,87 +194,19 @@ I instead have a more minimal approach for files management through my shell (le
 
 ### 🎞️ Media player
 
-#REMOVE
-
-I realized that the browser can play media pretty well, it's fit for my need, I no longer need a dedicated media player.
-
-<details>
-<summary>My old ranking</summary>
-
-- [**MPV**](https://mpv.io) : Extremely lightweight/minimal but still powerful.
-- [**VLC**](https://www.videolan.org/vlc) : Pretty customizable and features bloat but have clutter UI/UX.
-
-</details>
+[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/9)
 
 <br>
 
 ### 🖼️ Image viewer
 
-#REMOVE
-
-Similar to media player, the browser can view local images acceptable.
-
-<details>
-<summary>My old ranking</summary>
-
-| Name | Weight | Customizable | Description |
-| --- | --- | --- | --- |
-| [**MPV**](https://mpv.io) | Light | Most advance | MPV is secretly a good image viewer. Use [MPV Image Viewer](https://github.com/occivink/mpv-image-viewer) to turn MPV into a perfect image viewer. |
-| [**IMV**](https://github.com/eXeC64/imv) | Light | Easy | Very customizable and minimalistic, it also supports Wayland natively. |
-| [**Qview**](https://interversehq.com/qview) | Light | Meh | Minimal and clean like IMV but have little to no customizability. It's can also run on Windows. |
-| [**SXIV**](https://github.com/muennich/sxiv) | Light | Hard | It's follow [Suckless philosophy](https://suckless.org/philosophy), you have to compile SXIV yourself to config which it's suck more. |
-| [**FEH**](https://feh.finalrewind.org) | Meh | Meh | Meh. |
-
-> **Note** If you only use MPV as image viewer then it's pretty bloat, but if you already used it as a media player then it's definitely lighter than having a dedicated image viewer.
-
-> 📢 **Honorable Mention**
->
-> | Name | Weight | Customizable | Description |
-> | --- | --- | --- | --- |
-> | [**Image Glass**](https://imageglass.org) | Meh | Advance | It's only run on Windows but it's is the best image viewer for Windows, it's well design with enough feature to even do some light modification but not too bloat. |
-
-</details>
+[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/9)
 
 <br>
 
 ### 🌏 Web browser
 
-> Web browser plus:
-> - Office suite ([OnlyOffice](http://www.onlyoffice.com))
-> - Image manipulation ([Photopea](https://www.photopea.com))
-> - Vectors design ([Figma](https://www.figma.com))
-
-[![Firefox](https://img.shields.io/badge/firefox%20-%23FF7139.svg?style=for-the-badge&logo=firefox-browser&logoColor=FFFFFF)](https://www.mozilla.org/en-US/firefox/new) !
-- [It's the best privacy desktop browser](https://www.privacyguides.org/browsers/#desktop-only-recommendations) but you have to hardening it.
-- It's not Chromium-based.
-- It integrate very well will [Home manager](https://github.com/nix-community/home-manager).
-- Customizing is [easy](https://color.firefox.com) and [advance with user-defined CSS](https://www.reddit.com/r/firefox/wiki/userchrome).
-
-[![UnGoogle Chromium](https://img.shields.io/badge/ug_chromium%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://github.com/Eloston/ungoogled-chromium)
-- _"UnGoogle Chromium is Google Chromium, sans dependency on Google web services, features tweaks to enhance privacy, control, and transparency"_
-- It's the best privacy Chromium-based desktop browser that come with great privacy setting out of the box.
-- These is some debates about UG Chromium privacy and [why is not be added to Privacy Guides](https://github.com/privacytools/privacytools.io/issues/1973).
-
-[![Brave](https://img.shields.io/badge/brave%20-%23FB542B.svg?style=for-the-badge&logo=brave&logoColor=FFFFFF)](https://brave.com)
-- [It's no longer be recommended on Privacy Guides](https://github.com/privacytools/privacytools.io/pull/1169).
-- _UnGoogle Chromium > Brave_.
-
-[![Chrome](https://img.shields.io/badge/chrome%20-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=FFFFFF)](https://www.google.com/chrome)
-- If you aren't rely too much on Google services (and you shouldn't), use anything but Chrome.
-
-> 📢 **Honorable Mention**
->
-> [![Cốc Cốc](https://img.shields.io/badge/cốc_cốc%20-%234FBA69.svg?style=for-the-badge&logo=c&logoColor=FFFFFF)](https://coccoc.com)
-> - It's have a bunch of features aim for Vietnamese, most of them are bloated and can be achived via add-ons except one killer feature: The media downloader can detect media on any website and download it at any quality or format, this is way more powerfull than any video/audio downloader add-ons most work like crap, some time it can even out-shine [`youtube-dl`](https://youtube-dl.org) because [`youtube-dl`](https://youtube-dl.org) can't process every website but Cốc Cốc does.
->
-> [![Vivaldi](https://img.shields.io/badge/vivaldi%20-%23EF3939.svg?style=for-the-badge&logo=vivaldi&logoColor=FFFFFF)](https://vivaldi.com)
-> - Ultra bloat browser.
-> - It's have a ton of customizable options but most of them doesn't satisfy my need, I found Firefox's customizability to be much more appealing.
->
-> [![Edge](https://img.shields.io/badge/edge%20-%230078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=FFFFFF)](https://microsoftedgewelcome.microsoft.com)
-> - If you are a Windows user, it's pre-installed so you don't need to install Chrome, that all.
-
-> Also take a look at [/wg/ - /stpg/](https://stpg.tk) if you want create your own startpages.
+[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/3)
 
 <br><br><br>
 
