@@ -348,6 +348,8 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 ### ➡️ Shell prompt
 
+#TODO
+
 I realized that I don't need a bloat prompt, most of the information it's show are unnecessary or something I comfortable writing a quick command to check if I want.
 - All I want out of a prompt is to display the current working directory, which I can easily achieve in my shell config.
 - My shell have an event hook that print out the exit code of the program if it's not 0.
