@@ -25,7 +25,7 @@ The lists have been sorted by most recommended to the least.
 
 <sup>**[List of desktop environments](https://wiki.archlinux.org/title/Desktop_environment#List_of_desktop_environments)**</sup>
 
-[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/13)
+[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/13/#desktop-environment)
 
 <br>
 
