@@ -1,6 +1,6 @@
 <h1 align="center"><u>Wh</u>y <u>I</u> <u>Ch</u>oose</h1>
 <p align="center"><i>Why ~ ?</i></p>
-<p align="center"><a href="https://www.youtube.com/watch?v=F5GjEwI8wEA"><img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/160/twitter/281/thinking-face_1f914.png"></a></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=F5GjEwI8wEA"><img src="https://github.com/NNBnh/dotfiles/assets/43980777/f53185b4-bb40-4381-bbc7-6eb2be48837d"></a></p>
 
 ## 💡 About
 
@@ -17,60 +17,15 @@ The lists have been sorted by most recommended to the least.
 
 ### 💾 Operating system
 
-<sup>**[Distro Chooser](https://distrochooser.de) and [Distro Watch](https://distrowatch.com/dwres.php?resource=major)**</sup>
-
-Out of the three main Desktop OS, I choose [Linux](https://en.wikipedia.org/wiki/Linux) over Windows and MacOS because:
-- It is fast, lightweight.
-- It is [FOSS](https://wikipedia.org/wiki/Free_and_open-source_software).
-- [It's the most privacy desktop OS](https://www.privacyguides.org/linux-desktop/overview).
-- And most importantly it's customizability is endless.
-
-_#TODO_
-
-> **Note** If you have problem with NTFS volumes when dual-booting with Windows, try [this fix](https://askubuntu.com/a/1126434).
+[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/13)
 
 <br>
 
 ### 🏞️ Desktop environment
 
-#TODO
-
 <sup>**[List of desktop environments](https://wiki.archlinux.org/title/Desktop_environment#List_of_desktop_environments)**</sup>
 
-Desktop environment are bloat and I now only use windows manager.
-Using just windows manager is hard and take time to config and get used to,
-other than that a windows manager can give you endless customizability freedom to build your lightning fast workflow.
-
-> Want to ditch the DE but feel missing the config app? Check out how to do [Setting from CLI](https://github.com/NNBnh/dots/wiki/setting).
-
-<details>
-<summary>My old ranking</summary>
-
-[![KDE Plasma](https://img.shields.io/badge/kde%20-%231D99F3.svg?style=for-the-badge&logo=kde&logoColor=FFFFFF)](https://www.kde.org/plasma-desktop)
-- A [KDE](https://develop.kde.org/products/frameworks) base desktop environment.
-- This is the most advanced and easy to customize desktop environment.
-- It's perfect for new Linux user that looking to customizability because it can be rice to how ever you desire.
-
-[![Gnome](https://img.shields.io/badge/gnome%20-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=FFFFFF)](www.gnome.org)
-- A [GTK](https://www.gtk.org) base desktop environment.
-- It's very polished and consistent in design but it's very restrictive in terms of customization and you have to commit to it's workflow.
-
-[![Pantheon](https://img.shields.io/badge/pantheon%20-%2364BAFF.svg?style=for-the-badge&logo=elementary&logoColor=FFFFFF)](https://elementary.io)
-- A well designed Mac-like desktop environment.
-
-[![Deepin](https://img.shields.io/badge/deepin%20-%23007CFF.svg?style=for-the-badge&logo=deepin&logoColor=FFFFFF)](https://www.deepin.org/en/dde)
-- A modern desktop environment for people who addicted to blur-glossy-glass effect.
-
-[![LXDE](https://img.shields.io/badge/lxde%20-%23ED4933.svg?style=for-the-badge&logo=hack-the-box&logoColor=FFFFFF)](https://www.lxde.org)
-- LXDE embodies the traditional [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy) of modularity and re-usability.
-- Recommend to use as a backup desktop environment along side your window manager.
-
-[![XFCE](https://img.shields.io/badge/xfce%20-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=FFFFFF)](https://xfce.org)
-- Like LXDE, XFCE embodies the traditional [Unix philosophy](https://wikipedia.org/wiki/Unix_philosophy) but not as lightweight.
-- It is actually slower than KDE so it's not recommend to use it over KDE.
-- But could also be used as a backup desktop environment along side your window manager.
-
-</details>
+[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/13)
 
 <br>
 
@@ -276,8 +231,6 @@ I rarely need to manipulate image, but if I do, I will use [Photopea](https://ww
 
 ### 🎮 Game engine
 
-#TODO
-
 [![Godot](https://img.shields.io/badge/godot%20-%23478CBF.svg?style=for-the-badge&logo=godot-engine&logoColor=FFFFFF)](https://godotengine.org) !
 - Godot is the fastest growing game engine.
 - It is as powerful as GameMaker 2D (or even better) in making 2D game and threatens to beat Unity and Unreal in making 3D game.
@@ -437,8 +390,6 @@ I have realized that I didn't actually need a dedicated tool to get my system in
 <br>
 
 ### ❇️ Terminal multiplexers / session management
-
-#REMOVE
 
 <sup>**[List of terminal multiplexers](https://wiki.archlinux.org/title/List_of_applications#Terminal_multiplexers)**</sup>
 
