@@ -76,49 +76,17 @@ other than that a windows manager can give you endless customizability freedom t
 
 ### 🪟 Windows manager
 
-#REMOVE
-
 <sup>**[List of windows managers](https://wiki.archlinux.org/title/Window_manager#List_of_window_managers) and [Comparison of window managers](https://en.wikipedia.org/wiki/Comparison_of_X_window_managers)**</sup>
 
-I used to use an advanced tiling WM but after I read [this post](http://xahlee.info/linux/why_tiling_window_manager_sucks.html), I switching to using a floating WM. When I first reading the post, I hate it, I think it is stupid, he just using the wrong way... But then I realize that my workflow rarely need tiling windows in a complex way to begin with:
-- When I'm using GUI app with my [pointer device](https://github.com/NNBnh/dots/wiki/keyboard#%EF%B8%8F-pointer-device), I always full screen the apps.
-- When using the terminal or text editor, I just want to look at the focus window and see no value of looking at 3-4 terminal at the same time.
-- Tiling 3-4 windows on the screen make everything cramped, the only advantage of this is to easily interact things between windows with a mouse which contradict with my keyboard focus workflow.
-- The most complex tiling that I ever done is tiling the text editor and the document side to side, and even then I rarely rarely do so.
-
-And the WM that I'm currently using is:
-
-- [**HerbstLuftWM**](https://herbstluftwm.org) !
-  - Yes, HerbstLuftWM is technically a "manual tiling window manager" but unlike BSPWM, I3, ... you could easily turn it into a float 'n' fullscreen WM with [3 LOC](https://github.com/NNBnh/dotfiles/blob/v3.3.0/home.nix#L60-L62).
-  - It's mature and stable unlike other minimal floating WM (e.g: BerryWM).
-  - It's very minimal and compliant with _most_ of the things I wrote on [Windows manager's jobs](https://github.com/NNBnh/dotfiles/wiki/wm-job).
+[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/12)
 
 <br>
 
 ### ➖ Bar
 
-#REMOVE
-
 <sup>**[List of bars](https://wiki.archlinux.org/title/List_of_applications#Taskbars)**</sup>
 
-All I used to need a bar to show me time, battery percent and windows list.
-But now no longer need it because I prefer to use applications in full screen,
-then display those information on [`menu4all`](https://github.com/NNBnh/dots/wiki/keyboard#-workflow).
-
-<details>
-<summary>My old ranking</summary>
-
-- [**Terminal**](https://sw.kovidgoyal.net/kitty/kittens/panel/?highlight=panel#command-line-interface) : In theory, you could do some WM magic to create a 1 line height terminal as a bar then create a script that loop continuously to fetch information, or use [Kitty terminal](https://sw.kovidgoyal.net/kitty/kittens/panel/?highlight=panel#command-line-interface).
-- [**Lemonbar**](https://github.com/LemonBoy/bar) : Most lightweight bar, no function built-in, you write and theme your bar with just a script.
-- [**Waybar**](https://github.com/Alexays/Waybar) : It's use css to style so the customizability are endless.
-- [**Polybar**](https://polybar.github.io) : Very customizable but not as good as Waybar.
-- [**Tint2**](https://wiki.archlinux.org/title/Tint2) : Although it's a bit limit, it's very easy to config, maybe that it's all you need.
-
-> 📢 **Honorable Mention**
->
-> [**Winbar**](https://github.com/jmanc3/winbar) : If you miss Windows taskbar, give this a try.
-
-</details>
+[This section has been moved to my new blog website!](https://nnbnh.github.io/blog/en/posts/12/#bar-is-also-bloat)
 
 <br>
 
