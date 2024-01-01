@@ -1,30 +1,6 @@
 <h1 align="center"><code>Đotfiles</code> <code>Wiki</code></h1>
 <p align="center">The most ambitious OS rice guide</p>
 
-## 🐧 Linux
-
-> **Linux** is a family of **open-source** **Unix**-like operating systems based on the Linux kernel,
->
-> an operating system kernel first released on September 17, 1991, by Linus Torvalds.
-
-> Linux is extremely **extensible**, **modifiable** and **customizable**...
-
-## 📂 Dotfiles
-
-> **Dotfiles** are User-specific application **configuration** is traditionally stored in so called dotfiles (files whose filename starts with a dot).
->
-> Dotfiles manager is a tool/framework that help you store dotfiles (or any files) in a way that can easily be re-installed (bootstrap) on other computer or when you re-install your OS, this is especially useful for distro-hopper.
-
-There are various approaches to managing your dotfiles, one of them are [Home manager](https://github.com/nix-community/home-manager).
-
-## 📟 Terminal
-
-> **Terminal** allows the user access to a text terminal and all its applications such as [**command-line interfaces** (`CLI`)](https://en.wikipedia.org/wiki/Command-line_interface) and [**text user interface** (`TUI`)](https://en.wikipedia.org/wiki/Text-based_user_interface) applications.
-
-**Q:** Why choose [`CLI` (command-line interfaces)](https://en.wikipedia.org/wiki/Command-line_interface) applications over [`GUI` (graphical user interface)](https://en.wikipedia.org/wiki/Graphical_user_interface) applications?
-
-**A:** This is because `CLI` applications may be more difficult to use but it is way more **advanced** and can be easily **integrated with each other**, which is not possible with most `GUI` applications.
-
 ## 🧰 Applications & Utilities
 
 - [**List of applications/Utilities**](https://wiki.archlinux.org/index.php/List_of_applications/Utilities) [=](https://wiki.archlinux.org "Arch Wiki") Applications list from [Arch Wiki](https://wiki.archlinux.org).
