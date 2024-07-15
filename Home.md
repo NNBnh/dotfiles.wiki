@@ -30,3 +30,4 @@
 - [**Hotfiles**](https://github.com/Syndrizzle/hotfiles) by [Sahil Nihalani](https://github.com/Syndrizzle)
 - [**Yoru**](https://github.com/rxyhn/yoru) by [Rayhan Pratama](https://github.com/rxyhn)
 - [**Pratik Pingale's dotfiles**](https://github.com/PROxZIMA/.dotfiles) by [Pratik Pingale](https://github.com/PROxZIMA/.dotfiles)
+- [**Hyprdots**](https://github.com/prasanthrangan/hyprdots) by [Tittu](https://github.com/prasanthrangan)
